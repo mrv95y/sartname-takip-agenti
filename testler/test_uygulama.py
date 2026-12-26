@@ -94,6 +94,12 @@ def test_agent_araclari_kullanir_ve_hook_duzeltir(depo, sahte):
     assert [a["tur"] for a in json.loads(iz["adimlar"])] == ["arac", "arac", "hook", "hook"]
 
 
+def test_madde_oneki_reddedilmez(depo, sahte):
+    c, istek, senaryo = sahte
+    senaryo += [[("madde_oku", {"nolar": ["Madde 5.6"]})], [("yanit_sun", {"bulundu": True, "yanit": "y", "maddeler": ["Madde 5.6", "5.6."]})]]
+    assert Agent(depo, c).sor("Yedekleme?")["maddeler"] == ["5.6"] and len(istek) == 2
+
+
 def test_konusma_ve_karar_hafizasi(depo, sahte):
     c, istek, senaryo = sahte
     depo.yaz("INSERT INTO karar(madde_no,metin,zaman) VALUES('4.7','Süre 2 yıl sayılacak','z')")

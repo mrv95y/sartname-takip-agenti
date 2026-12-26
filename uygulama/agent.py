@@ -19,6 +19,7 @@ Kurallar:
 """
 METIN = {"type": "string"}
 LISTE = {"type": "array", "items": METIN}
+NOLAR = {**LISTE, "description": "Yalnızca madde numaraları, örneğin 12.3"}
 
 
 def _nesne(**alanlar):
@@ -30,24 +31,36 @@ def _arac(ad, aciklama, **alanlar):
 
 
 ARA = _arac("sartname_ara", "Şartnamede kelime ve anlam araması yapar, maddelerin tam metnini döndürür.", sorgu=METIN)
-OKU = _arac("madde_oku", "Numarası verilen maddeleri okur.", nolar=LISTE)
+OKU = _arac("madde_oku", "Numarası verilen maddeleri okur.", nolar=NOLAR)
 GOREVLER = {
     "soru-yanitlama": ([ARA, OKU], _arac(
-        "yanit_sun", "Son yanıtı verir.", bulundu={"type": "boolean"}, yanit=METIN, maddeler=LISTE),
+        "yanit_sun", "Son yanıtı verir.", bulundu={"type": "boolean"}, yanit=METIN, maddeler=NOLAR),
         kancalar.yanit_denetle),
     "uyum-kontrolu": ([ARA, OKU], _arac(
         "uyum_sun", "Uyum sonucunu verir.",
         durum={"type": "string", "enum": ["karsiliyor", "eksik", "belirsiz"]}, gerekce=METIN,
-        eksikler=LISTE, oneriler=LISTE, idareye_soru=METIN, maddeler=LISTE), kancalar.uyum_denetle),
+        eksikler=LISTE, oneriler=LISTE, idareye_soru=METIN, maddeler=NOLAR), kancalar.uyum_denetle),
     "risk-tarama": ([], _arac(
         "riskleri_sun", "Bulguları verir.", bulgular={"type": "array", "maxItems": 25, "items": _nesne(
             tur={"type": "string", "enum": ["belirsiz", "celiski", "bosluk"]},
             onem={"type": "string", "enum": ["yuksek", "orta", "dusuk"]},
-            baslik=METIN, gerekce=METIN, maddeler=LISTE, idareye_soru=METIN)}), kancalar.risk_denetle),
+            baslik=METIN, gerekce=METIN, maddeler=NOLAR, idareye_soru=METIN)}), kancalar.risk_denetle),
     "ekip-atama": ([], _arac(
         "atamalari_sun", "Ekip atamalarını verir.", atamalar={"type": "array", "items": _nesne(
             no=METIN, ekip={"type": "string", "enum": ayar.EKIPLER})}), kancalar.ekip_denetle),
 }
+
+
+def numara_duzelt(x):
+    """Model "Madde 5.6" yazabilir; numarayı "5.6" biçimine getirir. Kural gevşemez, yalnızca yazım eşitlenir."""
+    if isinstance(x, dict):
+        return {k: ([_no(n) for n in v] if k in ("maddeler", "nolar") and isinstance(v, list) else
+                    _no(v) if k == "no" else numara_duzelt(v)) for k, v in x.items()}
+    return [numara_duzelt(v) for v in x] if isinstance(x, list) else x
+
+
+def _no(n):
+    return re.sub(r"^\s*madde\s+|[\s.)]+$", "", str(n), flags=re.I)
 
 
 class AgentHatasi(Exception):
@@ -146,7 +159,7 @@ class Agent:
                 mesajlar.append(r.candidates[0].content)  # düşünce imzaları korunur
                 donen = []
                 for c in cagrilar:
-                    a = dict(c.args or {})
+                    a = numara_duzelt(dict(c.args or {}))
                     if c.name == sunum.name:
                         eksik = [k for k in sunum.parameters_json_schema["required"] if k not in a]
                         hata = f"Eksik alan: {', '.join(eksik)}" if eksik else denetle(a, gecerli, okunan)

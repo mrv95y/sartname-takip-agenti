@@ -17,6 +17,8 @@ SONUC = KLASOR / "sonuclar.json"
 
 
 def dogru_mu(grup, t, y):
+    if "hata" in y:  # agent sonuç üretemediyse yanlış sayılır
+        return False
     if grup == "daginik":
         return set(t["beklenen"]) <= set(y["maddeler"])
     if grup == "kapsam_disi":
@@ -124,11 +126,17 @@ def main():
             except AgentHatasi as e:
                 kod = 1
                 print(f"{kimlik} çalışmadı: {e}", flush=True)
-                if "denetimden" not in str(e):
+                if "denetimden" in str(e):
+                    iz = depo.sorgu("SELECT * FROM iz ORDER BY id DESC LIMIT 1")[0]
+                    yanit[kimlik] = {"hata": str(e), "maddeler": [], "bulgular": [], "iz": {
+                        "adimlar": json.loads(iz["adimlar"]), "sure_ms": iz["sure_ms"],
+                        "girdi_token": iz["girdi_token"], "cikti_token": iz["cikti_token"]}}
+                    kaydet()
+                else:
                     print("Durduruldu. Aynı komut kaldığı yerden devam eder.")
                     break
         print(json.dumps(kaydet()["puan"], ensure_ascii=False, indent=1))
-    return kod
+    return kod if len(yanit) < len(isler) else 0
 
 
 if __name__ == "__main__":

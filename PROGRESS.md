@@ -7,7 +7,7 @@
 - [x] Arama, agent, hook'lar, hafıza ve kayıtlar
 - [x] Arayüz ve tek komutla başlatma
 - [x] Testler ve kelime araması ölçümü
-- [ ] GitHub'a yükleme
+- [x] GitHub'a yükleme
 - [ ] Gerçek modelle ölçüm, gerekirse iyileştirme (önce ve sonra)
 - [ ] Yapay zekânın hazırladığı video demo
 
@@ -27,3 +27,9 @@
 - Telefonda dosya seçme alanı ekrandan taşıyordu, düzeltildi.
 
 **İlk ölçüm:** yalnızca kelime araması 20 dağınık sorunun 4'ünde bütün maddeleri buldu; beklenen 49 maddenin %49'unu yakaladı.
+
+**Gerçek modelle ilk ölçüm** (`degerlendirme/sonuclar-ilk.json`)
+- 20 dağınık sorunun 12'si doğru. 3 dağınık soru, 4 uyum örneği ve risk taraması hiç sonuç üretemedi.
+- Neden: model kaynağı "Madde 5.6" diye yazıyor, hook ise yalnızca "5.6" kabul ediyordu. Doğru yanıtlar reddediliyor, agent bazen vazgeçip "bulunamadı" diyordu.
+- Düzeltme: numara yazımı denetimden önce eşitleniyor. Kaynak kuralı aynen duruyor. Beceri metinleri ve test soruları değişmedi.
+- Ölçüm aracı artık sonuç üretemeyen soruyu "tamamlanmadı" değil, yanlış sayıyor.
