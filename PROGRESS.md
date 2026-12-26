@@ -39,3 +39,9 @@
 - Tutmayan hedefler: risk tarama 3/10, "bulamadım" deme 4/5 (avans sorusunda ödeme maddesinden çıkarım yaptı).
 - Karar: risk taraması ikiye bölündü. Maddeler 15'erli gruplarla tek tek inceleniyor, çelişkiler ayrıca bütün şartnamede aranıyor. Bu iş için daha güçlü model kullanılıyor, kotası dolarsa varsayılan modele dönülüyor.
 - Karar: aynı kusurlara göre ayar yapma riskine karşı, ayarda kullanılmayan ikinci bir kurgu şartname (6 kusur) kontrol testi olarak eklendi.
+
+**Üçüncü ölçüm** (`degerlendirme/sonuclar-ucuncu.json`)
+- Risk tarama 3/10'dan 8/10'a çıktı, ayar yapılmayan ikinci şartnamede 5/6. Dağınık konular bu kez 17/20: model her çalıştırmada birebir aynı yanıtı vermiyor.
+- İki soruda agent doğru maddeyi yanıt metninde anmış ama kaynak listesine koymamıştı. Yeni hook kuralı: metinde anılan her madde listede de olmalı.
+- "Bulundu" alanının tanımı netleştirildi: yanıt "böyle bir hüküm yok" ise bulundu değildir. Beceriye sonuçları tek tek gözden geçirme adımı eklendi.
+- Kayıtlara kullanılan model adı eklendi.

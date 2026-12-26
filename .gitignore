@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 veri/
 video/node_modules/
+video/varlik/muzik.wav
+video/render/

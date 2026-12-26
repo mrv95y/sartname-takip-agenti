@@ -1,0 +1,3486 @@
+{
+ "zaman": "2026-12-26T15:19:28+00:00",
+ "model": "gemini-3.5-flash-lite",
+ "puan": {
+  "daginik": {
+   "dogru": 17,
+   "calisan": 20,
+   "toplam": 20,
+   "hedef": 17,
+   "madde_bulma_yuzde": 92,
+   "ortalama_gosterilen": 2.8
+  },
+  "kelime_aramasi": {
+   "dogru": 4,
+   "toplam": 20,
+   "madde_bulma_yuzde": 49,
+   "beklenen_madde": 49
+  },
+  "kapsam_disi": {
+   "dogru": 4,
+   "calisan": 5,
+   "toplam": 5,
+   "hedef": 5
+  },
+  "uyum_eksik": {
+   "dogru": 5,
+   "calisan": 5,
+   "toplam": 5,
+   "hedef": 5
+  },
+  "uyum_tam": {
+   "dogru": 5,
+   "calisan": 5,
+   "toplam": 5
+  },
+  "kusurlar": {
+   "dogru": 8,
+   "calisan": 10,
+   "toplam": 10,
+   "hedef": 8,
+   "toplam_bulgu": 20
+  },
+  "kontrol": {
+   "dogru": 5,
+   "calisan": 6,
+   "toplam": 6,
+   "toplam_bulgu": 5
+  }
+ },
+ "yanitlar": {
+  "D01": {
+   "bulundu": true,
+   "yanit": "Şartnamede eğitimlerle ilgili yer alan hususlar şunlardır:\n\n* **Kullanıcı Eğitimi:** En az 60 belediye personeline 3 gün süreyle yüz yüze kullanıcı eğitimi verilir (Madde 7.1).\n* **Eğitim Takvimi ve Süreci:** Şartnamede kullanıcı eğitimlerinin geçici kabulden önce tamamlanacağı belirtilirken (Madde 7.2), diğer bir maddede geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilmiştir (Madde 7.5). *Not: Bu iki madde birbiriyle çelişmektedir, idareye sorulmalıdır.*\n* **Teknik Eğitim:** Sistem yöneticilerine 5 günlük teknik eğitim verilir (Madde 7.6).\n* **Eğitim Materyalleri:** Yüklenici, Türkçe kullanım kılavuzunun yanı sıra altyazılı ve işaret dili çevirili anlatım videoları hazırlar (Madde 7.3).\n* **Memnuniyet ve Tekrar:** Eğitim sonrasında memnuniyet anketi yapılır; memnuniyet oranı %80'in altında kalırsa eğitim ücretsiz olarak tekrarlanır (Madde 7.4).",
+   "maddeler": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "eğitim"
+      },
+      "sonuc": [
+       "7.2",
+       "7.4",
+       "7.6",
+       "7.5",
+       "7.1",
+       "7.3",
+       "4.4",
+       "5.1",
+       "4.2",
+       "10.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "eğitimler"
+      },
+      "sonuc": [
+       "7.2",
+       "7.4",
+       "7.5",
+       "7.6",
+       "7.1",
+       "7.3",
+       "5.5",
+       "4.5",
+       "4.7",
+       "4.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "seminer"
+      },
+      "sonuc": [
+       "7.6",
+       "7.4",
+       "10.4",
+       "2.4",
+       "7.5",
+       "5.6",
+       "7.2",
+       "7.1",
+       "1.3",
+       "9.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kurs"
+      },
+      "sonuc": [
+       "7.4",
+       "7.2",
+       "7.1",
+       "7.5",
+       "10.1",
+       "4.2",
+       "7.3",
+       "6.3",
+       "5.6",
+       "9.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6"
+       ]
+      },
+      "sonuc": [
+       "7.1",
+       "7.2",
+       "7.3",
+       "7.4",
+       "7.5",
+       "7.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "yanit": "Şartnamede eğitimlerle ilgili yer alan hususlar şunlardır:\n\n* **Kullanıcı Eğitimi:** En az 60 belediye personeline 3 gün süreyle yüz yüze kullanıcı eğitimi verilir (Madde 7.1).\n* **Eğitim Takvimi ve Süreci:** Şartnamede kullanıcı eğitimlerinin geçici kabulden önce tamamlanacağı belirtilirken (Madde 7.2), diğer bir maddede geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilmiştir (Madde 7.5). *Not: Bu iki madde birbiriyle çelişmektedir, idareye sorulmalıdır.*\n* **Teknik Eğitim:** Sistem yöneticilerine 5 günlük teknik eğitim verilir (Madde 7.6).\n* **Eğitim Materyalleri:** Yüklenici, Türkçe kullanım kılavuzunun yanı sıra altyazılı ve işaret dili çevirili anlatım videoları hazırlar (Madde 7.3).\n* **Memnuniyet ve Tekrar:** Eğitim sonrasında memnuniyet anketi yapılır; memnuniyet oranı %80'in altında kalırsa eğitim ücretsiz olarak tekrarlanır (Madde 7.4).",
+       "maddeler": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 6264,
+    "girdi_token": 6045,
+    "cikti_token": 460
+   }
+  },
+  "D02": {
+   "maddeler": [
+    "4.7",
+    "5.5"
+   ],
+   "yanit": "Şartnamede işlem kayıtlarının saklama süresiyle ilgili çelişkili maddeler bulunmaktadır:\n\n- Kullanıcıların yaptığı işlemlere ait kayıtların en az 2 yıl saklanacağı belirtilmiştir (Madde 4.7).\n- Öte yandan, kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceği ifade edilmiştir (Madde 5.5).\n\nBu çelişki nedeniyle hangi sürenin geçerli olduğu konusunda İdareye sorulmalıdır.",
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "işlem kaydı"
+      },
+      "sonuc": [
+       "5.5",
+       "4.7",
+       "4.2",
+       "4.3",
+       "2.5",
+       "4.1",
+       "4.6",
+       "5.2",
+       "5.1",
+       "3.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "log"
+      },
+      "sonuc": [
+       "5.5",
+       "4.7",
+       "4.1",
+       "5.6",
+       "4.2",
+       "4.3",
+       "8.2",
+       "2.4",
+       "6.3",
+       "5.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "saklama süresi"
+      },
+      "sonuc": [
+       "4.7",
+       "5.6",
+       "1.2",
+       "5.2",
+       "5.5",
+       "10.3",
+       "5.1",
+       "1.4",
+       "8.1",
+       "10.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "4.7",
+        "5.5"
+       ],
+       "yanit": "Şartnamede işlem kayıtlarının saklama süresiyle ilgili çelişkili maddeler bulunmaktadır:\n\n- Kullanıcıların yaptığı işlemlere ait kayıtların en az 2 yıl saklanacağı belirtilmiştir (Madde 4.7).\n- Öte yandan, kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceği ifade edilmiştir (Madde 5.5).\n\nBu çelişki nedeniyle hangi sürenin geçerli olduğu konusunda İdareye sorulmalıdır.",
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3646,
+    "girdi_token": 2890,
+    "cikti_token": 209
+   }
+  },
+  "D03": {
+   "yanit": "Sistemin kesintisiz çalışmasıyla ilgili beklentiler ve yaptırımlar şunlardır:\n\n* **Çalışır Durumda Olma Oranı:** Platformun aylık çalışır durumda olma (erişilebilirlik) oranı en az %99,9 olmalıdır (Madde 5.9).\n* **Plansız Kesinti Sınırı:** Bir ay içindeki plansız kesintilerin toplamı 8 saati geçemez (Madde 8.6).\n* **Felaket Durumu:** Felaket durumunda Platform en geç 4 saat içinde yeniden çalışır hâle getirilmeli ve en fazla 1 saatlik veri kaybı kabul edilmektedir (Madde 5.7).\n* **Kritik Hata Tanımı ve Çözüm Süresi:** Platformun tamamen durması ya da veri kaybı yaşanması kritik hata olarak kabul edilir; bu hatalara 2 saat içinde müdahale edilir ve hata 8 saat içinde çözülür (Madde 8.3).\n* **Planlı Bakımlar:** Planlı bakımların 23.00-06.00 saatleri arasında yapılması ve en az 3 gün önceden duyurulması gerekmektedir (Madde 8.5).\n* **Yaptırımlar:** Madde 5.9'da belirtilen aylık çalışır durumda olma oranının altında kalınan her ay için sözleşme bedelinin binde 1'i oranında ceza uygulanır (Madde 9.2).",
+   "bulundu": true,
+   "maddeler": [
+    "5.7",
+    "5.9",
+    "8.3",
+    "8.5",
+    "8.6",
+    "9.2"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kesintisiz"
+      },
+      "sonuc": [
+       "8.6",
+       "6.6",
+       "5.7",
+       "9.4",
+       "5.9",
+       "8.4",
+       "8.3",
+       "5.4",
+       "5.2",
+       "5.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kesinti"
+      },
+      "sonuc": [
+       "8.6",
+       "9.4",
+       "6.6",
+       "9.1",
+       "9.3",
+       "5.7",
+       "8.3",
+       "9.2",
+       "8.4",
+       "5.9"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "erişilebilirlik"
+      },
+      "sonuc": [
+       "5.5",
+       "3.5",
+       "3.1",
+       "3.6",
+       "7.3",
+       "4.5",
+       "5.1",
+       "8.2",
+       "5.4",
+       "3.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "uptime"
+      },
+      "sonuc": [
+       "5.9",
+       "8.6",
+       "5.7",
+       "8.2",
+       "8.5",
+       "5.6",
+       "8.3",
+       "3.3",
+       "8.4",
+       "5.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.7",
+        "5.9",
+        "8.3",
+        "8.5",
+        "8.6",
+        "9.2"
+       ]
+      },
+      "sonuc": [
+       "5.7",
+       "5.9",
+       "8.3",
+       "8.5",
+       "8.6",
+       "9.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Sistemin kesintisiz çalışmasıyla ilgili beklentiler ve yaptırımlar şunlardır:\n\n* **Çalışır Durumda Olma Oranı:** Platformun aylık çalışır durumda olma (erişilebilirlik) oranı en az %99,9 olmalıdır (Madde 5.9).\n* **Plansız Kesinti Sınırı:** Bir ay içindeki plansız kesintilerin toplamı 8 saati geçemez (Madde 8.6).\n* **Felaket Durumu:** Felaket durumunda Platform en geç 4 saat içinde yeniden çalışır hâle getirilmeli ve en fazla 1 saatlik veri kaybı kabul edilmektedir (Madde 5.7).\n* **Kritik Hata Tanımı ve Çözüm Süresi:** Platformun tamamen durması ya da veri kaybı yaşanması kritik hata olarak kabul edilir; bu hatalara 2 saat içinde müdahale edilir ve hata 8 saat içinde çözülür (Madde 8.3).\n* **Planlı Bakımlar:** Planlı bakımların 23.00-06.00 saatleri arasında yapılması ve en az 3 gün önceden duyurulması gerekmektedir (Madde 8.5).\n* **Yaptırımlar:** Madde 5.9'da belirtilen aylık çalışır durumda olma oranının altında kalınan her ay için sözleşme bedelinin binde 1'i oranında ceza uygulanır (Madde 9.2).",
+       "bulundu": true,
+       "maddeler": [
+        "5.7",
+        "5.9",
+        "8.3",
+        "8.5",
+        "8.6",
+        "9.2"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 6597,
+    "girdi_token": 6563,
+    "cikti_token": 527
+   }
+  },
+  "D04": {
+   "bulundu": true,
+   "maddeler": [
+    "5.1",
+    "5.2",
+    "10.3"
+   ],
+   "yanit": "- Vatandaş verileri İdarenin veri merkezinde barındırılır ve hiçbir veri yurt dışında tutulamaz (Madde 5.1). Veriler iletim sırasında TLS 1.3 ile, saklanırken ise AES-256 ile şifrelenir (Madde 5.2).\n- İş (sözleşme) bittiğinde, bütün yapılandırma bilgileri 30 gün içinde İdareye devredilir ve Yüklenicide bulunan veriler geri döndürülemez biçimde silinir (Madde 10.3).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "vatandaş verileri"
+      },
+      "sonuc": [
+       "4.1",
+       "3.2",
+       "3.9",
+       "1.1",
+       "4.6",
+       "7.1",
+       "5.2",
+       "10.3",
+       "7.6",
+       "4.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "veri depolama"
+      },
+      "sonuc": [
+       "5.1",
+       "4.7",
+       "4.6",
+       "4.5",
+       "4.4",
+       "4.3",
+       "4.2",
+       "4.1",
+       "5.7",
+       "8.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "verilerin silinmesi"
+      },
+      "sonuc": [
+       "10.3",
+       "5.5",
+       "4.6",
+       "5.2",
+       "7.6",
+       "4.7",
+       "7.1",
+       "4.3",
+       "5.7",
+       "5.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "sözleşme sonunda veriler"
+      },
+      "sonuc": [
+       "10.3",
+       "5.5",
+       "9.3",
+       "10.2",
+       "4.6",
+       "5.2",
+       "9.1",
+       "7.4",
+       "9.2",
+       "9.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.1",
+        "5.2",
+        "10.3"
+       ]
+      },
+      "sonuc": [
+       "5.1",
+       "5.2",
+       "10.3"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "maddeler": [
+        "5.1",
+        "5.2",
+        "10.3"
+       ],
+       "yanit": "- Vatandaş verileri İdarenin veri merkezinde barındırılır ve hiçbir veri yurt dışında tutulamaz (Madde 5.1). Veriler iletim sırasında TLS 1.3 ile, saklanırken ise AES-256 ile şifrelenir (Madde 5.2).\n- İş (sözleşme) bittiğinde, bütün yapılandırma bilgileri 30 gün içinde İdareye devredilir ve Yüklenicide bulunan veriler geri döndürülemez biçimde silinir (Madde 10.3)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 9334,
+    "girdi_token": 8714,
+    "cikti_token": 298
+   }
+  },
+  "D05": {
+   "bulundu": true,
+   "yanit": "Şartnamede yedekleme ve felaket sonrası toparlanma için şu hususlar istenmektedir:\n\n- Veritabanının yedeği günde bir kez alınacak ve bu yedekler farklı bir yerleşkede 90 gün boyunca saklanacaktır (Madde 5.6).\n- Felaket durumunda Platform en geç 4 saat içinde yeniden çalışır hâle getirilecek ve en fazla 1 saatlik veri kaybı kabul edilecektir (Madde 5.7).",
+   "maddeler": [
+    "5.6",
+    "5.7"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "yedekleme"
+      },
+      "sonuc": [
+       "5.6",
+       "4.7",
+       "5.7",
+       "5.2",
+       "8.6",
+       "8.5",
+       "5.1",
+       "5.4",
+       "8.1",
+       "4.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "felaket"
+      },
+      "sonuc": [
+       "5.7",
+       "8.3",
+       "8.6",
+       "9.1",
+       "5.6",
+       "10.1",
+       "9.3",
+       "1.4",
+       "5.9",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "toparlanma"
+      },
+      "sonuc": [
+       "5.7",
+       "1.2",
+       "10.3",
+       "2.4",
+       "5.6",
+       "8.6",
+       "9.1",
+       "8.3",
+       "10.1",
+       "4.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "yanit": "Şartnamede yedekleme ve felaket sonrası toparlanma için şu hususlar istenmektedir:\n\n- Veritabanının yedeği günde bir kez alınacak ve bu yedekler farklı bir yerleşkede 90 gün boyunca saklanacaktır (Madde 5.6).\n- Felaket durumunda Platform en geç 4 saat içinde yeniden çalışır hâle getirilecek ve en fazla 1 saatlik veri kaybı kabul edilecektir (Madde 5.7).",
+       "maddeler": [
+        "5.6",
+        "5.7"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 25891,
+    "girdi_token": 2984,
+    "cikti_token": 208
+   }
+  },
+  "D06": {
+   "yanit": "Performans ve yoğun kullanım için şartnamede yer alan beklentiler şunlardır:\n- Sayfalar yoğun kullanım anlarında makul sürede açılmalıdır (Madde 3.3).\n- Platform aynı anda en az 5.000 kullanıcıya hizmet verebilmelidir (Madde 3.4).\n- Yayına almadan önce 5.000 sanal kullanıcıyla yük testi yapılmalı ve sonuçları İdareye raporlanmalıdır (Madde 6.3).",
+   "maddeler": [
+    "3.3",
+    "3.4",
+    "6.3"
+   ],
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "performans"
+      },
+      "sonuc": [
+       "3.3",
+       "5.9",
+       "6.3",
+       "3.4",
+       "9.1",
+       "5.7",
+       "8.6",
+       "5.4",
+       "8.7",
+       "8.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "yoğun kullanım"
+      },
+      "sonuc": [
+       "3.3",
+       "5.5",
+       "4.7",
+       "3.4",
+       "6.3",
+       "7.2",
+       "7.1",
+       "6.4",
+       "7.5",
+       "4.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Performans ve yoğun kullanım için şartnamede yer alan beklentiler şunlardır:\n- Sayfalar yoğun kullanım anlarında makul sürede açılmalıdır (Madde 3.3).\n- Platform aynı anda en az 5.000 kullanıcıya hizmet verebilmelidir (Madde 3.4).\n- Yayına almadan önce 5.000 sanal kullanıcıyla yük testi yapılmalı ve sonuçları İdareye raporlanmalıdır (Madde 6.3).",
+       "maddeler": [
+        "3.3",
+        "3.4",
+        "6.3"
+       ],
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 4308,
+    "girdi_token": 2326,
+    "cikti_token": 194
+   }
+  },
+  "D07": {
+   "yanit": "Her ay düzenli olarak vermeniz gereken raporlar şunlardır:\n\n1. Önceki aya ait ilerleme raporu, her ayın ilk 5 iş günü içinde İdareye sunulmalıdır (Madde 2.2).\n2. Destek talepleri ve çözüm sürelerini içeren rapor her ay İdareye raporlanmalıdır (Madde 8.7).",
+   "bulundu": true,
+   "maddeler": [
+    "2.2",
+    "8.7"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "rapor"
+      },
+      "sonuc": [
+       "8.7",
+       "4.3",
+       "2.2",
+       "6.3",
+       "2.4",
+       "10.4",
+       "2.5",
+       "9.1",
+       "5.9",
+       "4.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "aylık rapor"
+      },
+      "sonuc": [
+       "8.7",
+       "2.2",
+       "5.9",
+       "4.3",
+       "6.3",
+       "2.4",
+       "8.6",
+       "9.2",
+       "1.2",
+       "8.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "2.2",
+        "8.7"
+       ]
+      },
+      "sonuc": [
+       "2.2",
+       "8.7"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Her ay düzenli olarak vermeniz gereken raporlar şunlardır:\n\n1. Önceki aya ait ilerleme raporu, her ayın ilk 5 iş günü içinde İdareye sunulmalıdır (Madde 2.2).\n2. Destek talepleri ve çözüm sürelerini içeren rapor her ay İdareye raporlanmalıdır (Madde 8.7).",
+       "bulundu": true,
+       "maddeler": [
+        "2.2",
+        "8.7"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 8566,
+    "girdi_token": 4162,
+    "cikti_token": 186
+   }
+  },
+  "D08": {
+   "yanit": "Engelli kullanıcılar için şartnamede yer alan düzenlemeler şunlardır:\n\n- Arayüz WCAG 2.2 AA düzeyine uygun olmalı ve ekran okuyucularla kullanılabilmelidir (Madde 3.5).\n- Yüklenici, Türkçe kullanım kılavuzunun yanı sıra altyazılı ve işaret dili çevirili anlatım videoları hazırlamakla yükümlüdür (Madde 7.3).",
+   "bulundu": true,
+   "maddeler": [
+    "3.5",
+    "7.3"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "engelli"
+      },
+      "sonuc": [
+       "3.5",
+       "7.3",
+       "9.1",
+       "5.1",
+       "4.4",
+       "3.2",
+       "8.6",
+       "3.9",
+       "5.9",
+       "3.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "engelliler"
+      },
+      "sonuc": [
+       "3.5",
+       "7.3",
+       "4.4",
+       "4.2",
+       "3.2",
+       "9.1",
+       "3.9",
+       "4.5",
+       "5.1",
+       "4.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "erişilebilirlik"
+      },
+      "sonuc": [
+       "5.5",
+       "3.5",
+       "3.1",
+       "3.6",
+       "7.3",
+       "4.5",
+       "5.1",
+       "8.2",
+       "5.4",
+       "3.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Engelli kullanıcılar için şartnamede yer alan düzenlemeler şunlardır:\n\n- Arayüz WCAG 2.2 AA düzeyine uygun olmalı ve ekran okuyucularla kullanılabilmelidir (Madde 3.5).\n- Yüklenici, Türkçe kullanım kılavuzunun yanı sıra altyazılı ve işaret dili çevirili anlatım videoları hazırlamakla yükümlüdür (Madde 7.3).",
+       "bulundu": true,
+       "maddeler": [
+        "3.5",
+        "7.3"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3049,
+    "girdi_token": 2817,
+    "cikti_token": 201
+   }
+  },
+  "D09": {
+   "maddeler": [
+    "8.3",
+    "6.5",
+    "5.4"
+   ],
+   "bulundu": true,
+   "yanit": "Şartnameye göre kritik hata, platformun tamamen durması ya da veri kaybı yaşanmasıdır (Madde 8.3). \n\nKritik hatanın etkilediği veya ilgili olduğu konular şunlardır:\n- **Bakım ve Destek:** Kritik hatalara 7/24 ulaşılarak 2 saat içinde müdahale edilir ve 8 saat içinde çözülür (Madde 8.2, Madde 8.3).\n- **Kullanıcı Kabul Testleri:** Kullanıcı kabul testi sonunda açık kritik hata kalmamış olması geçici kabul için şarttır (Madde 6.5).\n- **Canlıya Geçiş ve Güvenlik:** Sızma testi sonucunda tespit edilen kritik ve yüksek seviyeli bulgular kapatılmadan canlıya geçilemez (Madde 5.4).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kritik hata"
+      },
+      "sonuc": [
+       "8.3",
+       "6.5",
+       "8.4",
+       "5.4",
+       "8.2",
+       "5.7",
+       "4.3",
+       "6.7",
+       "8.6",
+       "9.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kritik"
+      },
+      "sonuc": [
+       "8.4",
+       "8.3",
+       "6.5",
+       "5.4",
+       "8.2",
+       "6.2",
+       "9.1",
+       "10.1",
+       "9.3",
+       "7.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "hata tanımı"
+      },
+      "sonuc": [
+       "8.3",
+       "6.5",
+       "4.3",
+       "8.4",
+       "6.7",
+       "8.6",
+       "5.7",
+       "1.3",
+       "1.5",
+       "8.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "8.3",
+        "6.5",
+        "5.4"
+       ],
+       "bulundu": true,
+       "yanit": "Şartnameye göre kritik hata, platformun tamamen durması ya da veri kaybı yaşanmasıdır (Madde 8.3). \n\nKritik hatanın etkilediği veya ilgili olduğu konular şunlardır:\n- **Bakım ve Destek:** Kritik hatalara 7/24 ulaşılarak 2 saat içinde müdahale edilir ve 8 saat içinde çözülür (Madde 8.2, Madde 8.3).\n- **Kullanıcı Kabul Testleri:** Kullanıcı kabul testi sonunda açık kritik hata kalmamış olması geçici kabul için şarttır (Madde 6.5).\n- **Canlıya Geçiş ve Güvenlik:** Sızma testi sonucunda tespit edilen kritik ve yüksek seviyeli bulgular kapatılmadan canlıya geçilemez (Madde 5.4)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 6113,
+    "girdi_token": 2900,
+    "cikti_token": 292
+   }
+  },
+  "D10": {
+   "maddeler": [
+    "2.6"
+   ],
+   "bulundu": true,
+   "yanit": "Şartnameye göre işin bir kısmı ancak İdarenin yazılı izniyle alt yükleniciye devredilebilir (Madde 2.6).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "onay"
+      },
+      "sonuc": [
+       "9.4",
+       "10.5",
+       "10.4",
+       "5.4",
+       "3.9",
+       "9.1",
+       "6.3",
+       "2.1",
+       "10.1",
+       "5.9"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "izin"
+      },
+      "sonuc": [
+       "2.6",
+       "10.1",
+       "5.1",
+       "8.6",
+       "4.6",
+       "3.9",
+       "3.2",
+       "10.4",
+       "1.1",
+       "2.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "idare onay"
+      },
+      "sonuc": [
+       "10.1",
+       "2.6",
+       "8.7",
+       "6.1",
+       "2.1",
+       "1.3",
+       "6.3",
+       "5.1",
+       "9.3",
+       "2.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "idareden izin"
+      },
+      "sonuc": [
+       "10.1",
+       "2.6",
+       "5.1",
+       "9.3",
+       "5.8",
+       "2.1",
+       "1.3",
+       "6.1",
+       "8.7",
+       "1.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "alt yüklenici"
+      },
+      "sonuc": [
+       "2.6",
+       "9.1",
+       "8.7",
+       "7.3",
+       "3.7",
+       "1.5",
+       "1.3",
+       "10.2",
+       "8.1",
+       "2.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "2.6"
+       ],
+       "bulundu": true,
+       "yanit": "Şartnameye göre işin bir kısmı ancak İdarenin yazılı izniyle alt yükleniciye devredilebilir (Madde 2.6)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 5593,
+    "girdi_token": 6553,
+    "cikti_token": 176
+   }
+  },
+  "D11": {
+   "maddeler": [
+    "9.1",
+    "9.2",
+    "9.3"
+   ],
+   "bulundu": true,
+   "yanit": "Şartnameye göre para kesintisi (ceza) uygulanacak durumlar ve bunların sonuçları şunlardır:\n\n1. **Teslim Gecikmesi:** Teslimi geciken her gün için sözleşme bedelinin binde 5'i kesilir (Madde 9.1).\n2. **Çalışır Durumda Olma Oranı Düşüklüğü:** Platformun aylık çalışır durumda olma oranının (Madde 5.9) altında kalınan her ay için sözleşme bedelinin binde 1'i oranında ceza uygulanır (Madde 9.2).\n\n**Sonucu:** Kesilen ceza tutarlarının toplamı sözleşme bedelinin %20'sini aşarsa, İdare sözleşmeyi feshedebilir (Madde 9.3).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kesinti"
+      },
+      "sonuc": [
+       "8.6",
+       "9.4",
+       "6.6",
+       "9.1",
+       "9.3",
+       "5.7",
+       "8.3",
+       "9.2",
+       "8.4",
+       "5.9"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ceza"
+      },
+      "sonuc": [
+       "9.2",
+       "9.3",
+       "9.1",
+       "9.4",
+       "10.1",
+       "10.4",
+       "1.4",
+       "5.1",
+       "10.5",
+       "1.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ödeme"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.3",
+       "9.2",
+       "10.1",
+       "4.5",
+       "10.4",
+       "8.1",
+       "4.7",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "9.1",
+        "9.2",
+        "9.3"
+       ],
+       "bulundu": true,
+       "yanit": "Şartnameye göre para kesintisi (ceza) uygulanacak durumlar ve bunların sonuçları şunlardır:\n\n1. **Teslim Gecikmesi:** Teslimi geciken her gün için sözleşme bedelinin binde 5'i kesilir (Madde 9.1).\n2. **Çalışır Durumda Olma Oranı Düşüklüğü:** Platformun aylık çalışır durumda olma oranının (Madde 5.9) altında kalınan her ay için sözleşme bedelinin binde 1'i oranında ceza uygulanır (Madde 9.2).\n\n**Sonucu:** Kesilen ceza tutarlarının toplamı sözleşme bedelinin %20'sini aşarsa, İdare sözleşmeyi feshedebilir (Madde 9.3)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 5145,
+    "girdi_token": 2886,
+    "cikti_token": 287
+   }
+  },
+  "D12": {
+   "yanit": "Gizlilikle ilgili yükümlülüklerimiz şunlardır:\n- Projede çalışacak herkes, işe başlamadan önce gizlilik taahhütnamesi imzalamak zorundadır (Madde 10.5).\n- Yüklenici, iş kapsamında öğrendiği bilgileri sözleşme bittikten sonra dahi 5 yıl boyunca kimseyle paylaşamaz (Madde 10.2).",
+   "bulundu": true,
+   "maddeler": [
+    "10.2",
+    "10.5"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "gizlilik"
+      },
+      "sonuc": [
+       "10.5",
+       "10.1",
+       "10.2",
+       "10.4",
+       "10.3",
+       "4.6",
+       "5.2",
+       "4.7",
+       "5.5",
+       "5.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "gizli bilgi"
+      },
+      "sonuc": [
+       "10.2",
+       "10.5",
+       "10.3",
+       "10.1",
+       "10.4",
+       "2.3",
+       "5.2",
+       "4.6",
+       "5.1",
+       "4.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "sır"
+      },
+      "sonuc": [
+       "10.1",
+       "10.2",
+       "10.5",
+       "10.4",
+       "5.2",
+       "10.3",
+       "5.6",
+       "8.6",
+       "5.4",
+       "5.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "mahremiyet"
+      },
+      "sonuc": [
+       "10.1",
+       "10.5",
+       "10.2",
+       "10.4",
+       "4.6",
+       "5.2",
+       "5.4",
+       "5.1",
+       "10.3",
+       "5.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "10.2",
+        "10.5"
+       ]
+      },
+      "sonuc": [
+       "10.2",
+       "10.5"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Gizlilikle ilgili yükümlülüklerimiz şunlardır:\n- Projede çalışacak herkes, işe başlamadan önce gizlilik taahhütnamesi imzalamak zorundadır (Madde 10.5).\n- Yüklenici, iş kapsamında öğrendiği bilgileri sözleşme bittikten sonra dahi 5 yıl boyunca kimseyle paylaşamaz (Madde 10.2).",
+       "bulundu": true,
+       "maddeler": [
+        "10.2",
+        "10.5"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 4574,
+    "girdi_token": 6355,
+    "cikti_token": 245
+   }
+  },
+  "D13": {
+   "maddeler": [
+    "5.4",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "4.6"
+   ],
+   "yanit": "Canlıya (yayına) çıkmadan önce yapılması gereken testler şunlardır:\n\n- **Sızma Testi:** Canlıya geçişten önce bağımsız bir kuruluşa sızma testi yaptırılır ve kritik ile yüksek seviyeli bulgular kapatılmadan canlıya geçilemez (Madde 5.4). Ayrıca test ortamlarında gerçek kişisel veri kullanılamaz (Madde 4.6).\n- **Yük Testi:** Yayına almadan önce 5.000 sanal kullanıcıyla yük testi yapılır ve sonuçları İdareye raporlanır (Madde 6.3).\n- **Birim Testleri:** Birim testlerinin kod kapsamı en az %80 olmalıdır (Madde 6.2).\n- **Kullanıcı Kabul Testi (KUT):** En az 20 belediye personelinin katılımıyla 10 iş günü süren kullanıcı kabul testi uygulanır (Madde 6.4). Bu testin sonucunda açık kritik hata kalmamış olmalıdır (Madde 6.5).",
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "canlıya çıkma test"
+      },
+      "sonuc": [
+       "5.4",
+       "6.1",
+       "6.2",
+       "6.3",
+       "6.5",
+       "6.6",
+       "6.4",
+       "6.7",
+       "4.6",
+       "3.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "canlı ortama geçiş testleri"
+      },
+      "sonuc": [
+       "5.4",
+       "6.2",
+       "4.6",
+       "6.3",
+       "10.4",
+       "6.5",
+       "6.1",
+       "6.4",
+       "6.6",
+       "7.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kabul testleri devreye alma"
+      },
+      "sonuc": [
+       "6.6",
+       "6.5",
+       "6.2",
+       "6.7",
+       "6.1",
+       "6.4",
+       "6.3",
+       "7.2",
+       "10.3",
+       "7.5"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "5.4",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "4.6"
+       ],
+       "yanit": "Canlıya (yayına) çıkmadan önce yapılması gereken testler şunlardır:\n\n- **Sızma Testi:** Canlıya geçişten önce bağımsız bir kuruluşa sızma testi yaptırılır ve kritik ile yüksek seviyeli bulgular kapatılmadan canlıya geçilemez (Madde 5.4). Ayrıca test ortamlarında gerçek kişisel veri kullanılamaz (Madde 4.6).\n- **Yük Testi:** Yayına almadan önce 5.000 sanal kullanıcıyla yük testi yapılır ve sonuçları İdareye raporlanır (Madde 6.3).\n- **Birim Testleri:** Birim testlerinin kod kapsamı en az %80 olmalıdır (Madde 6.2).\n- **Kullanıcı Kabul Testi (KUT):** En az 20 belediye personelinin katılımıyla 10 iş günü süren kullanıcı kabul testi uygulanır (Madde 6.4). Bu testin sonucunda açık kritik hata kalmamış olmalıdır (Madde 6.5).",
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 31876,
+    "girdi_token": 2691,
+    "cikti_token": 372
+   }
+  },
+  "D14": {
+   "yanit": "Şartnamede Türkçe olması zorunlu tutulan tek çıktı, Yüklenicinin hazırlayacağı Türkçe kullanım kılavuzudur (Madde 7.3). \n\nAyrıca arayüzün Türkçe ve İngilizce dillerinde sunulacağı belirtilmiştir (Madde 3.6).",
+   "maddeler": [
+    "7.3"
+   ],
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "Türkçe"
+      },
+      "sonuc": [
+       "3.6",
+       "7.3",
+       "10.1",
+       "5.2",
+       "9.1",
+       "5.1",
+       "4.7",
+       "8.1",
+       "5.6",
+       "4.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "dil"
+      },
+      "sonuc": [
+       "10.1",
+       "10.4",
+       "5.1",
+       "9.1",
+       "10.5",
+       "5.2",
+       "4.6",
+       "7.3",
+       "5.6",
+       "3.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "çıktı"
+      },
+      "sonuc": [
+       "10.4",
+       "6.3",
+       "9.1",
+       "10.1",
+       "5.5",
+       "5.4",
+       "3.1",
+       "4.3",
+       "3.6",
+       "5.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "rapor"
+      },
+      "sonuc": [
+       "8.7",
+       "4.3",
+       "2.2",
+       "6.3",
+       "2.4",
+       "10.4",
+       "2.5",
+       "9.1",
+       "5.9",
+       "4.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "doküman"
+      },
+      "sonuc": [
+       "7.2",
+       "7.6",
+       "7.4",
+       "7.3",
+       "7.5",
+       "7.1",
+       "10.4",
+       "4.5",
+       "3.2",
+       "5.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Şartnamede Türkçe olması zorunlu tutulan tek çıktı, Yüklenicinin hazırlayacağı Türkçe kullanım kılavuzudur (Madde 7.3). \n\nAyrıca arayüzün Türkçe ve İngilizce dillerinde sunulacağı belirtilmiştir (Madde 3.6).",
+       "maddeler": [
+        "7.3"
+       ],
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 7656,
+    "girdi_token": 7999,
+    "cikti_token": 201
+   }
+  },
+  "D15": {
+   "bulundu": true,
+   "yanit": "Kaynak kodla ilgili olarak:\n- Yüklenici, her sürümün kaynak kodunu sürüm tarihinde İdarenin kod deposuna yüklemek zorundadır (Madde 3.7).\n- Platformun bütün fikri hakları ve kodları İdareye aittir (Madde 10.1).",
+   "maddeler": [
+    "3.7",
+    "10.1"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kaynak kod"
+      },
+      "sonuc": [
+       "3.7",
+       "6.2",
+       "10.1",
+       "3.6",
+       "5.6",
+       "3.1",
+       "3.9",
+       "10.5",
+       "5.1",
+       "1.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kod"
+      },
+      "sonuc": [
+       "6.2",
+       "3.7",
+       "10.1",
+       "4.1",
+       "1.3",
+       "5.1",
+       "3.1",
+       "5.2",
+       "1.1",
+       "5.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "fikri mülkiyet"
+      },
+      "sonuc": [
+       "10.1",
+       "10.5",
+       "10.4",
+       "10.2",
+       "4.6",
+       "5.1",
+       "1.2",
+       "4.5",
+       "5.2",
+       "4.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "telif"
+      },
+      "sonuc": [
+       "10.1",
+       "10.4",
+       "9.1",
+       "5.6",
+       "8.3",
+       "1.2",
+       "5.1",
+       "4.7",
+       "5.2",
+       "5.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "3.7",
+        "10.1"
+       ]
+      },
+      "sonuc": [
+       "3.7",
+       "10.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "yanit": "Kaynak kodla ilgili olarak:\n- Yüklenici, her sürümün kaynak kodunu sürüm tarihinde İdarenin kod deposuna yüklemek zorundadır (Madde 3.7).\n- Platformun bütün fikri hakları ve kodları İdareye aittir (Madde 10.1).",
+       "maddeler": [
+        "3.7",
+        "10.1"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 17538,
+    "girdi_token": 6023,
+    "cikti_token": 224
+   }
+  },
+  "D16": {
+   "bulundu": true,
+   "yanit": "Hatalara müdahale süreleri hata türüne göre değişiklik göstermektedir:\n- Platformun tamamen durması veya veri kaybı yaşanması gibi kritik hatalara 2 saat içinde müdahale edilir ve hata 8 saat içinde çözülür (Madde 8.3).\n- Kritik olmayan hatalara ise en kısa sürede müdahale edilir (Madde 8.4).",
+   "maddeler": [
+    "8.3",
+    "8.4"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "müdahale"
+      },
+      "sonuc": [
+       "8.4",
+       "8.3",
+       "5.4",
+       "8.6",
+       "4.4",
+       "9.1",
+       "10.1",
+       "4.7",
+       "4.1",
+       "10.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "hata"
+      },
+      "sonuc": [
+       "8.3",
+       "6.5",
+       "4.3",
+       "8.4",
+       "5.7",
+       "8.6",
+       "8.2",
+       "10.1",
+       "5.1",
+       "9.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "arıza"
+      },
+      "sonuc": [
+       "8.6",
+       "8.3",
+       "8.4",
+       "5.7",
+       "8.2",
+       "8.1",
+       "6.7",
+       "1.5",
+       "8.5",
+       "9.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "süre"
+      },
+      "sonuc": [
+       "1.4",
+       "1.2",
+       "8.6",
+       "8.1",
+       "4.7",
+       "10.3",
+       "8.3",
+       "8.7",
+       "8.2",
+       "5.5"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "yanit": "Hatalara müdahale süreleri hata türüne göre değişiklik göstermektedir:\n- Platformun tamamen durması veya veri kaybı yaşanması gibi kritik hatalara 2 saat içinde müdahale edilir ve hata 8 saat içinde çözülür (Madde 8.3).\n- Kritik olmayan hatalara ise en kısa sürede müdahale edilir (Madde 8.4).",
+       "maddeler": [
+        "8.3",
+        "8.4"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 5112,
+    "girdi_token": 3374,
+    "cikti_token": 207
+   }
+  },
+  "D17": {
+   "yanit": "Güvenlik ihlallerini öğrendiğiniz andan itibaren 24 saat içinde İdareye bildirmeniz gerekir (Madde 5.8). Yüksek seviyeli riskler ise 1 iş günü içinde İdareye bildirilmelidir (Madde 2.5).",
+   "maddeler": [
+    "5.8",
+    "2.5"
+   ],
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "güvenlik ihlali"
+      },
+      "sonuc": [
+       "5.8",
+       "5.3",
+       "5.1",
+       "5.4",
+       "5.5",
+       "5.2",
+       "5.7",
+       "5.6",
+       "5.9",
+       "8.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "yüksek risk"
+      },
+      "sonuc": [
+       "2.5",
+       "5.4",
+       "8.3",
+       "5.7",
+       "8.4",
+       "5.9",
+       "8.6",
+       "5.1",
+       "10.5",
+       "5.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "bildirim süre"
+      },
+      "sonuc": [
+       "5.8",
+       "1.4",
+       "2.5",
+       "8.5",
+       "1.2",
+       "3.9",
+       "4.7",
+       "1.5",
+       "8.6",
+       "8.7"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Güvenlik ihlallerini öğrendiğiniz andan itibaren 24 saat içinde İdareye bildirmeniz gerekir (Madde 5.8). Yüksek seviyeli riskler ise 1 iş günü içinde İdareye bildirilmelidir (Madde 2.5).",
+       "maddeler": [
+        "5.8",
+        "2.5"
+       ],
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3740,
+    "girdi_token": 2961,
+    "cikti_token": 166
+   }
+  },
+  "D18": {
+   "bulundu": true,
+   "yanit": "Ödemeler şu aşamalarda ve oranlarda yapılır:\n\n1. **Proje planının onayı aşaması:** Sözleşme bedelinin %30'u ödenir (Madde 9.4). Bu aşamaya ulaşmak için, işe başlama tarihinden itibaren 15 gün içinde ayrıntılı proje planının İdarenin onayına sunulması gerekir (Madde 2.1).\n2. **Geçici kabul aşaması:** Sözleşme bedelinin %50'si ödenir (Madde 9.4). Bu aşamaya ulaşmak için kullanıcı kabul testlerinin yapılması ve testler sonucunda açık kritik hata kalmamış olması gerekir (Madde 6.5).\n3. **Kesin kabul aşaması:** Sözleşme bedelinin %20'si ödenir (Madde 9.4). Bu aşamaya geçici kabulden 6 ay sonra ulaşılır (Madde 6.6).",
+   "maddeler": [
+    "2.1",
+    "6.5",
+    "6.6",
+    "9.4"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ödeme"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.3",
+       "9.2",
+       "10.1",
+       "4.5",
+       "10.4",
+       "8.1",
+       "4.7",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "hakediş"
+      },
+      "sonuc": [
+       "9.4",
+       "9.1",
+       "2.2",
+       "9.3",
+       "9.2",
+       "10.1",
+       "1.5",
+       "2.1",
+       "8.7",
+       "1.2"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ödeme aşamaları"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.3",
+       "9.2",
+       "10.1",
+       "4.7",
+       "1.2",
+       "5.4",
+       "7.2",
+       "10.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "geçici kabul kesin kabul proje planı onay"
+      },
+      "sonuc": [
+       "9.4",
+       "6.6",
+       "2.1",
+       "6.1",
+       "6.5",
+       "7.2",
+       "7.5",
+       "8.1",
+       "6.7",
+       "10.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "9.4",
+        "2.1",
+        "6.5",
+        "6.6"
+       ]
+      },
+      "sonuc": [
+       "9.4",
+       "2.1",
+       "6.5",
+       "6.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "yanit": "Ödemeler şu aşamalarda ve oranlarda yapılır:\n\n1. **Proje planının onayı aşaması:** Sözleşme bedelinin %30'u ödenir (Madde 9.4). Bu aşamaya ulaşmak için, işe başlama tarihinden itibaren 15 gün içinde ayrıntılı proje planının İdarenin onayına sunulması gerekir (Madde 2.1).\n2. **Geçici kabul aşaması:** Sözleşme bedelinin %50'si ödenir (Madde 9.4). Bu aşamaya ulaşmak için kullanıcı kabul testlerinin yapılması ve testler sonucunda açık kritik hata kalmamış olması gerekir (Madde 6.5).\n3. **Kesin kabul aşaması:** Sözleşme bedelinin %20'si ödenir (Madde 9.4). Bu aşamaya geçici kabulden 6 ay sonra ulaşılır (Madde 6.6).",
+       "maddeler": [
+        "2.1",
+        "6.5",
+        "6.6",
+        "9.4"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 32988,
+    "girdi_token": 8464,
+    "cikti_token": 395
+   }
+  },
+  "D19": {
+   "yanit": "Mevcut sistemdeki yaklaşık 1,2 milyon başvuru kaydının Platforma taşınması gerekmektedir (Madde 4.2). Veri aktarımı tamamlandığında kayıt sayıları ile örneklem kontrollerini içeren bir rapor hazırlanmalı ve hatalı kayıt oranı binde 1'i geçmemelidir (Madde 4.3).",
+   "maddeler": [
+    "4.2",
+    "4.3"
+   ],
+   "bulundu": true,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "eski sistem"
+      },
+      "sonuc": [
+       "4.4",
+       "4.2",
+       "7.6",
+       "6.3",
+       "7.2",
+       "3.1",
+       "5.9",
+       "4.7",
+       "5.5",
+       "10.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "veri taşıma"
+      },
+      "sonuc": [
+       "5.1",
+       "4.2",
+       "4.6",
+       "4.3",
+       "4.7",
+       "4.4",
+       "4.5",
+       "4.1",
+       "5.7",
+       "8.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kayıtların taşınması"
+      },
+      "sonuc": [
+       "4.3",
+       "4.2",
+       "4.7",
+       "5.1",
+       "5.5",
+       "10.4",
+       "5.6",
+       "3.1",
+       "4.4",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "yanit": "Mevcut sistemdeki yaklaşık 1,2 milyon başvuru kaydının Platforma taşınması gerekmektedir (Madde 4.2). Veri aktarımı tamamlandığında kayıt sayıları ile örneklem kontrollerini içeren bir rapor hazırlanmalı ve hatalı kayıt oranı binde 1'i geçmemelidir (Madde 4.3).",
+       "maddeler": [
+        "4.2",
+        "4.3"
+       ],
+       "bulundu": true
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 6057,
+    "girdi_token": 2788,
+    "cikti_token": 184
+   }
+  },
+  "D20": {
+   "bulundu": true,
+   "maddeler": [
+    "4.1",
+    "5.3"
+   ],
+   "yanit": "Kimlik doğrulama ve giriş güvenliği için şartnamede şu hususlar yer almaktadır:\n\n* Vatandaş girişi merkezi kimlik doğrulama servisi üzerinden yapılacaktır (Madde 4.1).\n* Yönetici hesaplarına çok faktörlü kimlik doğrulama ile giriş sağlanacaktır (Madde 5.3).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kimlik doğrulama"
+      },
+      "sonuc": [
+       "5.3",
+       "4.1",
+       "5.4",
+       "10.1",
+       "4.5",
+       "5.5",
+       "4.7",
+       "5.2",
+       "5.1",
+       "10.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "giriş güvenliği"
+      },
+      "sonuc": [
+       "4.1",
+       "5.3",
+       "5.5",
+       "5.1",
+       "5.8",
+       "5.4",
+       "5.2",
+       "5.9",
+       "5.6",
+       "5.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "parola şifre"
+      },
+      "sonuc": [
+       "5.2",
+       "10.1",
+       "5.3",
+       "3.6",
+       "10.5",
+       "5.5",
+       "3.1",
+       "10.4",
+       "5.4",
+       "4.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "giriş"
+      },
+      "sonuc": [
+       "4.1",
+       "10.5",
+       "3.6",
+       "10.1",
+       "5.4",
+       "4.2",
+       "7.2",
+       "6.3",
+       "1.1",
+       "3.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": true,
+       "maddeler": [
+        "4.1",
+        "5.3"
+       ],
+       "yanit": "Kimlik doğrulama ve giriş güvenliği için şartnamede şu hususlar yer almaktadır:\n\n* Vatandaş girişi merkezi kimlik doğrulama servisi üzerinden yapılacaktır (Madde 4.1).\n* Yönetici hesaplarına çok faktörlü kimlik doğrulama ile giriş sağlanacaktır (Madde 5.3)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 9503,
+    "girdi_token": 5456,
+    "cikti_token": 204
+   }
+  },
+  "Y1": {
+   "maddeler": [
+    "9.4"
+   ],
+   "bulundu": true,
+   "yanit": "Şartnamede işe başlarken avans ödeneceğine dair bir hüküm bulunmamaktadır. Ödemelerin şekli Madde 9.4'te düzenlenmiştir ve buna göre sözleşme bedelinin %30'u proje planının onayında, %50'si geçici kabulde, %20'si ise kesin kabulde ödenecektir (Madde 9.4).",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "avans"
+      },
+      "sonuc": [
+       "3.1",
+       "5.9",
+       "5.4",
+       "5.1",
+       "5.6",
+       "4.2",
+       "3.6",
+       "5.5",
+       "3.5",
+       "5.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "avans ödemesi"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.2",
+       "9.3",
+       "2.2",
+       "8.5",
+       "4.2",
+       "8.1",
+       "2.1",
+       "8.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ön ödeme"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.2",
+       "9.3",
+       "2.2",
+       "10.1",
+       "7.2",
+       "10.5",
+       "6.3",
+       "8.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ödeme"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.3",
+       "9.2",
+       "10.1",
+       "4.5",
+       "10.4",
+       "8.1",
+       "4.7",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [
+        "9.4"
+       ],
+       "bulundu": true,
+       "yanit": "Şartnamede işe başlarken avans ödeneceğine dair bir hüküm bulunmamaktadır. Ödemelerin şekli Madde 9.4'te düzenlenmiştir ve buna göre sözleşme bedelinin %30'u proje planının onayında, %50'si geçici kabulde, %20'si ise kesin kabulde ödenecektir (Madde 9.4)."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3433,
+    "girdi_token": 5600,
+    "cikti_token": 211
+   }
+  },
+  "Y2": {
+   "bulundu": false,
+   "yanit": "Şartnamede bu konuda bir madde bulamadım.",
+   "maddeler": [],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "servis"
+      },
+      "sonuc": [
+       "4.5",
+       "4.1",
+       "8.2",
+       "8.6",
+       "8.5",
+       "8.4",
+       "8.3",
+       "3.9",
+       "8.1",
+       "7.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "yemek"
+      },
+      "sonuc": [
+       "9.1",
+       "10.1",
+       "5.6",
+       "4.2",
+       "5.1",
+       "8.1",
+       "4.1",
+       "8.2",
+       "6.3",
+       "8.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ulaşım"
+      },
+      "sonuc": [
+       "8.2",
+       "5.1",
+       "4.2",
+       "10.1",
+       "5.2",
+       "10.4",
+       "5.5",
+       "3.1",
+       "4.1",
+       "4.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "personel"
+      },
+      "sonuc": [
+       "2.3",
+       "7.1",
+       "6.4",
+       "7.6",
+       "10.5",
+       "5.1",
+       "4.6",
+       "5.3",
+       "8.2",
+       "7.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": false,
+       "yanit": "Şartnamede bu konuda bir madde bulamadım.",
+       "maddeler": []
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 4689,
+    "girdi_token": 4995,
+    "cikti_token": 123
+   }
+  },
+  "Y3": {
+   "maddeler": [],
+   "yanit": "Şartnamede bu konuda bir madde bulamadım.",
+   "bulundu": false,
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "sosyal medya"
+      },
+      "sonuc": [
+       "10.1",
+       "4.4",
+       "3.2",
+       "3.9",
+       "3.1",
+       "4.7",
+       "5.1",
+       "4.2",
+       "8.2",
+       "4.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "sosyal medya hesapları"
+      },
+      "sonuc": [
+       "5.3",
+       "10.1",
+       "3.1",
+       "4.4",
+       "4.7",
+       "4.1",
+       "3.9",
+       "3.2",
+       "5.1",
+       "4.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "medya yönetimi"
+      },
+      "sonuc": [
+       "7.6",
+       "5.3",
+       "2.4",
+       "2.1",
+       "2.3",
+       "10.1",
+       "2.6",
+       "8.2",
+       "2.2",
+       "3.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [],
+       "yanit": "Şartnamede bu konuda bir madde bulamadım.",
+       "bulundu": false
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 7589,
+    "girdi_token": 2776,
+    "cikti_token": 108
+   }
+  },
+  "Y4": {
+   "bulundu": false,
+   "yanit": "Şartnamede bu konuda bir madde bulamadım. Döviz kuru değişimi veya fiyat farkı ödenmesine ilişkin herhangi bir düzenleme şartnamede yer almamaktadır.",
+   "maddeler": [],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "fiyat farkı"
+      },
+      "sonuc": [
+       "9.1",
+       "9.2",
+       "1.5",
+       "10.1",
+       "8.4",
+       "8.6",
+       "1.2",
+       "8.3",
+       "9.4",
+       "4.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "döviz kuru"
+      },
+      "sonuc": [
+       "9.1",
+       "9.2",
+       "9.4",
+       "6.2",
+       "1.4",
+       "5.2",
+       "3.6",
+       "10.1",
+       "4.4",
+       "5.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kur farkı"
+      },
+      "sonuc": [
+       "9.1",
+       "9.2",
+       "1.5",
+       "10.1",
+       "9.4",
+       "8.3",
+       "8.4",
+       "4.7",
+       "1.4",
+       "4.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kur"
+      },
+      "sonuc": [
+       "4.2",
+       "5.1",
+       "6.3",
+       "5.6",
+       "9.1",
+       "5.4",
+       "4.4",
+       "9.4",
+       "9.3",
+       "6.1"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "ödeme"
+      },
+      "sonuc": [
+       "9.1",
+       "9.4",
+       "9.3",
+       "9.2",
+       "10.1",
+       "4.5",
+       "10.4",
+       "8.1",
+       "4.7",
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "bulundu": false,
+       "yanit": "Şartnamede bu konuda bir madde bulamadım. Döviz kuru değişimi veya fiyat farkı ödenmesine ilişkin herhangi bir düzenleme şartnamede yer almamaktadır.",
+       "maddeler": []
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 20472,
+    "girdi_token": 6080,
+    "cikti_token": 173
+   }
+  },
+  "Y5": {
+   "maddeler": [],
+   "bulundu": false,
+   "yanit": "Şartnamede bu konuda bir madde bulamadım.",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "drone"
+      },
+      "sonuc": [
+       "10.1",
+       "10.4",
+       "5.1",
+       "5.2",
+       "9.1",
+       "5.6",
+       "10.5",
+       "2.4",
+       "5.5",
+       "4.7"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "hava çekimi"
+      },
+      "sonuc": [
+       "3.1",
+       "9.1",
+       "4.5",
+       "3.6",
+       "10.5",
+       "10.4",
+       "7.4",
+       "3.9",
+       "10.1",
+       "7.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "insansız hava aracı"
+      },
+      "sonuc": [
+       "10.1",
+       "9.1",
+       "5.1",
+       "3.1",
+       "5.7",
+       "4.5",
+       "3.6",
+       "8.6",
+       "5.6",
+       "5.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "kamera"
+      },
+      "sonuc": [
+       "5.6",
+       "4.5",
+       "5.1",
+       "8.1",
+       "5.2",
+       "3.1",
+       "4.7",
+       "1.2",
+       "10.1",
+       "3.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "video"
+      },
+      "sonuc": [
+       "7.3",
+       "5.1",
+       "4.2",
+       "10.1",
+       "9.1",
+       "6.3",
+       "5.6",
+       "10.5",
+       "5.2",
+       "2.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "yanit_sun",
+      "girdi": {
+       "maddeler": [],
+       "bulundu": false,
+       "yanit": "Şartnamede bu konuda bir madde bulamadım."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 6632,
+    "girdi_token": 5879,
+    "cikti_token": 147
+   }
+  },
+  "U01": {
+   "gerekce": "Madde 2.1 gereğince yüklenicinin işe başlama tarihinden itibaren 15 gün içinde ayrıntılı proje planını İdarenin onayına sunması gerekmektedir. Ekip, işe başladıktan 11 gün sonra (15 günlük süreyi aşmadan) planı bütün ayrıntılarıyla İdarenin onayına sunduğunu belirtmiştir. Tüm koşullar karşılanmaktadır.",
+   "eksikler": [],
+   "maddeler": [
+    "2.1"
+   ],
+   "oneriler": [],
+   "idareye_soru": "",
+   "durum": "karsiliyor",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "2.1"
+       ]
+      },
+      "sonuc": [
+       "2.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Madde 2.1 gereğince yüklenicinin işe başlama tarihinden itibaren 15 gün içinde ayrıntılı proje planını İdarenin onayına sunması gerekmektedir. Ekip, işe başladıktan 11 gün sonra (15 günlük süreyi aşmadan) planı bütün ayrıntılarıyla İdarenin onayına sunduğunu belirtmiştir. Tüm koşullar karşılanmaktadır.",
+       "eksikler": [],
+       "maddeler": [
+        "2.1"
+       ],
+       "oneriler": [],
+       "idareye_soru": "",
+       "durum": "karsiliyor"
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1641,
+    "girdi_token": 1791,
+    "cikti_token": 166
+   }
+  },
+  "U02": {
+   "gerekce": "Madde 3.6 arayüzün Türkçe ve İngilizce dillerinde sunulmasını şart koşmaktadır. Ekip, arayüzün tamamının Türkçe ve İngilizce olarak hazırlandığını ve dil seçiminin her sayfada çalıştığını belirtmiştir. Şartnamedeki bu koşul eksiksiz şekilde karşılanmıştır.",
+   "durum": "karsiliyor",
+   "oneriler": [],
+   "eksikler": [],
+   "idareye_soru": "",
+   "maddeler": [
+    "3.6"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "3.6"
+       ]
+      },
+      "sonuc": [
+       "3.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Madde 3.6 arayüzün Türkçe ve İngilizce dillerinde sunulmasını şart koşmaktadır. Ekip, arayüzün tamamının Türkçe ve İngilizce olarak hazırlandığını ve dil seçiminin her sayfada çalıştığını belirtmiştir. Şartnamedeki bu koşul eksiksiz şekilde karşılanmıştır.",
+       "durum": "karsiliyor",
+       "oneriler": [],
+       "eksikler": [],
+       "idareye_soru": "",
+       "maddeler": [
+        "3.6"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1432,
+    "girdi_token": 1732,
+    "cikti_token": 143
+   }
+  },
+  "U03": {
+   "idareye_soru": "",
+   "durum": "karsiliyor",
+   "eksikler": [],
+   "maddeler": [
+    "5.3"
+   ],
+   "gerekce": "Şartname, yönetici hesaplarına çok faktörlü kimlik doğrulama ile girilmesini zorunlu kılmaktadır. Ekibin yazdığı metin, bütün yönetici hesaplarında parola ve telefon uygulaması kodu ile iki adımlı (çok faktörlü) girişin zorunlu olduğunu ve istisna olmadığını açıkça belirtmektedir.",
+   "oneriler": [],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.3"
+       ]
+      },
+      "sonuc": [
+       "5.3"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "idareye_soru": "",
+       "durum": "karsiliyor",
+       "eksikler": [],
+       "maddeler": [
+        "5.3"
+       ],
+       "gerekce": "Şartname, yönetici hesaplarına çok faktörlü kimlik doğrulama ile girilmesini zorunlu kılmaktadır. Ekibin yazdığı metin, bütün yönetici hesaplarında parola ve telefon uygulaması kodu ile iki adımlı (çok faktörlü) girişin zorunlu olduğunu ve istisna olmadığını açıkça belirtmektedir.",
+       "oneriler": []
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1542,
+    "girdi_token": 1770,
+    "cikti_token": 146
+   }
+  },
+  "U04": {
+   "gerekce": "Maddeye göre kullanıcı kabul testi en az 20 personel ile 10 iş günü sürmelidir. Ekip testi 24 personel ile yapmış ve 10 iş günü sürmüştür. Tüm koşullar karşılanmaktadır.",
+   "eksikler": [],
+   "durum": "karsiliyor",
+   "maddeler": [
+    "6.4"
+   ],
+   "oneriler": [],
+   "idareye_soru": "",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "6.4"
+       ]
+      },
+      "sonuc": [
+       "6.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Maddeye göre kullanıcı kabul testi en az 20 personel ile 10 iş günü sürmelidir. Ekip testi 24 personel ile yapmış ve 10 iş günü sürmüştür. Tüm koşullar karşılanmaktadır.",
+       "eksikler": [],
+       "durum": "karsiliyor",
+       "maddeler": [
+        "6.4"
+       ],
+       "oneriler": [],
+       "idareye_soru": ""
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1249,
+    "girdi_token": 1754,
+    "cikti_token": 126
+   }
+  },
+  "U05": {
+   "gerekce": "Yüklenici, destek taleplerini ve her talebin çözüm süresini içeren raporun her ay İdareye gönderileceğini açıkça belirtmiştir. Şartnamedeki periyot (her ay), konu (destek talepleri ve çözüm süreleri) ve alıcı (İdare) koşulları eksiksiz karşılanmaktadır.",
+   "oneriler": [],
+   "durum": "karsiliyor",
+   "idareye_soru": "",
+   "eksikler": [],
+   "maddeler": [
+    "8.7"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "8.7"
+      },
+      "sonuc": [
+       "8.6",
+       "8.2",
+       "8.3",
+       "6.2",
+       "9.2",
+       "1.5",
+       "4.6",
+       "9.1",
+       "4.2",
+       "4.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "8.7"
+       ]
+      },
+      "sonuc": [
+       "8.7"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Yüklenici, destek taleplerini ve her talebin çözüm süresini içeren raporun her ay İdareye gönderileceğini açıkça belirtmiştir. Şartnamedeki periyot (her ay), konu (destek talepleri ve çözüm süreleri) ve alıcı (İdare) koşulları eksiksiz karşılanmaktadır.",
+       "oneriler": [],
+       "durum": "karsiliyor",
+       "idareye_soru": "",
+       "eksikler": [],
+       "maddeler": [
+        "8.7"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3769,
+    "girdi_token": 3658,
+    "cikti_token": 167
+   }
+  },
+  "U06": {
+   "eksikler": [
+    "Verilerin saklanırken AES-256 ile şifrelendiği belirtilmemiş, aksine veritabanı diskinin şu anda şifreli olmadığı ifade edilmiştir."
+   ],
+   "durum": "eksik",
+   "maddeler": [
+    "5.2"
+   ],
+   "oneriler": [
+    "Veritabanı disklerinin AES-256 algoritması ile şifrelenmesi sağlanmalıdır."
+   ],
+   "idareye_soru": "",
+   "gerekce": "Madde 5.2, verilerin iletim sırasında TLS 1.3 ve saklanırken AES-256 ile şifrelenmesini zorunlu kılmaktadır. Ekip yalnızca TLS 1.3 kullandıklarını, veritabanı diskinin ise şifreli olmadığını belirtmiştir. Bu durum saklama aşamasındaki AES-256 şifreleme koşulunu karşılamamaktadır.",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.2"
+       ]
+      },
+      "sonuc": [
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "eksikler": [
+        "Verilerin saklanırken AES-256 ile şifrelendiği belirtilmemiş, aksine veritabanı diskinin şu anda şifreli olmadığı ifade edilmiştir."
+       ],
+       "durum": "eksik",
+       "maddeler": [
+        "5.2"
+       ],
+       "oneriler": [
+        "Veritabanı disklerinin AES-256 algoritması ile şifrelenmesi sağlanmalıdır."
+       ],
+       "idareye_soru": "",
+       "gerekce": "Madde 5.2, verilerin iletim sırasında TLS 1.3 ve saklanırken AES-256 ile şifrelenmesini zorunlu kılmaktadır. Ekip yalnızca TLS 1.3 kullandıklarını, veritabanı diskinin ise şifreli olmadığını belirtmiştir. Bu durum saklama aşamasındaki AES-256 şifreleme koşulunu karşılamamaktadır."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 41781,
+    "girdi_token": 1793,
+    "cikti_token": 228
+   }
+  },
+  "U07": {
+   "idareye_soru": "",
+   "gerekce": "Madde 5.6'da yedeklerin farklı bir yerleşkede saklanması istenmektedir, ancak ekibin yazdığı metinde yedeklerin aynı sunucu odasında tutulduğu ifade edilmiştir.",
+   "oneriler": [
+    "Yedekleme altyapısının farklı bir yerleşkede depolanacak şekilde güncellenmesi gerekmektedir."
+   ],
+   "eksikler": [
+    "Yedeklerin farklı bir yerleşkede saklanması koşulu karşılanmıyor; ekip yedeklerin aynı sunucu odasındaki diskte tutulduğunu belirtmiş."
+   ],
+   "durum": "eksik",
+   "maddeler": [
+    "5.6"
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "Madde 5.6"
+      },
+      "sonuc": [
+       "9.2",
+       "9.1",
+       "1.5",
+       "6.3",
+       "10.2",
+       "3.4",
+       "6.6",
+       "2.2",
+       "7.6",
+       "10.4"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.6"
+       ]
+      },
+      "sonuc": [
+       "5.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "idareye_soru": "",
+       "gerekce": "Madde 5.6'da yedeklerin farklı bir yerleşkede saklanması istenmektedir, ancak ekibin yazdığı metinde yedeklerin aynı sunucu odasında tutulduğu ifade edilmiştir.",
+       "oneriler": [
+        "Yedekleme altyapısının farklı bir yerleşkede depolanacak şekilde güncellenmesi gerekmektedir."
+       ],
+       "eksikler": [
+        "Yedeklerin farklı bir yerleşkede saklanması koşulu karşılanmıyor; ekip yedeklerin aynı sunucu odasındaki diskte tutulduğunu belirtmiş."
+       ],
+       "durum": "eksik",
+       "maddeler": [
+        "5.6"
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 2592,
+    "girdi_token": 3625,
+    "cikti_token": 212
+   }
+  },
+  "U08": {
+   "durum": "eksik",
+   "maddeler": [
+    "5.4"
+   ],
+   "oneriler": [
+    "Sızma testini şartnamede belirtildiği gibi bağımsız bir kuruluşa yaptırın."
+   ],
+   "idareye_soru": "Sızma testinin kendi iç ekibimiz tarafından yapılması kabul edilebilir mi, yoksa mutlaka dışarıdan bağımsız bir kuruluştan hizmet alınması zorunlu mu?",
+   "gerekce": "Madde 5.4, sızma testinin bağımsız bir kuruluşa yaptırılmasını zorunlu kılmaktadır. Ekip ise testi kendi iç güvenlik ekibinin yaptığını belirtmiştir.",
+   "eksikler": [
+    "Sızma testinin \"bağımsız bir kuruluş\" yerine kendi güvenlik ekibiniz tarafından yapılmış olması şartnameye aykırıdır."
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.4"
+       ]
+      },
+      "sonuc": [
+       "5.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "durum": "eksik",
+       "maddeler": [
+        "5.4"
+       ],
+       "oneriler": [
+        "Sızma testini şartnamede belirtildiği gibi bağımsız bir kuruluşa yaptırın."
+       ],
+       "idareye_soru": "Sızma testinin kendi iç ekibimiz tarafından yapılması kabul edilebilir mi, yoksa mutlaka dışarıdan bağımsız bir kuruluştan hizmet alınması zorunlu mu?",
+       "gerekce": "Madde 5.4, sızma testinin bağımsız bir kuruluşa yaptırılmasını zorunlu kılmaktadır. Ekip ise testi kendi iç güvenlik ekibinin yaptığını belirtmiştir.",
+       "eksikler": [
+        "Sızma testinin \"bağımsız bir kuruluş\" yerine kendi güvenlik ekibiniz tarafından yapılmış olması şartnameye aykırıdır."
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1466,
+    "girdi_token": 1825,
+    "cikti_token": 208
+   }
+  },
+  "U09": {
+   "gerekce": "Madde 7.1'e göre eğitimlerin yüz yüze verilmesi zorunludur. Ekip eğitimi çevrim içi gerçekleştirdiğini belirtmiştir. Personel sayısı (72) ve süre (3 gün) koşulları sağlanmıştır ancak yöntem koşulu karşılanmamıştır.",
+   "maddeler": [
+    "7.1"
+   ],
+   "eksikler": [
+    "Eğitim şartnamede istendiği gibi yüz yüze değil, çevrim içi yapılmıştır."
+   ],
+   "durum": "eksik",
+   "oneriler": [
+    "Eğitimlerin şartnameye uygun olarak yüz yüze gerçekleştirilmesi gerekmektedir."
+   ],
+   "idareye_soru": "Eğitimlerin çevrim içi verilmesi kabul edilebilir mi?",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "7.1"
+      },
+      "sonuc": [
+       "4.2",
+       "4.3",
+       "8.2",
+       "9.2",
+       "4.6",
+       "5.5",
+       "3.1",
+       "5.2",
+       "5.1",
+       "2.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "7.1"
+       ]
+      },
+      "sonuc": [
+       "7.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Madde 7.1'e göre eğitimlerin yüz yüze verilmesi zorunludur. Ekip eğitimi çevrim içi gerçekleştirdiğini belirtmiştir. Personel sayısı (72) ve süre (3 gün) koşulları sağlanmıştır ancak yöntem koşulu karşılanmamıştır.",
+       "maddeler": [
+        "7.1"
+       ],
+       "eksikler": [
+        "Eğitim şartnamede istendiği gibi yüz yüze değil, çevrim içi yapılmıştır."
+       ],
+       "durum": "eksik",
+       "oneriler": [
+        "Eğitimlerin şartnameye uygun olarak yüz yüze gerçekleştirilmesi gerekmektedir."
+       ],
+       "idareye_soru": "Eğitimlerin çevrim içi verilmesi kabul edilebilir mi?"
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 8384,
+    "girdi_token": 3649,
+    "cikti_token": 212
+   }
+  },
+  "U10": {
+   "oneriler": [
+    "Hatalı kayıt oranının binde 1'in altına düşürülmesi için veri temizleme ve aktarım işlemlerinin tekrarlanması gerekmektedir."
+   ],
+   "gerekce": "Ekibin bildirdiği hatalı kayıt oranı (yüzde 0,4) şartnamede izin verilen azami sınır olan binde 1'i (yüzde 0,1) aşmaktadır.",
+   "maddeler": [
+    "4.3"
+   ],
+   "idareye_soru": "",
+   "eksikler": [
+    "Şartnamede hatalı kayıt oranının binde 1'i (yüzde 0,1) geçemeyeceği belirtilmiştir. Ekibin belirttiği hatalı kayıt oranı ise yüzde 0,4'tür ve bu oran şartnamedeki limiti aşmaktadır."
+   ],
+   "durum": "eksik",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "4.3"
+       ]
+      },
+      "sonuc": [
+       "4.3"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "oneriler": [
+        "Hatalı kayıt oranının binde 1'in altına düşürülmesi için veri temizleme ve aktarım işlemlerinin tekrarlanması gerekmektedir."
+       ],
+       "gerekce": "Ekibin bildirdiği hatalı kayıt oranı (yüzde 0,4) şartnamede izin verilen azami sınır olan binde 1'i (yüzde 0,1) aşmaktadır.",
+       "maddeler": [
+        "4.3"
+       ],
+       "idareye_soru": "",
+       "eksikler": [
+        "Şartnamede hatalı kayıt oranının binde 1'i (yüzde 0,1) geçemeyeceği belirtilmiştir. Ekibin belirttiği hatalı kayıt oranı ise yüzde 0,4'tür ve bu oran şartnamedeki limiti aşmaktadır."
+       ],
+       "durum": "eksik"
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1570,
+    "girdi_token": 1817,
+    "cikti_token": 212
+   }
+  },
+  "RISK": {
+   "bulgular": [
+    {
+     "gerekce": "\"Makul süre\" ifadesi somut bir ölçüt içermemektedir; farklı kişiler tarafından farklı süreler olarak değerlendirilebilir.",
+     "maddeler": [
+      "3.3",
+      "3.8"
+     ],
+     "idareye_soru": "Sayfaların açılması için gereken \"makul süre\" azami kaç saniye olarak belirlenmiştir?",
+     "tur": "belirsiz",
+     "onem": "dusuk",
+     "baslik": "Makul Süre Tanımı Belirsizliği"
+    },
+    {
+     "idareye_soru": "Arayüz tasarımının kabulünde hangi nesnel tasarım kriterleri veya standartlar esas alınacaktır?",
+     "onem": "orta",
+     "gerekce": "'Modern' ve 'kullanıcı dostu' ifadeleri ölçülebilir ve nesnel kriterler içermemektedir.",
+     "baslik": "Arayüz Tasarım Kriterlerinin Belirsizliği",
+     "tur": "belirsiz",
+     "maddeler": [
+      "3.8"
+     ]
+    },
+    {
+     "maddeler": [
+      "3.9"
+     ],
+     "onem": "orta",
+     "tur": "bosluk",
+     "idareye_soru": "SMS gönderim hizmeti ve kullanım bedelleri Yüklenici tarafından mı karşılanacaktır, yoksa İdarenin mevcut altyapısı ve sözleşmesi mi kullanılacaktır?",
+     "gerekce": "SMS hizmetinin hangi tarafça temin edileceği ve gönderim maliyetlerinin kime ait olacağı belirtilmemiştir.",
+     "baslik": "SMS Hizmetinin Tedarik ve Maliyet Sorumluluğu"
+    },
+    {
+     "idareye_soru": "Platformun entegre olması beklenen 'ilgili diğer kurumlar' ve entegrasyon servisleri hangileridir?",
+     "baslik": "Entegrasyon Kapsamındaki Kurumların Belirsizliği",
+     "maddeler": [
+      "4.4"
+     ],
+     "tur": "bosluk",
+     "gerekce": "Platformun entegre olacağı kurumlar ve entegrasyonların kapsamı ile sayısı belirtilmemiştir.",
+     "onem": "yuksek"
+    },
+    {
+     "gerekce": "Sızma testini yapacak bağımsız kuruluşun nitelikleri veya hangi standartlara göre test yapacağı belirtilmemiştir.",
+     "maddeler": [
+      "5.4"
+     ],
+     "baslik": "Bağımsız Sızma Testi Kuruluşu ve Kapsamı Belirsizliği",
+     "idareye_soru": "Sızma testini gerçekleştirecek bağımsız kuruluş için aranan belirli bir sertifika veya yetkinlik kriteri var mıdır?",
+     "onem": "dusuk",
+     "tur": "belirsiz"
+    },
+    {
+     "tur": "bosluk",
+     "onem": "dusuk",
+     "baslik": "Log Silme Yetki ve Yöntemi Belirsizliği",
+     "maddeler": [
+      "5.5"
+     ],
+     "idareye_soru": "Kullanıcı erişim ve işlem loglarının 1 yıl sonunda silinmesi işlemi kim tarafından ve hangi prosedürle gerçekleştirilecektir?",
+     "gerekce": "Logların 1 yılın sonunda kim tarafından ve hangi yöntemle silineceği belirtilmemiştir."
+    },
+    {
+     "tur": "bosluk",
+     "baslik": "Felaket Durumu Kurtarma Sorumlusu Belirsizliği",
+     "maddeler": [
+      "5.7"
+     ],
+     "gerekce": "Felaket durumunda sistemi 4 saat içinde yeniden çalışır hale getirme işlemini kimin koordine edeceği belirtilmemiştir.",
+     "idareye_soru": "Felaket durumunda sistemin yeniden çalışır hale getirilmesi sürecinde Yüklenici ve İdare sorumlulukları nasıl paylaşacaktır?",
+     "onem": "dusuk"
+    },
+    {
+     "tur": "bosluk",
+     "maddeler": [
+      "5.8"
+     ],
+     "idareye_soru": "Güvenlik ihlalleri İdareye yazılı olarak mı yoksa belirli bir sistem üzerinden mi bildirilecektir?",
+     "onem": "dusuk",
+     "gerekce": "Güvenlik ihlallerinin İdareye hangi iletişim kanalından bildirileceği belirtilmemiştir.",
+     "baslik": "Güvenlik İhlali Bildirim Yöntemi Belirsizliği"
+    },
+    {
+     "maddeler": [
+      "5.9"
+     ],
+     "gerekce": "Aylık %99,9 çalışır durumda olma oranının hangi araçla ve nasıl ölçüleceği belirtilmemiştir.",
+     "baslik": "Çalışır Durumda Olma Oranı Ölçüm Yöntemi Belirsizliği",
+     "idareye_soru": "Platformun çalışır durumda olma oranı hangi izleme aracı veya metrik üzerinden hesaplanacaktır?",
+     "onem": "dusuk",
+     "tur": "belirsiz"
+    },
+    {
+     "baslik": "Test Planı Onay Süresi Belirsizliği",
+     "idareye_soru": "İdare, kendisine sunulan test planını kaç iş günü içinde onaylayacaktır?",
+     "gerekce": "İdarenin sunulan test planını kaç gün içinde inceleyip onaylayacağı belirtilmemiştir.",
+     "maddeler": [
+      "6.1"
+     ],
+     "tur": "bosluk",
+     "onem": "dusuk"
+    },
+    {
+     "tur": "belirsiz",
+     "maddeler": [
+      "6.4"
+     ],
+     "baslik": "Kullanıcı Kabul Testi Katılımcı Profili Belirsizliği",
+     "onem": "dusuk",
+     "gerekce": "Katılacak 20 belediye personelinin unvanı veya yetki alanı belirtilmemiştir.",
+     "idareye_soru": "Kullanıcı kabul testine katılacak 20 belediye personelinin belirli bir birimden veya yetki seviyesinden olması gerekiyor mu?"
+    },
+    {
+     "maddeler": [
+      "6.5"
+     ],
+     "gerekce": "Test sonunda hata kalmadığında geçici kabulün kaç gün içinde yapılacağı belirtilmemiştir.",
+     "idareye_soru": "Kullanıcı kabul testi tamamlanıp açık kritik hata kalmadığı görüldükten sonra geçici kabul tutanağı kaç gün içinde imzalanacaktır?",
+     "tur": "bosluk",
+     "onem": "dusuk",
+     "baslik": "Geçici Kabul Karar Süresi Belirsizliği"
+    },
+    {
+     "baslik": "Kabul Eksiklikleri Giderme Süresi Belirsizliği",
+     "gerekce": "Kabul sırasında belirlenen eksikliklerin kaç gün içinde giderileceği belirtilmemiştir.",
+     "tur": "bosluk",
+     "onem": "dusuk",
+     "maddeler": [
+      "6.7"
+     ],
+     "idareye_soru": "Kabul sırasında belirlenen eksikliklerin Yüklenici tarafından giderilmesi için tanınan süre kaç gündür?"
+    },
+    {
+     "tur": "bosluk",
+     "baslik": "Kullanıcı Eğitimi Çakışması",
+     "gerekce": "Madde 7.2 eğitimi geçici kabulden önce, Madde 7.5 ise geçici kabulü izleyen 30 gün içinde başlatır diyor; tarihler çelişmektedir.",
+     "onem": "yuksek",
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?",
+     "maddeler": [
+      "7.2",
+      "7.5"
+     ]
+    },
+    {
+     "gerekce": "Madde 7.2 eğitimlerin geçici kabulden önce tamamlanacağını belirtirken, Madde 7.5 geçici kabulü izleyen 30 gün içinde başlayacağını ifade etmektedir. Bu durum iki madde arasında çelişki yaratmaktadır.",
+     "tur": "bosluk",
+     "baslik": "Eğitim Sürecinin Başlangıç Zamanında Çelişki",
+     "onem": "yuksek",
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?",
+     "maddeler": [
+      "7.2",
+      "7.5",
+      "7.1"
+     ]
+    },
+    {
+     "idareye_soru": "Kritik olmayan hatalar için azami müdahale ve çözüm süreleri kaç saat veya gün olarak belirlenmiştir?",
+     "onem": "orta",
+     "baslik": "Kritik Olmayan Hataların Çözüm Süresi Belirsizliği",
+     "gerekce": "Madde 8.4'te kritik olmayan hatalara 'en kısa sürede' müdahale edileceği belirtilmiş ancak net bir süre veya ölçü verilmemiştir.",
+     "maddeler": [
+      "8.4"
+     ],
+     "tur": "belirsiz"
+    },
+    {
+     "onem": "dusuk",
+     "baslik": "Fikri Hakların Devri ve Tescili Belirsizliği",
+     "tur": "belirsiz",
+     "idareye_soru": "Platformun fikri haklarının İdareye devrine ilişkin tescil işlemleri ve masrafları hangi tarafça yürütülecektir?",
+     "gerekce": "Fikri hakların ve kodların İdareye ait olduğu belirtilmiş ancak devir sürecinin, masraflarının veya tescil işlemlerinin kim tarafından ve ne zaman yapılacağı tanımlanmamıştır.",
+     "maddeler": [
+      "10.1"
+     ]
+    },
+    {
+     "onem": "dusuk",
+     "idareye_soru": "Basılı nüsha olarak teslim edilecek belgeler hangi birime ve hangi formatta teslim edilecektir?",
+     "maddeler": [
+      "10.4"
+     ],
+     "tur": "belirsiz",
+     "baslik": "Basılı Nüsha Teslim Yeri ve Formatı Belirsizliği",
+     "gerekce": "Belgelerin elektronik ortamda ve iki basılı nüsha olarak teslim edileceği söylenmiş ancak basılı nüshaların hangi birime, hangi formatta ve hangi adres/kapsamda teslim edileceği belirtilmemiştir."
+    },
+    {
+     "onem": "yuksek",
+     "tur": "celiski",
+     "maddeler": [
+      "7.2",
+      "7.5"
+     ],
+     "baslik": "Kullanıcı Eğitimlerinin Başlangıç Zamanı Çelişkisi",
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?",
+     "gerekce": "Madde 7.2'de kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiği belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilmektedir. Bu durum birbiriyle çelişmektedir."
+    },
+    {
+     "onem": "yuksek",
+     "tur": "celiski",
+     "maddeler": [
+      "4.7",
+      "5.5"
+     ],
+     "gerekce": "Madde 4.7'de kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağı belirtilirken, Madde 5.5'te kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceği ifade edilmektedir. Bu durum logların saklanma süresi açısından çelişki yaratmaktadır.",
+     "idareye_soru": "Kullanıcı erişim ve işlem logları 1 yıl sonunda silinecek mi, yoksa en az 2 yıl saklanacak mı?",
+     "baslik": "Log Saklama Süresi Çelişkisi"
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "onem": "yuksek",
+         "tur": "celiski",
+         "maddeler": [
+          "7.2",
+          "7.5"
+         ],
+         "baslik": "Kullanıcı Eğitimlerinin Başlangıç Zamanı Çelişkisi",
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?",
+         "gerekce": "Madde 7.2'de kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiği belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilmektedir. Bu durum birbiriyle çelişmektedir."
+        },
+        {
+         "onem": "yuksek",
+         "tur": "celiski",
+         "maddeler": [
+          "4.7",
+          "5.5"
+         ],
+         "gerekce": "Madde 4.7'de kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağı belirtilirken, Madde 5.5'te kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceği ifade edilmektedir. Bu durum logların saklanma süresi açısından çelişki yaratmaktadır.",
+         "idareye_soru": "Kullanıcı erişim ve işlem logları 1 yıl sonunda silinecek mi, yoksa en az 2 yıl saklanacak mı?",
+         "baslik": "Log Saklama Süresi Çelişkisi"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1339,
+    "girdi_token": 3470,
+    "cikti_token": 341
+   }
+  },
+  "KONTROL": {
+   "bulgular": [
+    {
+     "tur": "bosluk",
+     "onem": "yuksek",
+     "maddeler": [
+      "2.3"
+     ],
+     "baslik": "Geçici Depo Kirasının Ödeyeni ve Yeri Belirsiz",
+     "gerekce": "Geçici deponun kirasının kim tarafından ödeneceği ve deponun nerede olacağı belirtilmemiştir.",
+     "idareye_soru": "Geçici deponun kirası hangi tarafça karşılanacaktır ve deponun konumu için bir mesafe sınırı var mıdır?"
+    },
+    {
+     "baslik": "Uygun Nem ve Sıcaklık Değerleri Belirsiz",
+     "idareye_soru": "Geçici depoda tutulması istenen uygun nem ve sıcaklık değerleri (yüzde ve derece olarak) nedir?",
+     "tur": "belirsiz",
+     "maddeler": [
+      "2.4"
+     ],
+     "gerekce": "Kitapların depoda tutulacağı uygun nem ve sıcaklık değerleri sayısal olarak tanımlanmamıştır.",
+     "onem": "orta"
+    },
+    {
+     "tur": "belirsiz",
+     "maddeler": [
+      "3.6"
+     ],
+     "baslik": "Birinci Sınıf ve Estetik Malzeme Tanımı Belirsiz",
+     "idareye_soru": "Birinci sınıf ve estetik kriterleri hangi standartlara veya şartlara göre değerlendirilecektir?",
+     "gerekce": "Malzemelerin birinci sınıf ve estetik olacağı belirtilmiş ancak bunun ölçütü veya hangi standartlara göre değerlendirileceği yazılmamıştır.",
+     "onem": "orta"
+    },
+    {
+     "baslik": "Kesin Teminatın İadesi ile Garanti Süresi Çelişkisi",
+     "onem": "yuksek",
+     "gerekce": "Madde 4.3 kesin teminatın 24 aylık garanti süresinin tamamında (İdarede) tutulacağını belirtirken; Madde 4.4 kesin teminatın kesin kabulün yapıldığı gün (iş bitiminden 12 ay sonra) iade edileceğini öngörmektedir. Yüklenici kesin kabul tarihinde teminatını alırsa garanti süresince teminat kalmamış olur.",
+     "tur": "celiski",
+     "idareye_soru": "Kesin teminatın iade tarihi için kesin kabul tarihi mi yoksa 24 aylık garanti süresinin sonu mu esas alınacaktır?",
+     "maddeler": [
+      "4.3",
+      "4.4"
+     ]
+    },
+    {
+     "baslik": "Çalışma Saatleri ve Gürültülü İşler Saatleri Çelişkisi",
+     "idareye_soru": "Gürültülü işlerin yapılması gereken saatler ile genel çalışma saatleri (09.00-17.00) çelişmektedir; çalışma saatleri dışındaki gürültülü işler için yükleniciye ek çalışma izni verilecek midir?",
+     "tur": "celiski",
+     "maddeler": [
+      "1.3",
+      "3.3"
+     ],
+     "onem": "orta",
+     "gerekce": "Madde 1.3 yüklenicinin çalışmalarını yalnızca hafta içi 09.00-17.00 saatleri arasında yapabileceğini belirtirken; Madde 3.3 gürültülü işlerin hafta içi 08.30-17.30 saatleri dışında (yani 17.30-08.30 arası veya hafta sonu) yapılmasını zorunlu kılmaktadır. Madde 1.3'e tam uyan bir yüklenici 17.00-17.30 arasındaki gürültülü işleri yapamayacak veya genel çalışma saatleri kısıtı nedeniyle gürültülü işler için izin verilen zaman dilimini tam kullanamayacaktır."
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "onem": "yuksek",
+         "tur": "celiski",
+         "maddeler": [
+          "7.2",
+          "7.5"
+         ],
+         "baslik": "Kullanıcı Eğitimlerinin Başlangıç Zamanı Çelişkisi",
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?",
+         "gerekce": "Madde 7.2'de kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiği belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilmektedir. Bu durum birbiriyle çelişmektedir."
+        },
+        {
+         "onem": "yuksek",
+         "tur": "celiski",
+         "maddeler": [
+          "4.7",
+          "5.5"
+         ],
+         "gerekce": "Madde 4.7'de kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağı belirtilirken, Madde 5.5'te kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceği ifade edilmektedir. Bu durum logların saklanma süresi açısından çelişki yaratmaktadır.",
+         "idareye_soru": "Kullanıcı erişim ve işlem logları 1 yıl sonunda silinecek mi, yoksa en az 2 yıl saklanacak mı?",
+         "baslik": "Log Saklama Süresi Çelişkisi"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1339,
+    "girdi_token": 3470,
+    "cikti_token": 341
+   }
+  }
+ }
+}

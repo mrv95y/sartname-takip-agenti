@@ -43,7 +43,9 @@ def _risk_gorevi(turler):
 
 GOREVLER = {
     "soru-yanitlama": ([ARA, OKU], _arac(
-        "yanit_sun", "Son yanıtı verir.", bulundu={"type": "boolean"}, yanit=METIN, maddeler=NOLAR),
+        "yanit_sun", "Son yanıtı verir.", bulundu={
+            "type": "boolean", "description": "Sorulan şeyin kendisi şartnamede yazıyorsa true. "
+            "Yanıtın 'böyle bir hüküm yok' anlamına geliyorsa false."}, yanit=METIN, maddeler=NOLAR),
         kancalar.yanit_denetle),
     "uyum-kontrolu": ([ARA, OKU], _arac(
         "uyum_sun", "Uyum sonucunu verir.",
@@ -131,7 +133,7 @@ class Agent:
             raise AgentHatasi("Yapay zekâ için Gemini API anahtarı gerekli. README'deki kurulum adımına bakın.")
         araclar, sunum, denetle = GOREVLER[gorev]
         gecerli = {m["no"]: m for m in self.arama.maddeler}
-        okunan, adimlar = set(okunan), []
+        okunan, adimlar = set(okunan), [{"tur": "model", "ad": model or ayar.model()}]
         gt = ct = 0
         basla = time.perf_counter()
         mesajlar = [types.Content(role="user", parts=[types.Part.from_text(text=istek)])]

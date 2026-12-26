@@ -91,7 +91,7 @@ def test_agent_araclari_kullanir_ve_hook_duzeltir(depo, sahte):
     assert len(son[2]["parts"]) == 2 and "REDDEDİLDİ" in json.dumps(son[4], ensure_ascii=False)
     iz = depo.sorgu("SELECT * FROM iz")[0]
     assert iz["basarili"] == 1 and iz["girdi_token"] == 300
-    assert [a["tur"] for a in json.loads(iz["adimlar"])] == ["arac", "arac", "hook", "hook"]
+    assert [a["tur"] for a in json.loads(iz["adimlar"])] == ["model", "arac", "arac", "hook", "hook"]
 
 
 def test_madde_oneki_reddedilmez(depo, sahte):
@@ -133,6 +133,13 @@ def test_dongu_sinirli(depo, sahte):
     (uyum(durum="eksik", eksikler=["x"], oneriler=["y"]), True), (uyum(durum="belirsiz"), False), (uyum(maddeler=["3.1"]), False)])
 def test_uyum_kurallari(sonuc, gecer):
     assert (kancalar.uyum_denetle(sonuc, {"2.1", "3.1"}, {"2.1"}) is None) == gecer
+
+
+def test_metinde_anilan_madde_listede_olmali():
+    s = {"bulundu": True, "yanit": "A (Madde 2.1, 3.1). Oran 4.5 olur.", "maddeler": ["2.1"]}
+    g = {"2.1", "3.1", "4.5"}
+    assert "3.1" in kancalar.yanit_denetle(s, g, g) and "4.5" not in kancalar.yanit_denetle(s, g, g)
+    assert kancalar.yanit_denetle({**s, "maddeler": ["2.1", "3.1"]}, g, g) is None
 
 
 def test_risk_kurallari():

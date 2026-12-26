@@ -3,6 +3,7 @@
 Her kural bir hata metni döndürür. Hata varsa sonuç reddedilir, metin agent'a
 geri verilir ve agent düzeltip yeniden sunar.
 """
+import re
 
 
 def _madde_kurali(nolar, gecerli, okunan):
@@ -19,6 +20,10 @@ def yanit_denetle(s, gecerli, okunan):
         return "Kaynak madde göstermeden 'bulundu' diyemezsin."
     if not s["bulundu"] and s["maddeler"]:
         return "Madde gösteriyorsan bulundu=true olmalı; konu yoksa madde listesini boş bırak."
+    if s["bulundu"]:
+        anilan = set(re.findall(r"\d+(?:\.\d+)+", " ".join(re.findall(r"Madde\s+[\d., ]+", s["yanit"])))) & set(gecerli)
+        if unutulan := sorted(anilan - set(s["maddeler"])):
+            return f"Yanıtta andığın ama maddeler listesine koymadığın kaynak var: {', '.join(unutulan)}. Listeye ekle."
     return _madde_kurali(s["maddeler"], gecerli, okunan)
 
 
