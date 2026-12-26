@@ -8,8 +8,9 @@
 - [x] Arayüz ve tek komutla başlatma
 - [x] Testler ve kelime araması ölçümü
 - [x] GitHub'a yükleme
-- [ ] Gerçek modelle ölçüm, gerekirse iyileştirme (önce ve sonra)
-- [ ] Yapay zekânın hazırladığı video demo
+- [x] Gerçek modelle ölçüm ve iyileştirme (3 tur)
+- [ ] 4. turun kalan 10 işi (Gemini kotası yenilenince)
+- [x] Yapay zekânın hazırladığı video demo
 
 ## 26 Aralık 2026
 
@@ -45,3 +46,9 @@
 - İki soruda agent doğru maddeyi yanıt metninde anmış ama kaynak listesine koymamıştı. Yeni hook kuralı: metinde anılan her madde listede de olmalı.
 - "Bulundu" alanının tanımı netleştirildi: yanıt "böyle bir hüküm yok" ise bulundu değildir. Beceriye sonuçları tek tek gözden geçirme adımı eklendi.
 - Kayıtlara kullanılan model adı eklendi.
+
+**Dördüncü ölçüm (yarım)**
+- Dağınık konular 18/20, "bulamadım" 5/5. Uyum örneklerinin 8'i ve iki risk taraması günlük kota dolduğu için çalışmadı.
+- Karar: yarım sonuç tamamlanmış gibi gösterilmiyor; README'de son tam tur esas alındı.
+
+**Video:** HyperFrames ile hazırlandı. Ekranlar gerçek uygulamadan, yanıtlar 3. turun kayıtlarından.

@@ -1,0 +1,2 @@
+{"name":"sartname-takip-video","private":true,"scripts":{"check":"hyperframes check","render":"hyperframes render -q looks -w 2 -o render/demo.mp4"},
+"dependencies":{"@fontsource-variable/inter":"^5.2.0","gsap":"^3.15.0","hyperframes":"^0.10.74"}}

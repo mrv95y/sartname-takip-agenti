@@ -8,6 +8,8 @@
 - Test: `pip install -r requirements.txt -r requirements-dev.txt && python -m pytest -q`
 - Ölç: `python -m degerlendirme.olc` (kaldığı yerden sürer; `--bastan` sıfırlar). GitHub'da: Actions > Olcum.
 
+- Video: `pip install playwright`, `python -m video.ekran_al`, sonra `video/` içinde `npm i`, `python uret.py`, `python muzik.py <süre>`, `npm run render`
+
 ## Yapı
 
 - `uygulama/agent.py`: model döngüsü ve araçlar. Yeni görev = `GOREVLER` kaydı + `beceriler/<ad>/SKILL.md` + `kancalar.py` kuralı.

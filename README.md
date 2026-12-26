@@ -48,19 +48,31 @@ python baslat.py
 | Control | Hook: kaynağı uydurma ya da kendiyle çelişen sonuç kodla reddedilir, agent düzeltir | `uygulama/kancalar.py` |
 | Control | Human in the loop: maddeyi yönetici kapatır | `uygulama/sunucu.py`, `kapat` |
 | Control | Observability: adım, süre ve token kaydı | Kayıtlar ekranı, `iz` tablosu |
-| Control | Evaluation: 45 örnekli puanlı test | `degerlendirme/` |
+| Control | Evaluation: 45 örnekli puanlı test ve 6 kusurlu kontrol şartnamesi | `degerlendirme/` |
 
 ## Ölçülen sonuç
 
 <!-- OLCUM -->
-Aynı 20 dağınık soruda **yalnızca kelime araması 4/20** soruda bütün ilgili maddeleri buldu. Agent'ın gerçek ölçümü henüz çalıştırılmadı.
+| Ölçüm | Hedef | 1. tur | 2. tur | 3. tur |
+|---|---|---|---|---|
+| Dağınık konuda ilgili maddelerin tamamını bulma | en az 17/20 | 12/20 | 19/20 | 17/20 |
+| Aynı sorular, yalnızca kelime araması (önceki yöntem) | - | 4/20 | 4/20 | 4/20 |
+| Şartnamede olmayana "bulamadım" deme | 5/5 | 5/5 | 4/5 | 4/5 |
+| Eksik işe "karşılıyor" dememe | 5/5 | yarım kaldı | 5/5 | 5/5 |
+| Tam işe "karşılıyor" deme | - | yarım kaldı | 5/5 | 5/5 |
+| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | sonuç yok | 3/10 | 8/10 |
+| Aynı tarama, ayar yapılmayan ikinci şartname | - | - | - | 5/6 |
+
+3. tur, tamamlanan son ölçümdür. Tutmayan "bulamadım" hedefi için yapılan düzeltmeden sonraki **4. tur**, günlük Gemini kotası dolduğu için yarım kaldı: dağınık konular 18/20, "bulamadım" 5/5, diğerleri henüz ölçülmedi. Güncel durum: [`degerlendirme/SONUCLAR.md`](degerlendirme/SONUCLAR.md).
+
+Neyin neden değiştiği [PROGRESS.md](PROGRESS.md) dosyasında. Model her çalıştırmada birebir aynı yanıtı vermediği için puanlar turlar arasında biraz oynar. İyileştirmeler aynı 45 örneğe bakılarak yapıldı; ikinci şartname bu yüzden eklendi.
 <!-- /OLCUM -->
 
-Yöntem: [`degerlendirme/sorular.json`](degerlendirme/sorular.json) içinde 20 dağınık konu, 5 şartnamede olmayan konu, 10 uyum örneği ve 10 bilerek eklenmiş kusur vardır. Puanlamayı kod yapar.
+Yöntem: [`degerlendirme/sorular.json`](degerlendirme/sorular.json) içinde 20 dağınık konu, 5 şartnamede olmayan konu, 10 uyum örneği ve 10 bilerek eklenmiş kusur vardır. İkinci, ayrı bir kurgu şartnamede 6 kusur daha bulunur. Puanlamayı kod yapar.
 
 ## Video demo
 
-Henüz eklenmedi.
+[video/demo.mp4](video/demo.mp4) (yaklaşık 1 dakika, müzikli ve altyazılı). Yapay zekâ agent'ı tarafından [HyperFrames](https://github.com/heygen-com/hyperframes) ile hazırlandı. Ekranlardaki yanıtlar, 3. ölçüm turunda agent'ın verdiği gerçek yanıtlardır; videoda yeniden oynatılır. Müzik kodla üretildi (`video/muzik.py`).
 
 ## Sınırlar
 
