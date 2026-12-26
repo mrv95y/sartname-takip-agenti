@@ -369,5 +369,57 @@
    "beklenen": "eksik",
    "neden": "Oran binde 1'i aşıyor"
   }
+ ],
+ "kontrol_kusurlari": [
+  {
+   "id": "C1",
+   "tur": "celiski",
+   "maddeler": [
+    "1.3",
+    "3.3"
+   ],
+   "aciklama": "Gürültülü iş 08.30-17.30 dışında, bütün işler 09.00-17.00 içinde yapılacak"
+  },
+  {
+   "id": "C2",
+   "tur": "celiski",
+   "maddeler": [
+    "4.3",
+    "4.4"
+   ],
+   "aciklama": "Teminat 24 ay tutulacak / 12. ayda geri verilecek"
+  },
+  {
+   "id": "C3",
+   "tur": "bosluk",
+   "maddeler": [
+    "2.3"
+   ],
+   "aciklama": "Kirayı kimin ödeyeceği yazmıyor"
+  },
+  {
+   "id": "C4",
+   "tur": "belirsiz",
+   "maddeler": [
+    "2.4"
+   ],
+   "aciklama": "'Uygun' nem ve sıcaklık ölçülebilir değil"
+  },
+  {
+   "id": "C5",
+   "tur": "belirsiz",
+   "maddeler": [
+    "3.6"
+   ],
+   "aciklama": "'Birinci sınıf ve estetik' ölçülebilir değil"
+  },
+  {
+   "id": "C6",
+   "tur": "bosluk",
+   "maddeler": [
+    "4.6"
+   ],
+   "aciklama": "Anlatımın süresi, zamanı ve kişi sayısı yazmıyor"
+  }
  ]
 }

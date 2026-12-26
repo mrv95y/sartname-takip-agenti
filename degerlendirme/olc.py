@@ -11,6 +11,7 @@ from uygulama import ayar
 from uygulama.agent import Agent, AgentHatasi
 from uygulama.arama import kelime_aramasi
 from uygulama.depo import Depo, simdi
+from uygulama.sartname import ayristir
 
 KLASOR = Path(__file__).parent
 SONUC = KLASOR / "sonuclar.json"
@@ -57,7 +58,14 @@ def puanla(sorular, yanit, maddeler):
         "kusurlar": {"dogru": sum(dogru_mu("kusur", t, yanit["RISK"]) for t in sorular["kusurlar"]) if "RISK" in yanit else 0,
                      "calisan": 10 if "RISK" in yanit else 0, "toplam": len(sorular["kusurlar"]), "hedef": 8,
                      "toplam_bulgu": len(yanit["RISK"]["bulgular"]) if "RISK" in yanit else None},
+        "kontrol": {"dogru": kusur_say(sorular["kontrol_kusurlari"], yanit["KONTROL"]) if "KONTROL" in yanit else 0,
+                    "calisan": 6 if "KONTROL" in yanit else 0, "toplam": len(sorular["kontrol_kusurlari"]),
+                    "toplam_bulgu": len(yanit["KONTROL"]["bulgular"]) if "KONTROL" in yanit else None},
     }
+
+
+def kusur_say(liste, y):
+    return sum(dogru_mu("kusur", t, y) for t in liste)
 
 
 def rapor(d, sorular, maddeler):
@@ -74,7 +82,8 @@ def rapor(d, sorular, maddeler):
          f"| Şartnamede olmayan konu: \"bulamadım\" deme | 5/5 | {h('kapsam_disi')} |",
          f"| Eksik işe \"karşılıyor\" dememe | 5/5 | {h('uyum_eksik')} |",
          f"| Tam yapılmış işe \"karşılıyor\" deme | - | {h('uyum_tam')} |",
-         f"| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | {h('kusurlar')} |", "",
+         f"| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | {h('kusurlar')} |",
+         f"| Aynı tarama, ayar yapılmayan ikinci şartname | - | {h('kontrol')} |", "",
          f"Beklenen maddeleri bulma oranı: agent %{p['daginik']['madde_bulma_yuzde']}, kelime araması %{p['kelime_aramasi']['madde_bulma_yuzde']}.",
          "", "## Dağınık konular, soru soru", "", "| Soru | Beklenen | Agent | Aranan kelime | Kelime araması |", "|---|---|---|---|---|"]
     for t in sorular["daginik"]:
@@ -87,6 +96,8 @@ def rapor(d, sorular, maddeler):
     s += ["", "## Bilerek eklenen kusurlar", "", "| Maddeler | Kusur | Yakalandı mı |", "|---|---|---|"]
     s += [f"| {', '.join(t['maddeler'])} | {t['aciklama']} | "
           + (("✅" if dogru_mu("kusur", t, y["RISK"]) else "❌") if "RISK" in y else "-") + " |" for t in sorular["kusurlar"]]
+    s += [f"\nToplam bulgu: {p['kusurlar']['toplam_bulgu']}. İkinci şartnamede: {p['kontrol']['toplam_bulgu']}. "
+          "Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı."]
     s += ["", "## Nasıl puanlandı", "",
           "- Bir soru, beklenen maddelerin **tamamı** yanıtta varsa doğru sayılır. Fazladan madde puan düşürmez; "
           f"bu yüzden ortalama gösterilen madde sayısını da veriyoruz: {p['daginik']['ortalama_gosterilen']}.",
@@ -105,6 +116,13 @@ def main():
         isler = [(t["id"], lambda t=t: agent.sor(t["soru"])) for t in sorular["daginik"] + sorular["kapsam_disi"]]
         isler += [(t["id"], lambda t=t: agent.uyum(t["madde"], t["yapilan"])) for t in sorular["uyum"]]
         isler += [("RISK", lambda: {"bulgular": agent.riskler()})]
+
+        def kontrol():
+            d2 = Depo(Path(g) / "kontrol.db")
+            d2.sartname_yukle("kontrol", [{**x, "ekip": "Proje Yönetimi"} for x in ayristir(
+                (ayar.ORNEK / "kontrol-sartname.md").read_text(encoding="utf-8"))])
+            return {"bulgular": Agent(d2).riskler()}
+        isler += [("KONTROL", kontrol)]
         kod, m = 0, depo.maddeler()
 
         def kaydet():

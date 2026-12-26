@@ -33,3 +33,9 @@
 - Neden: model kaynağı "Madde 5.6" diye yazıyor, hook ise yalnızca "5.6" kabul ediyordu. Doğru yanıtlar reddediliyor, agent bazen vazgeçip "bulunamadı" diyordu.
 - Düzeltme: numara yazımı denetimden önce eşitleniyor. Kaynak kuralı aynen duruyor. Beceri metinleri ve test soruları değişmedi.
 - Ölçüm aracı artık sonuç üretemeyen soruyu "tamamlanmadı" değil, yanlış sayıyor.
+
+**İkinci ölçüm** (`degerlendirme/sonuclar-ikinci.json`)
+- Dağınık konular 12/20'den 19/20'ye çıktı. Eksik işler 5/5, tam işler 5/5.
+- Tutmayan hedefler: risk tarama 3/10, "bulamadım" deme 4/5 (avans sorusunda ödeme maddesinden çıkarım yaptı).
+- Karar: risk taraması ikiye bölündü. Maddeler 15'erli gruplarla tek tek inceleniyor, çelişkiler ayrıca bütün şartnamede aranıyor. Bu iş için daha güçlü model kullanılıyor, kotası dolarsa varsayılan modele dönülüyor.
+- Karar: aynı kusurlara göre ayar yapma riskine karşı, ayarda kullanılmayan ikinci bir kurgu şartname (6 kusur) kontrol testi olarak eklendi.

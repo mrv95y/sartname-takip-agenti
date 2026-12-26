@@ -22,5 +22,10 @@ def model() -> str:
     return os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 
 
+def risk_modeli() -> str:
+    """Risk taraması az çağrı ister ama daha çok muhakeme gerektirir."""
+    return os.environ.get("GEMINI_RISK_MODEL", "").strip() or "gemini-3.8-flash"
+
+
 def embed_modeli() -> str:
     return os.environ.get("GEMINI_EMBED_MODEL", "").strip() or "gemini-embedding-2"

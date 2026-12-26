@@ -69,7 +69,7 @@ def test_ornek_sartname(depo):
     s = json.loads((ayar.KOK / "degerlendirme/sorular.json").read_text(encoding="utf-8"))
     nolar = {x["no"] for x in m}
     assert all(set(t["beklenen"]) <= nolar for t in s["daginik"]) and len(s["daginik"]) == 20
-    assert [len(s[k]) for k in ("kapsam_disi", "kusurlar", "uyum")] == [5, 10, 10]
+    assert [len(s[k]) for k in ("kapsam_disi", "kusurlar", "uyum", "kontrol_kusurlari")] == [5, 10, 10, 6]
 
 
 def test_ayristirma_cok_satir_ve_hata():
@@ -175,3 +175,11 @@ def test_anahtarsiz_acilir(depo, monkeypatch):
 
 def test_beceriler_var():
     assert all(len(beceri(g)) > 100 for g in GOREVLER)
+
+
+def test_risk_taramasi_iki_asamali_ve_yedek_modelli(depo, sahte):
+    c, istek, senaryo = sahte
+    b = {"tur": "belirsiz", "onem": "orta", "baslik": "b", "gerekce": "g", "maddeler": ["3.3"], "idareye_soru": "s"}
+    senaryo += [429] * 4 + [[("riskleri_sun", {"bulgular": [b]})]] * 5
+    senaryo += [[("riskleri_sun", {"bulgular": [{**b, "tur": "celiski", "maddeler": ["4.7", "5.5"]}]})]]
+    assert len(Agent(depo, c, bekle=lambda s: None).riskler()) == 2 and not senaryo
