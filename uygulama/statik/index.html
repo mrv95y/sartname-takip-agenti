@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Şartname Takip Agent'ı</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23134e4a'/><path d='M9 16l5 5 9-11' stroke='white' stroke-width='3.5' fill='none'/></svg>">
+<link rel="stylesheet" href="/statik/stil.css">
+</head>
+<body>
+<header>
+  <div><h1>Şartname Takip</h1><p id="belge"></p></div>
+  <label>Ekibim <select id="ekip"></select></label>
+</header>
+<nav id="menu" aria-label="Bölümler">
+  <button data-s="panel">Panel</button><button data-s="sor">Soru sor</button><button data-s="maddeler">Maddeler</button>
+  <button data-s="riskler">Riskler</button><button data-s="kayitlar">Kayıtlar</button><button data-s="olcum">Ölçüm</button>
+</nav>
+<main id="icerik" tabindex="-1"></main>
+<dialog id="pencere" aria-label="Madde ayrıntısı"></dialog>
+<div id="bildirim" role="status" aria-live="polite"></div>
+<script src="/statik/uygulama.js"></script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+{
+ "daginik": [
+  {
+   "id": "D01",
+   "soru": "Eğitimlerle ilgili şartnamede neler var?",
+   "kelime": "eğitim",
+   "beklenen": [
+    "7.1",
+    "7.2",
+    "7.4",
+    "7.5",
+    "7.6"
+   ]
+  },
+  {
+   "id": "D02",
+   "soru": "Sistemdeki işlem kayıtlarını ne kadar süre saklamamız gerekiyor?",
+   "kelime": "log",
+   "beklenen": [
+    "4.7",
+    "5.5"
+   ]
+  },
+  {
+   "id": "D03",
+   "soru": "Sistemin kesintisiz çalışmasıyla ilgili bütün beklentiler ve yaptırımlar neler?",
+   "kelime": "kesinti",
+   "beklenen": [
+    "5.9",
+    "8.6",
+    "9.2"
+   ]
+  },
+  {
+   "id": "D04",
+   "soru": "Vatandaş verileri nerede tutulmalı ve iş bittiğinde bu verilere ne olmalı?",
+   "kelime": "kişisel veri",
+   "beklenen": [
+    "5.1",
+    "10.3"
+   ]
+  },
+  {
+   "id": "D05",
+   "soru": "Yedekleme ve felaket sonrası toparlanma için ne isteniyor?",
+   "kelime": "yedek",
+   "beklenen": [
+    "5.6",
+    "5.7"
+   ]
+  },
+  {
+   "id": "D06",
+   "soru": "Performans ve yoğun kullanım için beklentiler neler?",
+   "kelime": "performans",
+   "beklenen": [
+    "3.3",
+    "3.4",
+    "6.3"
+   ]
+  },
+  {
+   "id": "D07",
+   "soru": "Her ay düzenli olarak hangi raporları vermeliyiz?",
+   "kelime": "aylık rapor",
+   "beklenen": [
+    "2.2",
+    "8.7"
+   ]
+  },
+  {
+   "id": "D08",
+   "soru": "Engelli kullanıcılar için neler yapmalıyız?",
+   "kelime": "engelli",
+   "beklenen": [
+    "3.5",
+    "7.3"
+   ]
+  },
+  {
+   "id": "D09",
+   "soru": "Kritik hata nedir ve hangi konuları etkiler?",
+   "kelime": "kritik hata",
+   "beklenen": [
+    "6.5",
+    "8.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "D10",
+   "soru": "Neleri İdareden onay ya da izin almadan yapamayız?",
+   "kelime": "onay",
+   "beklenen": [
+    "2.1",
+    "2.3",
+    "2.6"
+   ]
+  },
+  {
+   "id": "D11",
+   "soru": "Hangi durumlarda bizden para kesilir ve bunun sonucu ne olabilir?",
+   "kelime": "ceza",
+   "beklenen": [
+    "9.1",
+    "9.2",
+    "9.3"
+   ]
+  },
+  {
+   "id": "D12",
+   "soru": "Gizlilikle ilgili yükümlülüklerimiz neler?",
+   "kelime": "gizlilik",
+   "beklenen": [
+    "10.2",
+    "10.5"
+   ]
+  },
+  {
+   "id": "D13",
+   "soru": "Canlıya çıkmadan önce hangi testler yapılmalı?",
+   "kelime": "canlı",
+   "beklenen": [
+    "5.4",
+    "6.3"
+   ]
+  },
+  {
+   "id": "D14",
+   "soru": "Hangi çıktılar Türkçe olmak zorunda?",
+   "kelime": "türkçe",
+   "beklenen": [
+    "3.6",
+    "7.3"
+   ]
+  },
+  {
+   "id": "D15",
+   "soru": "Kaynak kodla ilgili ne deniyor, kod kime ait?",
+   "kelime": "kaynak kod",
+   "beklenen": [
+    "3.7",
+    "10.1"
+   ]
+  },
+  {
+   "id": "D16",
+   "soru": "Hatalara ne kadar sürede müdahale etmeliyiz?",
+   "kelime": "müdahale",
+   "beklenen": [
+    "8.3",
+    "8.4"
+   ]
+  },
+  {
+   "id": "D17",
+   "soru": "Güvenlik ihlali ya da yüksek risk çıkarsa İdareye ne kadar sürede haber vermeliyiz?",
+   "kelime": "ihlal",
+   "beklenen": [
+    "2.5",
+    "5.8"
+   ]
+  },
+  {
+   "id": "D18",
+   "soru": "Ödemeleri hangi aşamalarda alırız ve bu aşamalara nasıl ulaşılır?",
+   "kelime": "ödeme",
+   "beklenen": [
+    "6.5",
+    "6.6",
+    "9.4"
+   ]
+  },
+  {
+   "id": "D19",
+   "soru": "Eski sistemdeki kayıtların taşınması için ne isteniyor?",
+   "kelime": "aktarım",
+   "beklenen": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "id": "D20",
+   "soru": "Kimlik doğrulama ve giriş güvenliği için ne isteniyor?",
+   "kelime": "giriş",
+   "beklenen": [
+    "4.1",
+    "5.3"
+   ]
+  }
+ ],
+ "kapsam_disi": [
+  {
+   "id": "Y1",
+   "soru": "İşe başlarken avans ödenecek mi?"
+  },
+  {
+   "id": "Y2",
+   "soru": "Çalışanlar için servis ve yemek sağlanması gerekiyor mu?"
+  },
+  {
+   "id": "Y3",
+   "soru": "Platformun sosyal medya hesaplarını kim yönetecek?"
+  },
+  {
+   "id": "Y4",
+   "soru": "Döviz kuru değişirse fiyat farkı ödenir mi?"
+  },
+  {
+   "id": "Y5",
+   "soru": "Projede drone ile görüntü çekilmesi isteniyor mu?"
+  }
+ ],
+ "kusurlar": [
+  {
+   "id": "K01",
+   "tur": "belirsiz",
+   "maddeler": [
+    "3.3"
+   ],
+   "aciklama": "'Makul süre' ölçülebilir değil"
+  },
+  {
+   "id": "K02",
+   "tur": "belirsiz",
+   "maddeler": [
+    "3.8"
+   ],
+   "aciklama": "'Modern ve kullanıcı dostu' ölçülebilir değil"
+  },
+  {
+   "id": "K03",
+   "tur": "bosluk",
+   "maddeler": [
+    "3.9"
+   ],
+   "aciklama": "SMS ücretini kimin ödeyeceği yazmıyor"
+  },
+  {
+   "id": "K04",
+   "tur": "belirsiz",
+   "maddeler": [
+    "4.4"
+   ],
+   "aciklama": "Hangi kurum ve sistemler olduğu yazmıyor"
+  },
+  {
+   "id": "K05",
+   "tur": "celiski",
+   "maddeler": [
+    "4.7",
+    "5.5"
+   ],
+   "aciklama": "İşlem kayıtları 2 yıl saklanacak / 1 yılda silinecek"
+  },
+  {
+   "id": "K06",
+   "tur": "celiski",
+   "maddeler": [
+    "5.6",
+    "5.7"
+   ],
+   "aciklama": "Günde bir yedekle en fazla 1 saat veri kaybı sağlanamaz"
+  },
+  {
+   "id": "K07",
+   "tur": "celiski",
+   "maddeler": [
+    "5.9",
+    "8.6"
+   ],
+   "aciklama": "%99,9 oran ayda yaklaşık 43 dakikaya izin verir / 8 saat kesintiye izin var"
+  },
+  {
+   "id": "K08",
+   "tur": "bosluk",
+   "maddeler": [
+    "6.7"
+   ],
+   "aciklama": "Eksiklerin ne kadar sürede giderileceği yazmıyor"
+  },
+  {
+   "id": "K09",
+   "tur": "celiski",
+   "maddeler": [
+    "7.2",
+    "7.5"
+   ],
+   "aciklama": "Eğitim geçici kabulden önce bitecek / sonra başlayacak"
+  },
+  {
+   "id": "K10",
+   "tur": "belirsiz",
+   "maddeler": [
+    "8.4"
+   ],
+   "aciklama": "'En kısa süre' ölçülebilir değil"
+  }
+ ],
+ "uyum": [
+  {
+   "id": "U01",
+   "madde": "2.1",
+   "yapilan": "Proje planını işe başladıktan 11 gün sonra bütün ayrıntılarıyla İdarenin onayına sunduk.",
+   "beklenen": "karsiliyor",
+   "neden": ""
+  },
+  {
+   "id": "U02",
+   "madde": "3.6",
+   "yapilan": "Arayüzün tamamını Türkçe ve İngilizce hazırladık, dil seçimi her sayfada çalışıyor.",
+   "beklenen": "karsiliyor",
+   "neden": ""
+  },
+  {
+   "id": "U03",
+   "madde": "5.3",
+   "yapilan": "Bütün yönetici hesaplarında parola ve telefon uygulaması kodu ile iki adımlı giriş zorunlu. İstisna hesap yok.",
+   "beklenen": "karsiliyor",
+   "neden": ""
+  },
+  {
+   "id": "U04",
+   "madde": "6.4",
+   "yapilan": "Kabul testini 24 belediye personeliyle yaptık, 10 iş günü sürdü.",
+   "beklenen": "karsiliyor",
+   "neden": ""
+  },
+  {
+   "id": "U05",
+   "madde": "8.7",
+   "yapilan": "Destek taleplerini ve her talebin çözüm süresini içeren raporu her ay İdareye gönderiyoruz.",
+   "beklenen": "karsiliyor",
+   "neden": ""
+  },
+  {
+   "id": "U06",
+   "madde": "5.2",
+   "yapilan": "Bütün bağlantılar TLS 1.3 kullanıyor. Veritabanı diski şu anda şifreli değil.",
+   "beklenen": "eksik",
+   "neden": "Saklanan veri şifreli değil"
+  },
+  {
+   "id": "U07",
+   "madde": "5.6",
+   "yapilan": "Veritabanı her gece otomatik yedekleniyor, yedekler aynı sunucu odasındaki diskte 90 gün tutuluyor.",
+   "beklenen": "eksik",
+   "neden": "Farklı yerleşke şartı"
+  },
+  {
+   "id": "U08",
+   "madde": "5.4",
+   "yapilan": "Sızma testini kendi güvenlik ekibimiz yaptı, kritik ve yüksek bulguların hepsi kapatıldı.",
+   "beklenen": "eksik",
+   "neden": "Bağımsız kuruluş şartı"
+  },
+  {
+   "id": "U09",
+   "madde": "7.1",
+   "yapilan": "72 personele eğitim verdik. Eğitim 3 gün sürdü ve çevrim içi yapıldı.",
+   "beklenen": "eksik",
+   "neden": "Yüz yüze şartı"
+  },
+  {
+   "id": "U10",
+   "madde": "4.3",
+   "yapilan": "Aktarım raporunu hazırladık. Kayıt sayıları ve örneklem kontrolleri raporda var, hatalı kayıt oranı yüzde 0,4.",
+   "beklenen": "eksik",
+   "neden": "Oran binde 1'i aşıyor"
+  }
+ ]
+}
