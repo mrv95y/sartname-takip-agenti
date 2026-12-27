@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T09:18:47+00:00",
+ "zaman": "2026-12-27T09:23:23+00:00",
  "model": "gemini-3.5-flash-lite",
  "puan": {
   "daginik": {
@@ -41,10 +41,10 @@
    "toplam_bulgu": 20
   },
   "kontrol": {
-   "dogru": 0,
-   "calisan": 0,
+   "dogru": 6,
+   "calisan": 6,
    "toplam": 6,
-   "toplam_bulgu": null
+   "toplam_bulgu": 10
   }
  },
  "yanitlar": {
@@ -3851,6 +3851,268 @@
     "sure_ms": 127770,
     "girdi_token": 21415,
     "cikti_token": 2336
+   }
+  },
+  "KONTROL": {
+   "bulgular": [
+    {
+     "tur": "bosluk",
+     "idareye_soru": "Geçici deponun konumu ve adresi nedir?",
+     "baslik": "Geçici Deponun Yeri",
+     "maddeler": [
+      "1.1"
+     ],
+     "gerekce": "Geçici deponun neresi olacağı şartnamede belirtilmemiştir.",
+     "onem": "yuksek"
+    },
+    {
+     "tur": "bosluk",
+     "gerekce": "Kitap sayısı yaklaşık verilmiş ve barkod sistemini kimin sağlayacağı yazılmamıştır.",
+     "baslik": "Barkod Sistemi ve Kesin Kitap Sayısı",
+     "maddeler": [
+      "2.1"
+     ],
+     "idareye_soru": "Barkod sistemi ve okuyucu ekipmanları kim tarafından sağlanacaktır?",
+     "onem": "orta"
+    },
+    {
+     "gerekce": "Hasar gören kitapların bedelinin nasıl hesaplanacağı belirtilmemiştir.",
+     "baslik": "Kitap Hasar Bedeli Tespiti",
+     "maddeler": [
+      "2.2"
+     ],
+     "tur": "bosluk",
+     "onem": "orta",
+     "idareye_soru": "Hasar gören kitapların bedeli hangi kriterlere göre belirlenecektir?"
+    },
+    {
+     "gerekce": "Geçici deponun kirasını hangi tarafın ödeyeceği yazılmamıştır.",
+     "tur": "bosluk",
+     "baslik": "Depo Kirası Ödemesi",
+     "maddeler": [
+      "2.3"
+     ],
+     "idareye_soru": "Geçici deponun kirası Yüklenici tarafından mı ödenecektir?",
+     "onem": "yuksek"
+    },
+    {
+     "gerekce": "\"Uygun nem ve sıcaklık\" ifadesi ölçülebilir bir değer içermemektedir.",
+     "onem": "yuksek",
+     "tur": "belirsiz",
+     "idareye_soru": "Geçici deponun sahip olması gereken spesifik sıcaklık ve nem aralığı nedir?",
+     "baslik": "Depo Sıcaklık ve Nem Koşulları",
+     "maddeler": [
+      "2.4"
+     ]
+    },
+    {
+     "idareye_soru": "Gürültülü işlerin hangi saatlerde yapılması istenmektedir?",
+     "baslik": "Çalışma Saatleri Çelişkisi",
+     "maddeler": [
+      "3.3"
+     ],
+     "tur": "belirsiz",
+     "gerekce": "Madde 1.3'e göre çalışmalar yalnızca 09.00-17.00 arası yapılabilirken, Madde 3.3'e göre gürültülü işler 08.30-17.30 dışında yapılmalıdır, bu durum çelişki yaratmaktadır.",
+     "onem": "yuksek"
+    },
+    {
+     "gerekce": "\"Birinci sınıf ve estetik\" ifadelerinin ölçüsü bulunmamaktadır.",
+     "maddeler": [
+      "3.6"
+     ],
+     "onem": "orta",
+     "idareye_soru": "Kullanılacak malzemelerin birinci sınıf ve estetik olduğu hangi standartlara göre değerlendirilecektir?",
+     "baslik": "Malzeme Kalitesi ve Estetik Tanımı",
+     "tur": "belirsiz"
+    },
+    {
+     "baslik": "Yeni Sistemlerin Eğitimi Belirsizliği",
+     "gerekce": "Kütüphane personeline yeni sistemlerin kullanımının 'anlatılacağı' ifade edilmiş ancak bu eğitimin süresi, kapsamı, yöntemi veya belgelendirilip belgelendirilmeyeceği belirtilmemiştir.",
+     "tur": "belirsiz",
+     "onem": "orta",
+     "idareye_soru": "Kütüphane personeline verilecek yeni sistem kullanım eğitimi için süre, kişi sayısı ve belgelendirme şartı var mıdır?",
+     "maddeler": [
+      "4.6"
+     ]
+    },
+    {
+     "gerekce": "Madde 1.3 çalışmaların yalnızca hafta içi 09.00-17.00 arasında yapılabileceğini belirtirken, Madde 3.3 gürültülü işlerin hafta içi 08.30-17.30 saatleri dışında yapılması gerektiğini şart koşmaktadır. Bu durum, izin verilen çalışma saatleri dışında gürültülü iş yapılmasını engellemektedir.",
+     "baslik": "Çalışma Saatleri ile Gürültülü İş Saatleri Çelişkisi",
+     "maddeler": [
+      "1.3",
+      "3.3"
+     ],
+     "idareye_soru": "Gürültülü işlerin yapılabilmesi için çalışma saatleri 08.30-17.30 dışındaki saatleri kapsayacak şekilde genişletilecek midir?",
+     "onem": "yuksek",
+     "tur": "celiski"
+    },
+    {
+     "maddeler": [
+      "4.3",
+      "4.4"
+     ],
+     "gerekce": "Madde 4.3 kesin teminatın 24 aylık garanti süresinin tamamı boyunca idarede tutulacağını belirtirken, Madde 4.4 kesin teminatın kesin kabulün yapıldığı gün (12. ayda) iade edileceğini öngörmektedir.",
+     "onem": "yuksek",
+     "baslik": "Kesin Teminat İadesi ile Garanti Süresi Çelişkisi",
+     "idareye_soru": "Kesin teminat kesin kabulün yapıldığı gün mü iade edilecektir, yoksa 24 aylık garanti süresi boyunca idarede tutulmaya devam edilecek midir?",
+     "tur": "celiski"
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.8-flash"
+     },
+     {
+      "tur": "hata",
+      "ad": "Gemini şu anda yanıt vermiyor (kod 504). Biraz sonra yeniden deneyin."
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "tur": "bosluk",
+         "idareye_soru": "Geçici deponun konumu ve adresi nedir?",
+         "baslik": "Geçici Deponun Yeri",
+         "maddeler": [
+          "1.1"
+         ],
+         "gerekce": "Geçici deponun neresi olacağı şartnamede belirtilmemiştir.",
+         "onem": "yuksek"
+        },
+        {
+         "tur": "bosluk",
+         "gerekce": "Kitap sayısı yaklaşık verilmiş ve barkod sistemini kimin sağlayacağı yazılmamıştır.",
+         "baslik": "Barkod Sistemi ve Kesin Kitap Sayısı",
+         "maddeler": [
+          "2.1"
+         ],
+         "idareye_soru": "Barkod sistemi ve okuyucu ekipmanları kim tarafından sağlanacaktır?",
+         "onem": "orta"
+        },
+        {
+         "gerekce": "Hasar gören kitapların bedelinin nasıl hesaplanacağı belirtilmemiştir.",
+         "baslik": "Kitap Hasar Bedeli Tespiti",
+         "maddeler": [
+          "2.2"
+         ],
+         "tur": "bosluk",
+         "onem": "orta",
+         "idareye_soru": "Hasar gören kitapların bedeli hangi kriterlere göre belirlenecektir?"
+        },
+        {
+         "gerekce": "Geçici deponun kirasını hangi tarafın ödeyeceği yazılmamıştır.",
+         "tur": "bosluk",
+         "baslik": "Depo Kirası Ödemesi",
+         "maddeler": [
+          "2.3"
+         ],
+         "idareye_soru": "Geçici deponun kirası Yüklenici tarafından mı ödenecektir?",
+         "onem": "yuksek"
+        },
+        {
+         "gerekce": "\"Uygun nem ve sıcaklık\" ifadesi ölçülebilir bir değer içermemektedir.",
+         "onem": "yuksek",
+         "tur": "belirsiz",
+         "idareye_soru": "Geçici deponun sahip olması gereken spesifik sıcaklık ve nem aralığı nedir?",
+         "baslik": "Depo Sıcaklık ve Nem Koşulları",
+         "maddeler": [
+          "2.4"
+         ]
+        },
+        {
+         "idareye_soru": "Gürültülü işlerin hangi saatlerde yapılması istenmektedir?",
+         "baslik": "Çalışma Saatleri Çelişkisi",
+         "maddeler": [
+          "3.3"
+         ],
+         "tur": "belirsiz",
+         "gerekce": "Madde 1.3'e göre çalışmalar yalnızca 09.00-17.00 arası yapılabilirken, Madde 3.3'e göre gürültülü işler 08.30-17.30 dışında yapılmalıdır, bu durum çelişki yaratmaktadır.",
+         "onem": "yuksek"
+        },
+        {
+         "gerekce": "\"Birinci sınıf ve estetik\" ifadelerinin ölçüsü bulunmamaktadır.",
+         "maddeler": [
+          "3.6"
+         ],
+         "onem": "orta",
+         "idareye_soru": "Kullanılacak malzemelerin birinci sınıf ve estetik olduğu hangi standartlara göre değerlendirilecektir?",
+         "baslik": "Malzeme Kalitesi ve Estetik Tanımı",
+         "tur": "belirsiz"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "baslik": "Yeni Sistemlerin Eğitimi Belirsizliği",
+         "gerekce": "Kütüphane personeline yeni sistemlerin kullanımının 'anlatılacağı' ifade edilmiş ancak bu eğitimin süresi, kapsamı, yöntemi veya belgelendirilip belgelendirilmeyeceği belirtilmemiştir.",
+         "tur": "belirsiz",
+         "onem": "orta",
+         "idareye_soru": "Kütüphane personeline verilecek yeni sistem kullanım eğitimi için süre, kişi sayısı ve belgelendirme şartı var mıdır?",
+         "maddeler": [
+          "4.6"
+         ]
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "gerekce": "Madde 1.3 çalışmaların yalnızca hafta içi 09.00-17.00 arasında yapılabileceğini belirtirken, Madde 3.3 gürültülü işlerin hafta içi 08.30-17.30 saatleri dışında yapılması gerektiğini şart koşmaktadır. Bu durum, izin verilen çalışma saatleri dışında gürültülü iş yapılmasını engellemektedir.",
+         "baslik": "Çalışma Saatleri ile Gürültülü İş Saatleri Çelişkisi",
+         "maddeler": [
+          "1.3",
+          "3.3"
+         ],
+         "idareye_soru": "Gürültülü işlerin yapılabilmesi için çalışma saatleri 08.30-17.30 dışındaki saatleri kapsayacak şekilde genişletilecek midir?",
+         "onem": "yuksek",
+         "tur": "celiski"
+        },
+        {
+         "maddeler": [
+          "4.3",
+          "4.4"
+         ],
+         "gerekce": "Madde 4.3 kesin teminatın 24 aylık garanti süresinin tamamı boyunca idarede tutulacağını belirtirken, Madde 4.4 kesin teminatın kesin kabulün yapıldığı gün (12. ayda) iade edileceğini öngörmektedir.",
+         "onem": "yuksek",
+         "baslik": "Kesin Teminat İadesi ile Garanti Süresi Çelişkisi",
+         "idareye_soru": "Kesin teminat kesin kabulün yapıldığı gün mü iade edilecektir, yoksa 24 aylık garanti süresi boyunca idarede tutulmaya devam edilecek midir?",
+         "tur": "celiski"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 197552,
+    "girdi_token": 4365,
+    "cikti_token": 1248
    }
   }
  }

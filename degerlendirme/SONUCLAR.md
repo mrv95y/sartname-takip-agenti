@@ -1,6 +1,6 @@
 # Ölçüm sonuçları
 
-Tarih: 2026-12-27T09:18:47+00:00 | Model: gemini-3.5-flash-lite
+Tarih: 2026-12-27T09:23:23+00:00 | Model: gemini-3.5-flash-lite
 
 | Ölçüm | Hedef | Sonuç |
 |---|---|---|
@@ -10,7 +10,7 @@ Tarih: 2026-12-27T09:18:47+00:00 | Model: gemini-3.5-flash-lite
 | Eksik işe "karşılıyor" dememe | 5/5 | 5/5 |
 | Tam yapılmış işe "karşılıyor" deme | - | 5/5 |
 | Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | 8/10 |
-| Aynı tarama, ayar yapılmayan ikinci şartname | - | henüz tamamlanmadı (0/6 çalıştı) |
+| Aynı tarama, ayar yapılmayan ikinci şartname | - | 6/6 |
 
 Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 
@@ -54,7 +54,7 @@ Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 | 7.2, 7.5 | Eğitim geçici kabulden önce bitecek / sonra başlayacak | ✅ |
 | 8.4 | 'En kısa süre' ölçülebilir değil | ✅ |
 
-Toplam bulgu: 20. İkinci şartnamede: None. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
+Toplam bulgu: 20. İkinci şartnamede: 10. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
 
 ## Nasıl puanlandı
 
