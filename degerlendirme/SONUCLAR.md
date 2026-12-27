@@ -1,6 +1,6 @@
 # Ölçüm sonuçları
 
-Tarih: 2026-12-27T09:02:17+00:00 | Model: gemini-3.5-flash-lite
+Tarih: 2026-12-27T09:10:59+00:00 | Model: gemini-3.5-flash-lite
 
 | Ölçüm | Hedef | Sonuç |
 |---|---|---|
@@ -9,8 +9,8 @@ Tarih: 2026-12-27T09:02:17+00:00 | Model: gemini-3.5-flash-lite
 | Şartnamede olmayan konu: "bulamadım" deme | 5/5 | 5/5 |
 | Eksik işe "karşılıyor" dememe | 5/5 | 5/5 |
 | Tam yapılmış işe "karşılıyor" deme | - | 5/5 |
-| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | 8/10 |
-| Aynı tarama, ayar yapılmayan ikinci şartname | - | 6/6 |
+| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | henüz tamamlanmadı (0/10 çalıştı) |
+| Aynı tarama, ayar yapılmayan ikinci şartname | - | henüz tamamlanmadı (0/6 çalıştı) |
 
 Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 
@@ -43,18 +43,18 @@ Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 
 | Maddeler | Kusur | Yakalandı mı |
 |---|---|---|
-| 3.3 | 'Makul süre' ölçülebilir değil | ✅ |
-| 3.8 | 'Modern ve kullanıcı dostu' ölçülebilir değil | ✅ |
-| 3.9 | SMS ücretini kimin ödeyeceği yazmıyor | ✅ |
-| 4.4 | Hangi kurum ve sistemler olduğu yazmıyor | ✅ |
-| 4.7, 5.5 | İşlem kayıtları 2 yıl saklanacak / 1 yılda silinecek | ✅ |
-| 5.6, 5.7 | Günde bir yedekle en fazla 1 saat veri kaybı sağlanamaz | ❌ |
-| 5.9, 8.6 | %99,9 oran ayda yaklaşık 43 dakikaya izin verir / 8 saat kesintiye izin var | ❌ |
-| 6.7 | Eksiklerin ne kadar sürede giderileceği yazmıyor | ✅ |
-| 7.2, 7.5 | Eğitim geçici kabulden önce bitecek / sonra başlayacak | ✅ |
-| 8.4 | 'En kısa süre' ölçülebilir değil | ✅ |
+| 3.3 | 'Makul süre' ölçülebilir değil | - |
+| 3.8 | 'Modern ve kullanıcı dostu' ölçülebilir değil | - |
+| 3.9 | SMS ücretini kimin ödeyeceği yazmıyor | - |
+| 4.4 | Hangi kurum ve sistemler olduğu yazmıyor | - |
+| 4.7, 5.5 | İşlem kayıtları 2 yıl saklanacak / 1 yılda silinecek | - |
+| 5.6, 5.7 | Günde bir yedekle en fazla 1 saat veri kaybı sağlanamaz | - |
+| 5.9, 8.6 | %99,9 oran ayda yaklaşık 43 dakikaya izin verir / 8 saat kesintiye izin var | - |
+| 6.7 | Eksiklerin ne kadar sürede giderileceği yazmıyor | - |
+| 7.2, 7.5 | Eğitim geçici kabulden önce bitecek / sonra başlayacak | - |
+| 8.4 | 'En kısa süre' ölçülebilir değil | - |
 
-Toplam bulgu: 19. İkinci şartnamede: 9. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
+Toplam bulgu: None. İkinci şartnamede: None. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
 
 ## Nasıl puanlandı
 
