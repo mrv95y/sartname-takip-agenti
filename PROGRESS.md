@@ -8,8 +8,8 @@
 - [x] Arayüz ve tek komutla başlatma
 - [x] Testler ve kelime araması ölçümü
 - [x] GitHub'a yükleme
-- [x] Gerçek modelle ölçüm ve iyileştirme (3 tur)
-- [ ] 4. turun kalan 10 işi (Gemini kotası yenilenince)
+- [x] Gerçek modelle ölçüm ve iyileştirme
+- [x] 4. turun kalan 10 işi ve risk taraması düzeltmesi
 - [x] Yapay zekânın hazırladığı video demo
 
 ## 26 Aralık 2026
@@ -52,3 +52,22 @@
 - Karar: yarım sonuç tamamlanmış gibi gösterilmiyor; README'de son tam tur esas alındı.
 
 **Video:** HyperFrames ile hazırlandı. Ekranlar gerçek uygulamadan, yanıtlar 3. turun kayıtlarından.
+
+## 27 Aralık 2026
+
+**Dördüncü ölçüm tamamlandı** (`degerlendirme/sonuclar-dorduncu.json`): dağınık 18/20, "bulamadım" 5/5, eksik işler 5/5, tam işler 5/5, risk 8/10, ikinci şartname 5/6. Bütün hedefler tuttu.
+
+**Ne ters gitti:** risk taraması 25 dakika sürdü. Güçlü model yanıt vermediğinde her adımda dört kez bekleniyordu.
+
+| Değişiklik | Risk | İkinci şartname | Süre |
+|---|---|---|---|
+| Önce | 8/10 | 5/6 | yaklaşık 25 dk |
+| Güçlü model bir kez denenir, olmazsa hızlı modelle sürer (`sonuclar-besinci-risk.json`) | 6/10 | 5/6 | 1 dakikadan az |
+| Ek olarak risk işlerinde düşünme düzeyi "yüksek" (`sonuclar-altinci-risk.json`) | 8/10 | 6/6 | birkaç dakika |
+| Aynı ayarla tekrar (`sonuclar.json`) | 8/10 | 6/6 | birkaç dakika |
+
+- Hızlı modelin varsayılan düşünme düzeyi "minimal". Yalnızca risk işlerinde yükseltildi, çünkü soru yanıtlama zaten hedefte ve hızlı.
+- Gemini gün içinde birkaç kez 503 (geçici olarak meşgul) verdi; ölçüm kaldığı yerden sürdürüldü.
+- Bir kez test başarısızken kod yüklendi; hemen ardından düzeltildi.
+- Açık kalan: hesap gerektiren iki çelişki (5.6-5.7 ve 5.9-8.6) hâlâ yakalanmıyor.
+- Video yeni sonuçlarla yeniden üretildi.
