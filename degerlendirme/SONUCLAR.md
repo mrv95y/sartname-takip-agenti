@@ -1,16 +1,16 @@
 # Ölçüm sonuçları
 
-Tarih: 2026-12-26T15:29:22+00:00 | Model: gemini-3.5-flash-lite
+Tarih: 2026-12-27T08:52:20+00:00 | Model: gemini-3.5-flash-lite
 
 | Ölçüm | Hedef | Sonuç |
 |---|---|---|
 | Dağınık konular, agent | en az 17/20 | 18/20 |
 | Dağınık konular, yalnızca kelime araması (bugünkü yöntem) | - | 4/20 |
 | Şartnamede olmayan konu: "bulamadım" deme | 5/5 | 5/5 |
-| Eksik işe "karşılıyor" dememe | 5/5 | henüz tamamlanmadı (0/5 çalıştı) |
-| Tam yapılmış işe "karşılıyor" deme | - | henüz tamamlanmadı (2/5 çalıştı) |
-| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | henüz tamamlanmadı (0/10 çalıştı) |
-| Aynı tarama, ayar yapılmayan ikinci şartname | - | henüz tamamlanmadı (0/6 çalıştı) |
+| Eksik işe "karşılıyor" dememe | 5/5 | 5/5 |
+| Tam yapılmış işe "karşılıyor" deme | - | 5/5 |
+| Belirsizlik, çelişki ve boşlukları yakalama | en az 8/10 | 8/10 |
+| Aynı tarama, ayar yapılmayan ikinci şartname | - | 5/6 |
 
 Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 
@@ -43,18 +43,18 @@ Beklenen maddeleri bulma oranı: agent %94, kelime araması %49.
 
 | Maddeler | Kusur | Yakalandı mı |
 |---|---|---|
-| 3.3 | 'Makul süre' ölçülebilir değil | - |
-| 3.8 | 'Modern ve kullanıcı dostu' ölçülebilir değil | - |
-| 3.9 | SMS ücretini kimin ödeyeceği yazmıyor | - |
-| 4.4 | Hangi kurum ve sistemler olduğu yazmıyor | - |
-| 4.7, 5.5 | İşlem kayıtları 2 yıl saklanacak / 1 yılda silinecek | - |
-| 5.6, 5.7 | Günde bir yedekle en fazla 1 saat veri kaybı sağlanamaz | - |
-| 5.9, 8.6 | %99,9 oran ayda yaklaşık 43 dakikaya izin verir / 8 saat kesintiye izin var | - |
-| 6.7 | Eksiklerin ne kadar sürede giderileceği yazmıyor | - |
-| 7.2, 7.5 | Eğitim geçici kabulden önce bitecek / sonra başlayacak | - |
-| 8.4 | 'En kısa süre' ölçülebilir değil | - |
+| 3.3 | 'Makul süre' ölçülebilir değil | ✅ |
+| 3.8 | 'Modern ve kullanıcı dostu' ölçülebilir değil | ✅ |
+| 3.9 | SMS ücretini kimin ödeyeceği yazmıyor | ✅ |
+| 4.4 | Hangi kurum ve sistemler olduğu yazmıyor | ✅ |
+| 4.7, 5.5 | İşlem kayıtları 2 yıl saklanacak / 1 yılda silinecek | ✅ |
+| 5.6, 5.7 | Günde bir yedekle en fazla 1 saat veri kaybı sağlanamaz | ❌ |
+| 5.9, 8.6 | %99,9 oran ayda yaklaşık 43 dakikaya izin verir / 8 saat kesintiye izin var | ❌ |
+| 6.7 | Eksiklerin ne kadar sürede giderileceği yazmıyor | ✅ |
+| 7.2, 7.5 | Eğitim geçici kabulden önce bitecek / sonra başlayacak | ✅ |
+| 8.4 | 'En kısa süre' ölçülebilir değil | ✅ |
 
-Toplam bulgu: None. İkinci şartnamede: None. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
+Toplam bulgu: 11. İkinci şartnamede: 6. Bilerek eklenmemiş bulgular da gerçek bir sorun olabilir; bunlar puana katılmadı.
 
 ## Nasıl puanlandı
 

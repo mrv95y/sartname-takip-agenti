@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-26T15:29:22+00:00",
+ "zaman": "2026-12-27T08:52:20+00:00",
  "model": "gemini-3.5-flash-lite",
  "puan": {
   "daginik": {
@@ -23,28 +23,28 @@
    "hedef": 5
   },
   "uyum_eksik": {
-   "dogru": 0,
-   "calisan": 0,
+   "dogru": 5,
+   "calisan": 5,
    "toplam": 5,
    "hedef": 5
   },
   "uyum_tam": {
-   "dogru": 2,
-   "calisan": 2,
+   "dogru": 5,
+   "calisan": 5,
    "toplam": 5
   },
   "kusurlar": {
-   "dogru": 0,
-   "calisan": 0,
+   "dogru": 8,
+   "calisan": 10,
    "toplam": 10,
    "hedef": 8,
-   "toplam_bulgu": null
+   "toplam_bulgu": 11
   },
   "kontrol": {
-   "dogru": 0,
-   "calisan": 0,
+   "dogru": 5,
+   "calisan": 6,
    "toplam": 6,
-   "toplam_bulgu": null
+   "toplam_bulgu": 6
   }
  },
  "yanitlar": {
@@ -2850,6 +2850,773 @@
     "sure_ms": 5440,
     "girdi_token": 3591,
     "cikti_token": 195
+   }
+  },
+  "U03": {
+   "maddeler": [
+    "5.3"
+   ],
+   "durum": "karsiliyor",
+   "idareye_soru": "",
+   "eksikler": [],
+   "oneriler": [],
+   "gerekce": "Madde 5.3'te yönetici hesapları için çok faktörlü kimlik doğrulama zorunluluğu yer almaktadır. Ekibin yazdığı metin, bütün yönetici hesaplarında parola ve telefon uygulaması kodu ile iki adımlı girişi (çok faktörlü kimlik doğrulama) zorunlu kıldığından şartnameyi eksiksiz karşılamaktadır.",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "Madde 5.3"
+      },
+      "sonuc": [
+       "9.2",
+       "9.1",
+       "1.5",
+       "6.3",
+       "10.2",
+       "2.2",
+       "5.2",
+       "7.1",
+       "8.5",
+       "7.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.3"
+       ]
+      },
+      "sonuc": [
+       "5.3"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "maddeler": [
+        "5.3"
+       ],
+       "durum": "karsiliyor",
+       "idareye_soru": "",
+       "eksikler": [],
+       "oneriler": [],
+       "gerekce": "Madde 5.3'te yönetici hesapları için çok faktörlü kimlik doğrulama zorunluluğu yer almaktadır. Ekibin yazdığı metin, bütün yönetici hesaplarında parola ve telefon uygulaması kodu ile iki adımlı girişi (çok faktörlü kimlik doğrulama) zorunlu kıldığından şartnameyi eksiksiz karşılamaktadır."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 5502,
+    "girdi_token": 3653,
+    "cikti_token": 184
+   }
+  },
+  "U04": {
+   "idareye_soru": "",
+   "durum": "karsiliyor",
+   "eksikler": [],
+   "maddeler": [
+    "6.4"
+   ],
+   "gerekce": "Madde 6.4'te kullanıcı kabul testinin en az 20 belediye personelinin katılımıyla 10 iş günü sürmesi şart koşulmuştur. Ekibin yazdığı metne göre test 24 personel ile (en az 20 şartını sağlamaktadır) ve 10 iş günü sürmüştür. Tüm koşullar karşılanmaktadır.",
+   "oneriler": [],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "6.4"
+       ]
+      },
+      "sonuc": [
+       "6.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "idareye_soru": "",
+       "durum": "karsiliyor",
+       "eksikler": [],
+       "maddeler": [
+        "6.4"
+       ],
+       "gerekce": "Madde 6.4'te kullanıcı kabul testinin en az 20 belediye personelinin katılımıyla 10 iş günü sürmesi şart koşulmuştur. Ekibin yazdığı metne göre test 24 personel ile (en az 20 şartını sağlamaktadır) ve 10 iş günü sürmüştür. Tüm koşullar karşılanmaktadır.",
+       "oneriler": []
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3545,
+    "girdi_token": 1754,
+    "cikti_token": 154
+   }
+  },
+  "U05": {
+   "oneriler": [],
+   "maddeler": [
+    "8.7"
+   ],
+   "idareye_soru": "",
+   "durum": "karsiliyor",
+   "gerekce": "Madde 8.7, destek taleplerinin ve çözüm sürelerinin her ay İdareye raporlanmasını istemektedir. Ekibin yazdığı metin, destek taleplerini ve her talebin çözüm süresini içeren raporun her ay İdareye gönderileceğini açıkça ifade etmektedir. Tüm koşullar karşılanmaktadır.",
+   "eksikler": [],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "8.7"
+      },
+      "sonuc": [
+       "8.6",
+       "8.2",
+       "8.3",
+       "6.2",
+       "9.2",
+       "1.5",
+       "4.6",
+       "9.1",
+       "4.2",
+       "4.3"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "8.7"
+       ]
+      },
+      "sonuc": [
+       "8.7"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "oneriler": [],
+       "maddeler": [
+        "8.7"
+       ],
+       "idareye_soru": "",
+       "durum": "karsiliyor",
+       "gerekce": "Madde 8.7, destek taleplerinin ve çözüm sürelerinin her ay İdareye raporlanmasını istemektedir. Ekibin yazdığı metin, destek taleplerini ve her talebin çözüm süresini içeren raporun her ay İdareye gönderileceğini açıkça ifade etmektedir. Tüm koşullar karşılanmaktadır.",
+       "eksikler": []
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 3993,
+    "girdi_token": 3658,
+    "cikti_token": 165
+   }
+  },
+  "U06": {
+   "eksikler": [
+    "Veriler saklanırken AES-256 ile şifrelenmemektedir (veritabanı diski şu anda şifreli değil)."
+   ],
+   "maddeler": [
+    "5.2"
+   ],
+   "durum": "eksik",
+   "gerekce": "Madde 5.2'ye göre verilerin hem iletim sırasında TLS 1.3 hem de saklanırken AES-256 ile şifrelenmesi gerekmektedir. Ekip iletişimin TLS 1.3 kullandığını belirtmiş ancak saklama aşamasında AES-256 şifrelemesinin uygulanmadığını ifade etmiştir.",
+   "oneriler": [
+    "Veritabanı disklerinin ve depolama alanlarının AES-256 standardına uygun olarak şifrelenmesi sağlanmalıdır."
+   ],
+   "idareye_soru": "",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.2"
+       ]
+      },
+      "sonuc": [
+       "5.2"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "eksikler": [
+        "Veriler saklanırken AES-256 ile şifrelenmemektedir (veritabanı diski şu anda şifreli değil)."
+       ],
+       "maddeler": [
+        "5.2"
+       ],
+       "durum": "eksik",
+       "gerekce": "Madde 5.2'ye göre verilerin hem iletim sırasında TLS 1.3 hem de saklanırken AES-256 ile şifrelenmesi gerekmektedir. Ekip iletişimin TLS 1.3 kullandığını belirtmiş ancak saklama aşamasında AES-256 şifrelemesinin uygulanmadığını ifade etmiştir.",
+       "oneriler": [
+        "Veritabanı disklerinin ve depolama alanlarının AES-256 standardına uygun olarak şifrelenmesi sağlanmalıdır."
+       ],
+       "idareye_soru": ""
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 2271,
+    "girdi_token": 1793,
+    "cikti_token": 215
+   }
+  },
+  "U07": {
+   "gerekce": "Madde 5.6, yedeklerin \"farklı bir yerleşkede\" saklanmasını zorunlu kılmaktadır. Ekibin yazdığı metinde ise yedeklerin \"aynı sunucu odasındaki diskte\" tutulduğu belirtilmiştir. Bu durum şartnameye aykırıdır.",
+   "oneriler": [
+    "Yedeklerin farklı bir yerleşkede saklanmasını sağlayacak altyapı düzenlemesini yapın ve ekibin yazdığı metni buna göre güncelleyin."
+   ],
+   "maddeler": [
+    "5.6"
+   ],
+   "eksikler": [
+    "Yedekler aynı sunucu odasındaki diskte tutuluyor, şartnamenin istediği gibi farklı bir yerleşkede saklanmıyor."
+   ],
+   "idareye_soru": "",
+   "durum": "eksik",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "5.6"
+      },
+      "sonuc": [
+       "6.3",
+       "9.1",
+       "9.2",
+       "3.4",
+       "1.5",
+       "10.2",
+       "6.6",
+       "2.2",
+       "7.6",
+       "4.6"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.6"
+       ]
+      },
+      "sonuc": [
+       "5.6"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "gerekce": "Madde 5.6, yedeklerin \"farklı bir yerleşkede\" saklanmasını zorunlu kılmaktadır. Ekibin yazdığı metinde ise yedeklerin \"aynı sunucu odasındaki diskte\" tutulduğu belirtilmiştir. Bu durum şartnameye aykırıdır.",
+       "oneriler": [
+        "Yedeklerin farklı bir yerleşkede saklanmasını sağlayacak altyapı düzenlemesini yapın ve ekibin yazdığı metni buna göre güncelleyin."
+       ],
+       "maddeler": [
+        "5.6"
+       ],
+       "eksikler": [
+        "Yedekler aynı sunucu odasındaki diskte tutuluyor, şartnamenin istediği gibi farklı bir yerleşkede saklanmıyor."
+       ],
+       "idareye_soru": "",
+       "durum": "eksik"
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 4095,
+    "girdi_token": 3653,
+    "cikti_token": 236
+   }
+  },
+  "U08": {
+   "idareye_soru": "Sızma testinin kendi iç ekibimiz tarafından yapılması kabul edilebilir mi, yoksa mutlaka dışarıdan bağımsız bir kuruluş mu şarttır?",
+   "oneriler": [
+    "Sızma testinin şartnamede belirtildiği gibi bağımsız dış bir kuruluşa yaptırılması sağlanmalıdır."
+   ],
+   "eksikler": [
+    "Sızma testinin \"bağımsız bir kuruluş\" yerine kendi güvenlik ekibiniz tarafından yapılmış olması."
+   ],
+   "maddeler": [
+    "5.4"
+   ],
+   "durum": "eksik",
+   "gerekce": "Madde 5.4, sızma testinin bağımsız bir kuruluşa yaptırılmasını zorunlu kılmaktadır. Ekip ise testi kendi iç güvenlik ekibinin yaptığını belirtmiştir.",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "5.4"
+       ]
+      },
+      "sonuc": [
+       "5.4"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "idareye_soru": "Sızma testinin kendi iç ekibimiz tarafından yapılması kabul edilebilir mi, yoksa mutlaka dışarıdan bağımsız bir kuruluş mu şarttır?",
+       "oneriler": [
+        "Sızma testinin şartnamede belirtildiği gibi bağımsız dış bir kuruluşa yaptırılması sağlanmalıdır."
+       ],
+       "eksikler": [
+        "Sızma testinin \"bağımsız bir kuruluş\" yerine kendi güvenlik ekibiniz tarafından yapılmış olması."
+       ],
+       "maddeler": [
+        "5.4"
+       ],
+       "durum": "eksik",
+       "gerekce": "Madde 5.4, sızma testinin bağımsız bir kuruluşa yaptırılmasını zorunlu kılmaktadır. Ekip ise testi kendi iç güvenlik ekibinin yaptığını belirtmiştir."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 2135,
+    "girdi_token": 1825,
+    "cikti_token": 198
+   }
+  },
+  "U09": {
+   "maddeler": [
+    "7.1"
+   ],
+   "durum": "eksik",
+   "eksikler": [
+    "Eğitimin yüz yüze yapılması gerekirken çevrim içi yapılmıştır."
+   ],
+   "idareye_soru": "",
+   "oneriler": [
+    "Eğitimlerin şartnamede belirtildiği gibi yüz yüze gerçekleştirilmesi sağlanmalıdır."
+   ],
+   "gerekce": "Madde 7.1'de eğitimin 'yüz yüze' yapılacağı açıkça belirtilmiştir. Ancak ekip eğitimin 'çevrim içi' yapıldığını belirtmiştir. Personel sayısı (72) ve süre (3 gün) koşulları sağlanmıştır.",
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "sartname_ara",
+      "girdi": {
+       "sorgu": "7.1"
+      },
+      "sonuc": [
+       "4.2",
+       "4.3",
+       "8.2",
+       "9.2",
+       "4.6",
+       "5.5",
+       "3.1",
+       "5.2",
+       "5.1",
+       "2.5"
+      ]
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "7.1"
+       ]
+      },
+      "sonuc": [
+       "7.1"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "maddeler": [
+        "7.1"
+       ],
+       "durum": "eksik",
+       "eksikler": [
+        "Eğitimin yüz yüze yapılması gerekirken çevrim içi yapılmıştır."
+       ],
+       "idareye_soru": "",
+       "oneriler": [
+        "Eğitimlerin şartnamede belirtildiği gibi yüz yüze gerçekleştirilmesi sağlanmalıdır."
+       ],
+       "gerekce": "Madde 7.1'de eğitimin 'yüz yüze' yapılacağı açıkça belirtilmiştir. Ancak ekip eğitimin 'çevrim içi' yapıldığını belirtmiştir. Personel sayısı (72) ve süre (3 gün) koşulları sağlanmıştır."
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 30041,
+    "girdi_token": 3649,
+    "cikti_token": 192
+   }
+  },
+  "U10": {
+   "idareye_soru": "",
+   "gerekce": "Şartname, hatalı kayıt oranının binde 1'i (yüzde 0,1) geçemeyeceğini şart koşmaktadır. Ekip ise hatalı kayıt oranını yüzde 0,4 olarak belirtmiştir; bu durum şartnamedeki eşiği aşmaktadır.",
+   "oneriler": [
+    "Hatalı kayıt oranının binde 1 (%0,1) veya altına düşürülmesi için veri aktarım kalitesinin artırılması ve hatalı kayıtların düzeltilmesi gerekir."
+   ],
+   "durum": "eksik",
+   "maddeler": [
+    "4.3"
+   ],
+   "eksikler": [
+    "Şartnamede hatalı kayıt oranı en fazla binde 1 (%0,1) olarak belirlenmiştir. Ekibin bildirdiği oran (%0,4) bu sınırın üzerindedir."
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "arac",
+      "ad": "madde_oku",
+      "girdi": {
+       "nolar": [
+        "4.3"
+       ]
+      },
+      "sonuc": [
+       "4.3"
+      ]
+     },
+     {
+      "tur": "hook",
+      "ad": "uyum_sun",
+      "girdi": {
+       "idareye_soru": "",
+       "gerekce": "Şartname, hatalı kayıt oranının binde 1'i (yüzde 0,1) geçemeyeceğini şart koşmaktadır. Ekip ise hatalı kayıt oranını yüzde 0,4 olarak belirtmiştir; bu durum şartnamedeki eşiği aşmaktadır.",
+       "oneriler": [
+        "Hatalı kayıt oranının binde 1 (%0,1) veya altına düşürülmesi için veri aktarım kalitesinin artırılması ve hatalı kayıtların düzeltilmesi gerekir."
+       ],
+       "durum": "eksik",
+       "maddeler": [
+        "4.3"
+       ],
+       "eksikler": [
+        "Şartnamede hatalı kayıt oranı en fazla binde 1 (%0,1) olarak belirlenmiştir. Ekibin bildirdiği oran (%0,4) bu sınırın üzerindedir."
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 62678,
+    "girdi_token": 1817,
+    "cikti_token": 219
+   }
+  },
+  "RISK": {
+   "bulgular": [
+    {
+     "gerekce": "Sayfaların açılması için \"makul sürede\" ifadesi kullanılmış ancak bunun saniye cinsinden somut bir ölçüsü verilmemiştir.",
+     "baslik": "Makul Süre Tanımı Belirsizliği",
+     "onem": "dusuk",
+     "idareye_soru": "Sayfaların açılması için gereken azami süre (saniye cinsinden) nedir?",
+     "maddeler": [
+      "3.3"
+     ],
+     "tur": "belirsiz"
+    },
+    {
+     "idareye_soru": "Arayüzün modern ve kullanıcı dostu sayılması için esas alınacak tasarım standartları veya kabul kriterleri nelerdir?",
+     "baslik": "Arayüz tasarım kriterlerinin belirsizliği",
+     "gerekce": "Maddede geçen 'modern' ve 'kullanıcı dostu' sıfatları nesnel ve ölçülebilir kriterler sunmamakta, iki farklı kişinin arayüzün kabulünde farklı yorumlar yapmasına yol açabilmektedir.",
+     "onem": "orta",
+     "maddeler": [
+      "3.8"
+     ],
+     "tur": "belirsiz"
+    },
+    {
+     "gerekce": "SMS gönderimi için gereken operatör hizmetinin kim tarafından temin edileceği ve maliyetinin kimin tarafından karşılanacağı belirtilmemiştir.",
+     "tur": "bosluk",
+     "idareye_soru": "SMS gönderim hizmetinin aboneliği ve kullanım bedelleri İdare tarafından mı karşılanacaktır, yoksa Yükleniciye mi aittir?",
+     "onem": "orta",
+     "maddeler": [
+      "3.9"
+     ],
+     "baslik": "SMS operatör hizmeti temin ve maliyet sorumluluğu"
+    },
+    {
+     "maddeler": [
+      "4.4"
+     ],
+     "gerekce": "Platformun entegre olacağı 'ilgili diğer kurumlar'ın hangileri olduğu ve entegrasyonun neleri kapsadığı tanımlanmamıştır.",
+     "baslik": "Kurum dışı entegrasyon kapsamının belirtilmemesi",
+     "onem": "yuksek",
+     "idareye_soru": "Entegrasyon yapılması zorunlu olan kurumlar ve bu entegrasyonların teknik kapsamı hangileridir?",
+     "tur": "bosluk"
+    },
+    {
+     "baslik": "Sızma Testinin Sorumluluğu ve Maliyeti",
+     "idareye_soru": "Bağımsız kuruluşa yaptırılacak sızma testinin temini ve maliyeti hangi tarafın sorumluluğundadır?",
+     "maddeler": [
+      "5.4"
+     ],
+     "gerekce": "Sızma testini hangi tarafın yaptıracağı ve test maliyetinin kim tarafından karşılanacağı belirtilmemiştir.",
+     "onem": "orta",
+     "tur": "bosluk"
+    },
+    {
+     "maddeler": [
+      "6.7"
+     ],
+     "tur": "bosluk",
+     "gerekce": "Kabul sırasında tespit edilen eksikliklerin Yüklenici tarafından ne kadar süre içinde giderileceği yazılmamıştır.",
+     "idareye_soru": "Kabul sırasında tespit edilen eksikliklerin giderilmesi için Yükleniciye tanınacak süre ne kadardır?",
+     "onem": "orta",
+     "baslik": "Kabul Eksikliklerini Giderme Süresi"
+    },
+    {
+     "maddeler": [
+      "7.3"
+     ],
+     "baslik": "Eğitim Videolarının Formatı ve Kapsamı Belirsizliği",
+     "gerekce": "Altyazılı ve işaret dili çevirili anlatım videolarının süresi, kapsamı veya hangi konuları içereceği belirtilmemiştir.",
+     "onem": "dusuk",
+     "tur": "belirsiz",
+     "idareye_soru": "Anlatım videolarının asgari süresi ve kapsayacağı konular nedir?"
+    },
+    {
+     "maddeler": [
+      "7.2",
+      "7.5"
+     ],
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi yoksa geçici kabulü izleyen 30 gün içinde mi tamamlanacaktır?",
+     "baslik": "Eğitimlerin Başlangıç Zamanında Çelişki",
+     "gerekce": "Madde 7.2 eğitimlerin geçici kabulden önce tamamlanacağını belirtirken, Madde 7.5 geçici kabulü izleyen 30 gün içinde başlayacağını belirtmektedir. Bu durum birbiriyle çelişmektedir.",
+     "onem": "orta",
+     "tur": "bosluk"
+    },
+    {
+     "gerekce": "Kritik olmayan hatalara 'en kısa sürede' müdahale edileceği belirtilmiş olup net bir süre verilmemiştir.",
+     "tur": "belirsiz",
+     "onem": "dusuk",
+     "maddeler": [
+      "8.4"
+     ],
+     "idareye_soru": "Kritik olmayan hatalara müdahale ve çözüm için taahhüt edilen azami süreler kaç saattir?",
+     "baslik": "Kritik Olmayan Hataların Çözüm Süresi Belirsizliği"
+    },
+    {
+     "gerekce": "Madde 4.7 kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağını belirtirken, Madde 5.5 kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceğini öngörmektedir. Bu durumda 2 yıllık saklama yükümlülüğü karşılanamamaktadır.",
+     "onem": "yuksek",
+     "tur": "celiski",
+     "baslik": "Log Saklama Süresi Çelişkisi",
+     "idareye_soru": "Kullanıcı erişim ve işlem loglarının saklama süresi 2 yıl mı yoksa 1 yıl mı olacaktır?",
+     "maddeler": [
+      "4.7",
+      "5.5"
+     ]
+    },
+    {
+     "baslik": "Kullanıcı Eğitimi Zamanlaması Çelişkisi",
+     "onem": "orta",
+     "gerekce": "Madde 7.2 kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiğini belirtirken, Madde 7.5 kullanıcı eğitimlerinin geçici kabulü izleyen 30 gün içinde başlayacağını ifade etmektedir. Eğitimlerin geçici kabulden önce mi yoksa sonra mı yapılacağı çelişmektedir.",
+     "maddeler": [
+      "7.2",
+      "7.5"
+     ],
+     "tur": "celiski",
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce tamamlanmalı mıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?"
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "gerekce": "Madde 4.7 kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağını belirtirken, Madde 5.5 kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceğini öngörmektedir. Bu durumda 2 yıllık saklama yükümlülüğü karşılanamamaktadır.",
+         "onem": "yuksek",
+         "tur": "celiski",
+         "baslik": "Log Saklama Süresi Çelişkisi",
+         "idareye_soru": "Kullanıcı erişim ve işlem loglarının saklama süresi 2 yıl mı yoksa 1 yıl mı olacaktır?",
+         "maddeler": [
+          "4.7",
+          "5.5"
+         ]
+        },
+        {
+         "baslik": "Kullanıcı Eğitimi Zamanlaması Çelişkisi",
+         "onem": "orta",
+         "gerekce": "Madde 7.2 kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiğini belirtirken, Madde 7.5 kullanıcı eğitimlerinin geçici kabulü izleyen 30 gün içinde başlayacağını ifade etmektedir. Eğitimlerin geçici kabulden önce mi yoksa sonra mı yapılacağı çelişmektedir.",
+         "maddeler": [
+          "7.2",
+          "7.5"
+         ],
+         "tur": "celiski",
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce tamamlanmalı mıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1713,
+    "girdi_token": 3470,
+    "cikti_token": 334
+   }
+  },
+  "KONTROL": {
+   "bulgular": [
+    {
+     "idareye_soru": "Geçici deponun kira bedeli hangi tarafça ödenecektir?",
+     "gerekce": "Geçici deponun kirasının kim tarafından ödeneceği maddede belirtilmemiştir.",
+     "tur": "bosluk",
+     "onem": "yuksek",
+     "baslik": "Geçici Depo Kirası Ödemesi",
+     "maddeler": [
+      "2.3"
+     ]
+    },
+    {
+     "onem": "orta",
+     "baslik": "Uygun Nem ve Sıcaklık Tanımı",
+     "gerekce": "Uygun nem ve sıcaklık değerlerinin sayısal veya ölçülebilir bir aralığı verilmemiştir; kişiden kişiye değişebilir.",
+     "maddeler": [
+      "2.4"
+     ],
+     "idareye_soru": "Geçici depodaki kitaplar için istenen uygun nem ve sıcaklık değerleri (yüzde ve derece olarak) nedir?",
+     "tur": "belirsiz"
+    },
+    {
+     "tur": "bosluk",
+     "maddeler": [
+      "3.3"
+     ],
+     "gerekce": "Madde 1.3 yüklenicinin çalışmalarını yalnızca hafta içi 09.00-17.00 arasında yapabileceğini belirtirken, Madde 3.3 gürültülü işlerin bu saatler dışında yapılmasını istemektedir; bu durum çalışma saatleri açısından çelişki ve boşluk yaratmaktadır.",
+     "onem": "yuksek",
+     "idareye_soru": "Gürültülü işlerin hafta içi 08.30-17.30 saatleri dışında yapılması istenmesine rağmen, genel çalışma saatleri 09.00-17.00 ile sınırlandırılmıştır; gürültülü işler hangi saatlerde gerçekleştirilecektir?",
+     "baslik": "Gürültülü İşler Çalışma Saatleri Çelişkisi"
+    },
+    {
+     "onem": "orta",
+     "idareye_soru": "Malzemeler için 'birinci sınıf ve estetik' tanımını somutlaştıracak bir marka, model veya teknik şartname standardı var mıdır?",
+     "gerekce": "'Birinci sınıf' ve 'estetik' ifadelerinin somut, ölçülebilir bir kriteri yoktur.",
+     "maddeler": [
+      "3.6"
+     ],
+     "tur": "belirsiz",
+     "baslik": "Birinci Sınıf ve Estetik Malzeme Tanımı"
+    },
+    {
+     "baslik": "Kesin Teminatın İadesi ile Garanti Süresi Çelişkisi",
+     "onem": "yuksek",
+     "gerekce": "Madde 4.3 kesin teminatın garanti süresinin tamamında (24 ay) İdarede tutulacağını belirtirken; Madde 4.4 kesin teminatın kesin kabulün yapıldığı gün (geçici kabulden 12 ay sonra) iade edileceğini belirtmektedir. Bu durumda teminat garanti süresinin sonuna kadar tutulamamaktadır.",
+     "idareye_soru": "Kesin teminatın iade tarihi nedir? Kesin kabulden sonra mı, yoksa 24 aylık garanti süresinin bitiminde mi iade edilecektir?",
+     "maddeler": [
+      "4.3",
+      "4.4"
+     ],
+     "tur": "celiski"
+    },
+    {
+     "tur": "celiski",
+     "idareye_soru": "Gürültülü işlerin hangi saatlerde yapılması gerekmektedir? Genel çalışma saatleri (09.00-17.00) dışında gürültülü iş yapılması yasaklandığına göre, bu işler için yükleniciye ek çalışma saatleri tanınacak mıdır?",
+     "baslik": "Çalışma Saatleri ve Gürültülü İş Saatleri Çelişkisi",
+     "onem": "yuksek",
+     "gerekce": "Madde 1.3 yüklenicinin çalışmalarını yalnızca hafta içi 09.00-17.00 saatleri arasında yapabileceğini belirtirken; Madde 3.3 gürültülü işlerin hafta içi 08.30-17.30 saatleri dışında yapılmasını istemektedir. Bu durumda gürültülü işlerin yapılması gereken saatler ile genel çalışma saatleri birbiriyle çelişmektedir.",
+     "maddeler": [
+      "1.3",
+      "3.3"
+     ]
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "gerekce": "Madde 4.7 kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağını belirtirken, Madde 5.5 kullanıcı erişim ve işlem loglarının 1 yılın sonunda silineceğini öngörmektedir. Bu durumda 2 yıllık saklama yükümlülüğü karşılanamamaktadır.",
+         "onem": "yuksek",
+         "tur": "celiski",
+         "baslik": "Log Saklama Süresi Çelişkisi",
+         "idareye_soru": "Kullanıcı erişim ve işlem loglarının saklama süresi 2 yıl mı yoksa 1 yıl mı olacaktır?",
+         "maddeler": [
+          "4.7",
+          "5.5"
+         ]
+        },
+        {
+         "baslik": "Kullanıcı Eğitimi Zamanlaması Çelişkisi",
+         "onem": "orta",
+         "gerekce": "Madde 7.2 kullanıcı eğitimlerinin geçici kabulden önce tamamlanması gerektiğini belirtirken, Madde 7.5 kullanıcı eğitimlerinin geçici kabulü izleyen 30 gün içinde başlayacağını ifade etmektedir. Eğitimlerin geçici kabulden önce mi yoksa sonra mı yapılacağı çelişmektedir.",
+         "maddeler": [
+          "7.2",
+          "7.5"
+         ],
+         "tur": "celiski",
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce tamamlanmalı mıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 1713,
+    "girdi_token": 3470,
+    "cikti_token": 334
    }
   }
  }
