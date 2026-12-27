@@ -113,6 +113,8 @@ def main():
         agent = Agent(depo)
         eski = json.loads(SONUC.read_text(encoding="utf-8")) if SONUC.exists() and "--bastan" not in sys.argv else {}
         yanit = eski.get("yanitlar", {}) if eski.get("model") == ayar.model() else {}
+        if "--risk" in sys.argv:  # yalnızca risk taramalarını yeniden ölç
+            yanit = {k: v for k, v in yanit.items() if k not in ("RISK", "KONTROL")}
         isler = [(t["id"], lambda t=t: agent.sor(t["soru"])) for t in sorular["daginik"] + sorular["kapsam_disi"]]
         isler += [(t["id"], lambda t=t: agent.uyum(t["madde"], t["yapilan"])) for t in sorular["uyum"]]
         isler += [("RISK", lambda: {"bulgular": agent.riskler()})]

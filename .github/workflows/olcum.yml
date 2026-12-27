@@ -7,6 +7,10 @@ on:
         description: Eski yanıtları silip baştan ölç
         type: boolean
         default: false
+      risk:
+        description: Yalnızca risk taramalarını yeniden ölç
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: olcum
@@ -24,7 +28,7 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m degerlendirme.olc ${{ inputs.bastan && '--bastan' || '' }}
+        run: python -m degerlendirme.olc ${{ inputs.bastan && '--bastan' || '' }} ${{ inputs.risk && '--risk' || '' }}
       - name: Sonucu depoya yaz
         run: |
           cat degerlendirme/SONUCLAR.md >> "$GITHUB_STEP_SUMMARY"

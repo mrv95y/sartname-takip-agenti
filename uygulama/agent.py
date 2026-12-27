@@ -128,7 +128,7 @@ class Agent:
         kararlar = "".join(f"\n  Kayıtlı karar: {k['metin']}" for k in self.depo.kararlar(m["no"]))
         return f"Madde {m['no']} [{m['bolum']} / {m['ekip']}]: {m['metin']}{kararlar}"
 
-    def calistir(self, gorev, istek, okunan=(), model=None):
+    def calistir(self, gorev, istek, okunan=(), model=None, deneme=4):
         if not self.istemci:
             raise AgentHatasi("Yapay zekâ için Gemini API anahtarı gerekli. README'deki kurulum adımına bakın.")
         araclar, sunum, denetle = GOREVLER[gorev]
@@ -154,7 +154,7 @@ class Agent:
         try:
             for adim in range(self.MAKS_ADIM):
                 r = self._dene(lambda: self.istemci.models.generate_content(
-                    model=model or ayar.model(), contents=mesajlar, config=ayarla(adim >= self.MAKS_ADIM - 3)))
+                    model=model or ayar.model(), contents=mesajlar, config=ayarla(adim >= self.MAKS_ADIM - 3)), deneme)
                 if r.usage_metadata:
                     gt += r.usage_metadata.prompt_token_count or 0
                     ct += r.usage_metadata.candidates_token_count or 0
@@ -216,12 +216,17 @@ class Agent:
 
     def riskler(self):
         """Önce maddeleri küçük gruplarla tek tek inceler, sonra çelişki için hepsini karşılaştırır."""
-        m, hepsi, gorulen = self.arama.maddeler, [], set()
+        m, hepsi, gorulen, guclu = self.arama.maddeler, [], set(), True
 
         def tara(gorev, istek, nolar):
-            try:
-                s = self.calistir(gorev, istek, nolar, ayar.risk_modeli())
-            except AgentHatasi:  # güçlü modelin kotası dolduysa varsayılan modelle sürer
+            nonlocal guclu
+            s = None
+            if guclu:
+                try:
+                    s = self.calistir(gorev, istek, nolar, ayar.risk_modeli(), deneme=1)
+                except AgentHatasi:  # güçlü model yanıt vermiyorsa bekletme, kalanını varsayılan modelle sürdür
+                    guclu = False
+            if s is None:
                 s = self.calistir(gorev, istek, nolar)
             for b in s["bulgular"]:
                 anahtar = (b["tur"], tuple(sorted(set(b["maddeler"]))))

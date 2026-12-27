@@ -187,6 +187,6 @@ def test_beceriler_var():
 def test_risk_taramasi_iki_asamali_ve_yedek_modelli(depo, sahte):
     c, istek, senaryo = sahte
     b = {"tur": "belirsiz", "onem": "orta", "baslik": "b", "gerekce": "g", "maddeler": ["3.3"], "idareye_soru": "s"}
-    senaryo += [429] * 4 + [[("riskleri_sun", {"bulgular": [b]})]] * 5
+    senaryo += [429] + [[("riskleri_sun", {"bulgular": [b]})]] * 5
     senaryo += [[("riskleri_sun", {"bulgular": [{**b, "tur": "celiski", "maddeler": ["4.7", "5.5"]}]})]]
-    assert len(Agent(depo, c, bekle=lambda s: None).riskler()) == 2 and not senaryo
+    assert len(Agent(depo, c, bekle=lambda s: None).riskler()) == 2 and not senaryo and len(istek) == 7
