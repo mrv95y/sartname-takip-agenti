@@ -190,3 +190,4 @@ def test_risk_taramasi_iki_asamali_ve_yedek_modelli(depo, sahte):
     senaryo += [429] + [[("riskleri_sun", {"bulgular": [b]})]] * 5
     senaryo += [[("riskleri_sun", {"bulgular": [{**b, "tur": "celiski", "maddeler": ["4.7", "5.5"]}]})]]
     assert len(Agent(depo, c, bekle=lambda s: None).riskler()) == 2 and not senaryo and len(istek) == 7
+    assert all(i["generationConfig"]["thinkingConfig"]["thinkingLevel"] == "HIGH" for i in istek)

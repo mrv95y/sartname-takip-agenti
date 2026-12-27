@@ -144,6 +144,8 @@ class Agent:
                 system_instruction=SISTEM + beceri(gorev), temperature=0,
                 tools=[types.Tool(function_declarations=izinli)],
                 tool_config=types.ToolConfig(function_calling_config=types.FunctionCallingConfig(mode="ANY")),
+                # Hızlı modelin varsayılan düşünme düzeyi "minimal"; karşılaştırma isteyen risk işlerinde yetmiyor.
+                thinking_config=types.ThinkingConfig(thinking_level="HIGH") if gorev.startswith("risk-") else None,
                 automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True))
 
         def bitir(sonuc):
