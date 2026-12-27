@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T09:10:59+00:00",
+ "zaman": "2026-12-27T09:16:42+00:00",
  "model": "gemini-3.5-flash-lite",
  "puan": {
   "daginik": {
@@ -34,11 +34,11 @@
    "toplam": 5
   },
   "kusurlar": {
-   "dogru": 0,
-   "calisan": 0,
+   "dogru": 8,
+   "calisan": 10,
    "toplam": 10,
    "hedef": 8,
-   "toplam_bulgu": null
+   "toplam_bulgu": 20
   },
   "kontrol": {
    "dogru": 0,
@@ -3350,6 +3350,507 @@
     "sure_ms": 62678,
     "girdi_token": 1817,
     "cikti_token": 219
+   }
+  },
+  "RISK": {
+   "bulgular": [
+    {
+     "idareye_soru": "Yüksek seviyeli risklerin belirlenmesinde hangi kriterler esas alınacaktır?",
+     "onem": "orta",
+     "maddeler": [
+      "2.5"
+     ],
+     "gerekce": "Yüksek seviyeli risklerin hangi kriterlere göre sınıflandırılacağı belirtilmemiştir.",
+     "tur": "bosluk",
+     "baslik": "Yüksek Seviyeli Risk Kriteri Eksikliği"
+    },
+    {
+     "baslik": "Desteklenen Tarayıcı ve İşletim Sistemi Sürümleri Eksikliği",
+     "idareye_soru": "Platformun desteklemesi gereken web tarayıcıları ile Android ve iOS işletim sistemlerinin minimum sürümleri nelerdir?",
+     "onem": "orta",
+     "tur": "bosluk",
+     "maddeler": [
+      "3.1"
+     ],
+     "gerekce": "Platformun çalışması gereken web tarayıcıları ile Android ve iOS işletim sistemlerinin sürüm kapsamı belirtilmemiştir."
+    },
+    {
+     "onem": "orta",
+     "maddeler": [
+      "3.3"
+     ],
+     "tur": "belirsiz",
+     "idareye_soru": "Yoğun kullanım anlarında sayfaların açılması için kabul edilen azami süre kaç saniyedir?",
+     "gerekce": "\"Makul sürede\" ifadesi ölçüsü olmayan bir sıfat olup kişiden kişiye farklı değerlendirilebilir.",
+     "baslik": "Makul Süre Tanımının Belirsizliği"
+    },
+    {
+     "baslik": "Arayüz Tasarım Kriterleri",
+     "idareye_soru": "Arayüz için 'modern ve kullanıcı dostu' ifadelerinin somut kriterleri nedir?",
+     "gerekce": "'Modern ve kullanıcı dostu' ifadeleri özneldir ve ölçülebilir bir kriter sunmamaktadır.",
+     "onem": "orta",
+     "maddeler": [
+      "3.8"
+     ],
+     "tur": "belirsiz"
+    },
+    {
+     "gerekce": "SMS gönderimi için alınacak hizmetin maliyetini veya sorumlusunun kim olduğu belirtilmemiştir.",
+     "onem": "orta",
+     "idareye_soru": "SMS gönderim ücretleri ve operatör maliyetleri Yükleniciye mi ait olacaktır, yoksa İdare mi karşılayacaktır?",
+     "maddeler": [
+      "3.9"
+     ],
+     "baslik": "SMS Operatör Maliyeti",
+     "tur": "bosluk"
+    },
+    {
+     "maddeler": [
+      "4.1"
+     ],
+     "gerekce": "Kullanılacak merkezi kimlik doğrulama servisinin adı veya detayları belirtilmemiştir.",
+     "baslik": "Kimlik Doğrulama Servisi",
+     "idareye_soru": "Vatandaş girişi için kullanılacak merkezi kimlik doğrulama servisi hangisidir?",
+     "tur": "bosluk",
+     "onem": "yuksek"
+    },
+    {
+     "onem": "yuksek",
+     "idareye_soru": "Mevcut sistemdeki verilerin hangi formatta ve nasıl sağlanacağı açıklanabilir mi?",
+     "baslik": "Veri Aktarım Detayları",
+     "maddeler": [
+      "4.2"
+     ],
+     "tur": "bosluk",
+     "gerekce": "Mevcut sistemdeki verilerin hangi formatta ve nasıl aktarılacağına dair altyapı detayları verilmemiştir."
+    },
+    {
+     "baslik": "Entegrasyon Kapsamı",
+     "idareye_soru": "Platformun entegre olması gereken diğer kurumların ve sistemlerin tam listesi nedir?",
+     "onem": "yuksek",
+     "maddeler": [
+      "4.4"
+     ],
+     "tur": "bosluk",
+     "gerekce": "Entegre olunacak diğer kurumların ve sistemlerin listesi şartnamede yer almamaktadır."
+    },
+    {
+     "gerekce": "Sızma testini yapacak bağımsız kuruluşun seçimi ve maliyetinin kim tarafından karşılanacağı belirtilmemiştir.",
+     "onem": "orta",
+     "maddeler": [
+      "5.4"
+     ],
+     "baslik": "Sızma Testi Kuruluşu ve Maliyeti",
+     "idareye_soru": "Sızma testini yapacak bağımsız kuruluş nasıl belirlenecektir ve maliyeti hangi tarafça karşılanacaktır?",
+     "tur": "bosluk"
+    },
+    {
+     "tur": "bosluk",
+     "maddeler": [
+      "5.6"
+     ],
+     "baslik": "Yedekleme Yerleşkesi",
+     "onem": "orta",
+     "idareye_soru": "Yedeklerin saklanacağı farklı yerleşke İdare tarafından mı sağlanacaktır, yoksa Yüklenici mi temin edecektir?",
+     "gerekce": "Yedeklerin saklanacağı farklı yerleşkenin kim tarafından sağlanacağı belirtilmemiştir."
+    },
+    {
+     "gerekce": "Kabul sırasında belirlenen eksikliklerin hangi süre içinde giderileceği belirtilmemiştir.",
+     "tur": "belirsiz",
+     "maddeler": [
+      "6.7"
+     ],
+     "baslik": "Eksikliklerin Giderilme Süresi",
+     "idareye_soru": "Kabul sırasında belirlenen eksikliklerin en geç hangi süre içinde giderilmesi gerekmektedir?",
+     "onem": "orta"
+    },
+    {
+     "onem": "orta",
+     "maddeler": [
+      "7.3"
+     ],
+     "idareye_soru": "Hazırlanacak anlatım videolarının sayısı, süresi ve kapsamı nedir?",
+     "tur": "belirsiz",
+     "baslik": "Anlatım Videolarının Kapsamı Belirsiz",
+     "gerekce": "Anlatım videolarının sayısı, süresi ve içeriğinin neleri kapsayacağı belirtilmemiştir."
+    },
+    {
+     "idareye_soru": "Memnuniyet oranının %80 altında kalması durumunda eğitim en fazla kaç kez tekrarlanacaktır?",
+     "gerekce": "Eğitim memnuniyet oranının %80 altında kalması durumunda eğitimin kaç kez tekrarlanacağının sınırı yazılmamıştır.",
+     "baslik": "Eğitim Tekrar Sınırı Belirtilmemiş",
+     "onem": "orta",
+     "tur": "bosluk",
+     "maddeler": [
+      "7.4"
+     ]
+    },
+    {
+     "maddeler": [
+      "7.5"
+     ],
+     "onem": "yuksek",
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanacaktır, yoksa geçici kabulü izleyen 30 gün içinde mi başlayacaktır?",
+     "tur": "belirsiz",
+     "baslik": "Eğitim Zamanlaması Çelişkisi",
+     "gerekce": "Madde 7.2'de eğitimlerin geçici kabulden önce tamamlanacağı belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilerek çelişki yaratılmıştır."
+    },
+    {
+     "gerekce": "Sistem yöneticilerine verilecek teknik eğitimin kaç kişiyi kapsayacağı yazılmamıştır.",
+     "onem": "orta",
+     "idareye_soru": "Teknik eğitim verilecek sistem yöneticisi sayısı nedir?",
+     "baslik": "Teknik Eğitim Alacak Kişi Sayısı Belirtilmemiş",
+     "maddeler": [
+      "7.6"
+     ],
+     "tur": "bosluk"
+    },
+    {
+     "onem": "orta",
+     "tur": "belirsiz",
+     "gerekce": "\"En kısa sürede\" ifadesi ölçüsü olmayan belirsiz bir süredir.",
+     "idareye_soru": "Kritik olmayan hatalara müdahale süresi azami kaç saat veya gün olacaktır?",
+     "baslik": "Kritik Olmayan Hatalara Müdahale Süresi Belirsiz",
+     "maddeler": [
+      "8.4"
+     ]
+    },
+    {
+     "gerekce": "Hangi belgelerin basılı nüsha olarak teslim edileceği ve teslimatın ne zaman yapılacağı belirtilmemiştir.",
+     "baslik": "Belgelerin Kapsamı ve Teslim Süresi Eksik",
+     "idareye_soru": "Hangi belgelerin basılı nüsha olarak teslim edilmesi istenmektedir ve teslim süresi nedir?",
+     "onem": "orta",
+     "tur": "bosluk",
+     "maddeler": [
+      "10.4"
+     ]
+    },
+    {
+     "onem": "dusuk",
+     "baslik": "Gizlilik Taahhütnamesi Detayları Belirsiz",
+     "tur": "bosluk",
+     "idareye_soru": "Gizlilik taahhütnamesi için İdare tarafından belirlenen bir örnek metin var mıdır ve imzalanan belgeler İdareye iletilecek midir?",
+     "maddeler": [
+      "10.5"
+     ],
+     "gerekce": "İmzalanacak gizlilik taahhütnamesinin şablonu ve kime sunulacağı belirtilmemiştir."
+    },
+    {
+     "baslik": "Kullanıcı Loglarının Saklama Süresi Çelişkisi",
+     "gerekce": "Madde 4.7'de kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağı belirtilirken, Madde 5.5'te bu logların 1 yılın sonunda silineceği ifade edilmektedir. 1 yıl sonunda silinen loglar 2 yıl saklanamaz.",
+     "maddeler": [
+      "4.7",
+      "5.5"
+     ],
+     "onem": "yuksek",
+     "idareye_soru": "Kullanıcı erişim ve işlem loglarının saklama süresi 1 yıl mı yoksa en az 2 yıl mıdır?",
+     "tur": "celiski"
+    },
+    {
+     "onem": "yuksek",
+     "gerekce": "Madde 7.2'de kullanıcı eğitimlerinin geçici kabulden önce tamamlanacağı belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı belirtilmektedir. Geçici kabulden sonra başlayan eğitimler geçici kabulden önce tamamlanmış olamaz.",
+     "tur": "celiski",
+     "baslik": "Kullanıcı Eğitimlerinin Zamanlaması Çelişkisi",
+     "maddeler": [
+      "7.2",
+      "7.5"
+     ],
+     "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?"
+    }
+   ],
+   "iz": {
+    "adimlar": [
+     {
+      "tur": "model",
+      "ad": "gemini-3.8-flash"
+     },
+     {
+      "tur": "hata",
+      "ad": "Gemini kotası doldu. Birkaç dakika sonra ya da yarın yeniden deneyin."
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "idareye_soru": "Yüksek seviyeli risklerin belirlenmesinde hangi kriterler esas alınacaktır?",
+         "onem": "orta",
+         "maddeler": [
+          "2.5"
+         ],
+         "gerekce": "Yüksek seviyeli risklerin hangi kriterlere göre sınıflandırılacağı belirtilmemiştir.",
+         "tur": "bosluk",
+         "baslik": "Yüksek Seviyeli Risk Kriteri Eksikliği"
+        },
+        {
+         "baslik": "Desteklenen Tarayıcı ve İşletim Sistemi Sürümleri Eksikliği",
+         "idareye_soru": "Platformun desteklemesi gereken web tarayıcıları ile Android ve iOS işletim sistemlerinin minimum sürümleri nelerdir?",
+         "onem": "orta",
+         "tur": "bosluk",
+         "maddeler": [
+          "3.1"
+         ],
+         "gerekce": "Platformun çalışması gereken web tarayıcıları ile Android ve iOS işletim sistemlerinin sürüm kapsamı belirtilmemiştir."
+        },
+        {
+         "onem": "orta",
+         "maddeler": [
+          "3.3"
+         ],
+         "tur": "belirsiz",
+         "idareye_soru": "Yoğun kullanım anlarında sayfaların açılması için kabul edilen azami süre kaç saniyedir?",
+         "gerekce": "\"Makul sürede\" ifadesi ölçüsü olmayan bir sıfat olup kişiden kişiye farklı değerlendirilebilir.",
+         "baslik": "Makul Süre Tanımının Belirsizliği"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "baslik": "Arayüz Tasarım Kriterleri",
+         "idareye_soru": "Arayüz için 'modern ve kullanıcı dostu' ifadelerinin somut kriterleri nedir?",
+         "gerekce": "'Modern ve kullanıcı dostu' ifadeleri özneldir ve ölçülebilir bir kriter sunmamaktadır.",
+         "onem": "orta",
+         "maddeler": [
+          "3.8"
+         ],
+         "tur": "belirsiz"
+        },
+        {
+         "gerekce": "SMS gönderimi için alınacak hizmetin maliyetini veya sorumlusunun kim olduğu belirtilmemiştir.",
+         "onem": "orta",
+         "idareye_soru": "SMS gönderim ücretleri ve operatör maliyetleri Yükleniciye mi ait olacaktır, yoksa İdare mi karşılayacaktır?",
+         "maddeler": [
+          "3.9"
+         ],
+         "baslik": "SMS Operatör Maliyeti",
+         "tur": "bosluk"
+        },
+        {
+         "maddeler": [
+          "4.1"
+         ],
+         "gerekce": "Kullanılacak merkezi kimlik doğrulama servisinin adı veya detayları belirtilmemiştir.",
+         "baslik": "Kimlik Doğrulama Servisi",
+         "idareye_soru": "Vatandaş girişi için kullanılacak merkezi kimlik doğrulama servisi hangisidir?",
+         "tur": "bosluk",
+         "onem": "yuksek"
+        },
+        {
+         "onem": "yuksek",
+         "idareye_soru": "Mevcut sistemdeki verilerin hangi formatta ve nasıl sağlanacağı açıklanabilir mi?",
+         "baslik": "Veri Aktarım Detayları",
+         "maddeler": [
+          "4.2"
+         ],
+         "tur": "bosluk",
+         "gerekce": "Mevcut sistemdeki verilerin hangi formatta ve nasıl aktarılacağına dair altyapı detayları verilmemiştir."
+        },
+        {
+         "baslik": "Entegrasyon Kapsamı",
+         "idareye_soru": "Platformun entegre olması gereken diğer kurumların ve sistemlerin tam listesi nedir?",
+         "onem": "yuksek",
+         "maddeler": [
+          "4.4"
+         ],
+         "tur": "bosluk",
+         "gerekce": "Entegre olunacak diğer kurumların ve sistemlerin listesi şartnamede yer almamaktadır."
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "gerekce": "Sızma testini yapacak bağımsız kuruluşun seçimi ve maliyetinin kim tarafından karşılanacağı belirtilmemiştir.",
+         "onem": "orta",
+         "maddeler": [
+          "5.4"
+         ],
+         "baslik": "Sızma Testi Kuruluşu ve Maliyeti",
+         "idareye_soru": "Sızma testini yapacak bağımsız kuruluş nasıl belirlenecektir ve maliyeti hangi tarafça karşılanacaktır?",
+         "tur": "bosluk"
+        },
+        {
+         "tur": "bosluk",
+         "maddeler": [
+          "5.6"
+         ],
+         "baslik": "Yedekleme Yerleşkesi",
+         "onem": "orta",
+         "idareye_soru": "Yedeklerin saklanacağı farklı yerleşke İdare tarafından mı sağlanacaktır, yoksa Yüklenici mi temin edecektir?",
+         "gerekce": "Yedeklerin saklanacağı farklı yerleşkenin kim tarafından sağlanacağı belirtilmemiştir."
+        },
+        {
+         "gerekce": "Kabul sırasında belirlenen eksikliklerin hangi süre içinde giderileceği belirtilmemiştir.",
+         "tur": "belirsiz",
+         "maddeler": [
+          "6.7"
+         ],
+         "baslik": "Eksikliklerin Giderilme Süresi",
+         "idareye_soru": "Kabul sırasında belirlenen eksikliklerin en geç hangi süre içinde giderilmesi gerekmektedir?",
+         "onem": "orta"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "onem": "orta",
+         "maddeler": [
+          "7.3"
+         ],
+         "idareye_soru": "Hazırlanacak anlatım videolarının sayısı, süresi ve kapsamı nedir?",
+         "tur": "belirsiz",
+         "baslik": "Anlatım Videolarının Kapsamı Belirsiz",
+         "gerekce": "Anlatım videolarının sayısı, süresi ve içeriğinin neleri kapsayacağı belirtilmemiştir."
+        },
+        {
+         "idareye_soru": "Memnuniyet oranının %80 altında kalması durumunda eğitim en fazla kaç kez tekrarlanacaktır?",
+         "gerekce": "Eğitim memnuniyet oranının %80 altında kalması durumunda eğitimin kaç kez tekrarlanacağının sınırı yazılmamıştır.",
+         "baslik": "Eğitim Tekrar Sınırı Belirtilmemiş",
+         "onem": "orta",
+         "tur": "bosluk",
+         "maddeler": [
+          "7.4"
+         ]
+        },
+        {
+         "maddeler": [
+          "7.5"
+         ],
+         "onem": "yuksek",
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanacaktır, yoksa geçici kabulü izleyen 30 gün içinde mi başlayacaktır?",
+         "tur": "belirsiz",
+         "baslik": "Eğitim Zamanlaması Çelişkisi",
+         "gerekce": "Madde 7.2'de eğitimlerin geçici kabulden önce tamamlanacağı belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı ifade edilerek çelişki yaratılmıştır."
+        },
+        {
+         "gerekce": "Sistem yöneticilerine verilecek teknik eğitimin kaç kişiyi kapsayacağı yazılmamıştır.",
+         "onem": "orta",
+         "idareye_soru": "Teknik eğitim verilecek sistem yöneticisi sayısı nedir?",
+         "baslik": "Teknik Eğitim Alacak Kişi Sayısı Belirtilmemiş",
+         "maddeler": [
+          "7.6"
+         ],
+         "tur": "bosluk"
+        },
+        {
+         "onem": "orta",
+         "tur": "belirsiz",
+         "gerekce": "\"En kısa sürede\" ifadesi ölçüsü olmayan belirsiz bir süredir.",
+         "idareye_soru": "Kritik olmayan hatalara müdahale süresi azami kaç saat veya gün olacaktır?",
+         "baslik": "Kritik Olmayan Hatalara Müdahale Süresi Belirsiz",
+         "maddeler": [
+          "8.4"
+         ]
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "gerekce": "Hangi belgelerin basılı nüsha olarak teslim edileceği ve teslimatın ne zaman yapılacağı belirtilmemiştir.",
+         "baslik": "Belgelerin Kapsamı ve Teslim Süresi Eksik",
+         "idareye_soru": "Hangi belgelerin basılı nüsha olarak teslim edilmesi istenmektedir ve teslim süresi nedir?",
+         "onem": "orta",
+         "tur": "bosluk",
+         "maddeler": [
+          "10.4"
+         ]
+        },
+        {
+         "onem": "dusuk",
+         "baslik": "Gizlilik Taahhütnamesi Detayları Belirsiz",
+         "tur": "bosluk",
+         "idareye_soru": "Gizlilik taahhütnamesi için İdare tarafından belirlenen bir örnek metin var mıdır ve imzalanan belgeler İdareye iletilecek midir?",
+         "maddeler": [
+          "10.5"
+         ],
+         "gerekce": "İmzalanacak gizlilik taahhütnamesinin şablonu ve kime sunulacağı belirtilmemiştir."
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     },
+     {
+      "tur": "model",
+      "ad": "gemini-3.5-flash-lite"
+     },
+     {
+      "tur": "hook",
+      "ad": "riskleri_sun",
+      "girdi": {
+       "bulgular": [
+        {
+         "baslik": "Kullanıcı Loglarının Saklama Süresi Çelişkisi",
+         "gerekce": "Madde 4.7'de kullanıcı işlemlerine ait kayıtların en az 2 yıl saklanacağı belirtilirken, Madde 5.5'te bu logların 1 yılın sonunda silineceği ifade edilmektedir. 1 yıl sonunda silinen loglar 2 yıl saklanamaz.",
+         "maddeler": [
+          "4.7",
+          "5.5"
+         ],
+         "onem": "yuksek",
+         "idareye_soru": "Kullanıcı erişim ve işlem loglarının saklama süresi 1 yıl mı yoksa en az 2 yıl mıdır?",
+         "tur": "celiski"
+        },
+        {
+         "onem": "yuksek",
+         "gerekce": "Madde 7.2'de kullanıcı eğitimlerinin geçici kabulden önce tamamlanacağı belirtilirken, Madde 7.5'te geçici kabulü izleyen 30 gün içinde başlayacağı belirtilmektedir. Geçici kabulden sonra başlayan eğitimler geçici kabulden önce tamamlanmış olamaz.",
+         "tur": "celiski",
+         "baslik": "Kullanıcı Eğitimlerinin Zamanlaması Çelişkisi",
+         "maddeler": [
+          "7.2",
+          "7.5"
+         ],
+         "idareye_soru": "Kullanıcı eğitimleri geçici kabulden önce mi tamamlanmalıdır, yoksa geçici kabulü izleyen 30 gün içinde mi başlamalıdır?"
+        }
+       ]
+      },
+      "sonuc": "kabul"
+     }
+    ],
+    "sure_ms": 127770,
+    "girdi_token": 21415,
+    "cikti_token": 2336
    }
   }
  }
