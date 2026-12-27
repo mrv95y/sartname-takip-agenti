@@ -1,6 +1,6 @@
 # Ölçüm sonuçları
 
-Tarih: 2026-12-27T09:23:23+00:00 | Model: gemini-3.5-flash-lite
+Tarih: 2026-12-27T09:25:20+00:00 | Model: gemini-3.5-flash-lite
 
 | Ölçüm | Hedef | Sonuç |
 |---|---|---|
