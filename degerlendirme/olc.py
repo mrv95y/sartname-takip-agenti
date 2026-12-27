@@ -117,13 +117,23 @@ def main():
             yanit = {k: v for k, v in yanit.items() if k not in ("RISK", "KONTROL")}
         isler = [(t["id"], lambda t=t: agent.sor(t["soru"])) for t in sorular["daginik"] + sorular["kapsam_disi"]]
         isler += [(t["id"], lambda t=t: agent.uyum(t["madde"], t["yapilan"])) for t in sorular["uyum"]]
-        isler += [("RISK", lambda: {"bulgular": agent.riskler()})]
+        
+        def izler(kaynak, sonra=0):
+            """Taramanın bütün adımlarını tek kayıtta toplar."""
+            i = kaynak.sorgu("SELECT * FROM iz WHERE id>? ORDER BY id", sonra)
+            return {"adimlar": [a for x in i for a in json.loads(x["adimlar"])],
+                    **{k: sum(x[k] for x in i) for k in ("sure_ms", "girdi_token", "cikti_token")}}
+
+        def risk():
+            son = depo.sorgu("SELECT COALESCE(MAX(id),0) n FROM iz")[0]["n"]
+            return {"bulgular": agent.riskler(), "iz": izler(depo, son)}
+        isler += [("RISK", risk)]
 
         def kontrol():
             d2 = Depo(Path(g) / "kontrol.db")
             d2.sartname_yukle("kontrol", [{**x, "ekip": "Proje Yönetimi"} for x in ayristir(
                 (ayar.ORNEK / "kontrol-sartname.md").read_text(encoding="utf-8"))])
-            return {"bulgular": Agent(d2).riskler()}
+            return {"bulgular": Agent(d2).riskler(), "iz": izler(d2)}
         isler += [("KONTROL", kontrol)]
         kod, m = 0, depo.maddeler()
 
@@ -138,9 +148,8 @@ def main():
                 continue
             try:
                 yanit[kimlik] = is_()
-                iz = depo.sorgu("SELECT * FROM iz ORDER BY id DESC LIMIT 1")[0]
-                yanit[kimlik]["iz"] = {"adimlar": json.loads(iz["adimlar"]), "sure_ms": iz["sure_ms"],
-                                       "girdi_token": iz["girdi_token"], "cikti_token": iz["cikti_token"]}
+                if "iz" not in yanit[kimlik]:
+                    yanit[kimlik]["iz"] = izler(depo, depo.sorgu("SELECT MAX(id) n FROM iz")[0]["n"] - 1)
                 print(f"{kimlik} tamam", flush=True)
                 kaydet()
             except AgentHatasi as e:
