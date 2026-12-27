@@ -20,7 +20,7 @@ Büyük bir projede ekiplerin şartnamedeki beklentileri bulmasına, yaptıklar�
 python baslat.py
 ```
 
-(Mac'te `python3 baslat.py`, Windows'ta gerekirse `py baslat.py`.) Komut gerekenleri kurar, ilk seferde [Gemini API anahtarını](https://aistudio.google.com/apikey) sorar, `.env` dosyasına yazar ve tarayıcıyı açar. `.env` GitHub'a gitmez. Anahtar girilmezse maddeler ve panel açılır, yapay zekâ özellikleri kapalı kalır.
+(Mac'te `python3 baslat.py`, Windows'ta gerekirse `py baslat.py`.) Komut gerekenleri kurar, ilk seferde [Gemini API anahtarını](https://aistudio.google.com/apikey) sorar, geçerli olduğunu kontrol eder, `.env` dosyasına yazar ve tarayıcıyı açar. Anahtar geçersizse yeniden sorar. `.env` GitHub'a gitmez. Anahtar girilmezse maddeler ve panel açılır, yapay zekâ özellikleri kapalı kalır.
 
 - Aynı ağdaki ekip arkadaşlarına açmak için: `python baslat.py --ag`
 - Testleri puanlamak için: `python baslat.py --olc`

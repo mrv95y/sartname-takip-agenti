@@ -71,3 +71,5 @@
 - Bir kez test başarısızken kod yüklendi; hemen ardından düzeltildi.
 - Açık kalan: hesap gerektiren iki çelişki (5.6-5.7 ve 5.9-8.6) hâlâ yakalanmıyor.
 - Video yeni sonuçlarla yeniden üretildi.
+
+**Kullanıcı denemesi (Windows):** kurulum tek komutla çalıştı, ama Gemini anahtarı yanlış yapıştı ve hata ancak soru sorulunca fark edildi. Başlatıcı artık anahtarı baştan denetliyor; geçersizse, daha önce kaydedilmiş olsa bile, yeniden soruyor.

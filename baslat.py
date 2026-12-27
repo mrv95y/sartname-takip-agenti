@@ -5,10 +5,12 @@
 """
 import getpass
 import os
+import re
 import subprocess
 import sys
 import threading
 import time
+import urllib.error
 import urllib.request
 import venv
 import webbrowser
@@ -16,6 +18,8 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent
 PY = KOK / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+
+MODELLER = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1"
 
 
 def kur():
@@ -30,15 +34,47 @@ def kur():
         damga.write_text(istek.read_text())
 
 
+def anahtar_durumu(a):
+    """True: geçerli, False: Google reddetti, None: şu anda anlaşılamadı (örneğin internet yok)."""
+    istek = urllib.request.Request(MODELLER, headers={"x-goog-api-key": a})
+    try:
+        urllib.request.urlopen(istek, timeout=15).close()
+        return True
+    except urllib.error.HTTPError as e:
+        return False if e.code in (400, 401, 403) else None
+    except (OSError, ValueError):
+        return None
+
+
 def anahtar_iste():
+    """Anahtar yoksa ya da geçersizse sorar, denetler ve .env dosyasına yazar."""
     env = KOK / ".env"
-    if env.exists() or os.environ.get("GEMINI_API_KEY") or not sys.stdin.isatty():
+    if os.environ.get("GEMINI_API_KEY") or not sys.stdin.isatty():
         return
+    metin = (env if env.exists() else KOK / ".env.example").read_text(encoding="utf-8-sig")
+    m = re.search(r"^GEMINI_API_KEY=(.*)$", metin, re.M)
+    eski = m[1].strip().strip("\"'") if m else ""
+    if eski and anahtar_durumu(eski) is not False:
+        return
+    if eski:
+        print("\nKayıtlı Gemini anahtarı geçersiz, yeniden girilmesi gerekiyor.")
     print("\nGemini API anahtarı gerekli. Ücretsiz almak için: https://aistudio.google.com/apikey")
-    a = getpass.getpass("Anahtarı yapıştırıp Enter'a basın (ekranda görünmez, boş geçilebilir): ").strip()
-    if a:
-        env.write_text((KOK / ".env.example").read_text(encoding="utf-8").replace(
-            "GEMINI_API_KEY=", f"GEMINI_API_KEY={a}", 1), encoding="utf-8")
+    print("Anahtarı kopyalayıp bu pencerede bir kez sağ tıklayın, sonra Enter'a basın.")
+    for _ in range(5):
+        a = re.sub(r"[^A-Za-z0-9._-]", "", getpass.getpass("Anahtar (ekranda görünmez, boş geçilebilir): "))
+        if not a:
+            print("Anahtar girilmedi. Uygulama yapay zekâ özellikleri kapalı olarak açılacak.")
+            return
+        print(f"{len(a)} karakter alındı, kontrol ediliyor...")
+        if anahtar_durumu(a) is False:
+            print("Bu anahtar geçersiz. Yeniden kopyalayıp yalnızca bir kez yapıştırın.\n")
+            continue
+        satir = f"GEMINI_API_KEY={a}"
+        metin = re.sub(r"^GEMINI_API_KEY=.*$", satir, metin, count=1, flags=re.M) if m else f"{satir}\n{metin}"
+        env.write_text(metin, encoding="utf-8")
+        print("Anahtar kaydedildi.")
+        return
+    print("Geçerli bir anahtar girilmedi. Yapay zekâ özellikleri çalışmayacak.")
 
 
 def tarayici(port):
